@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-01T02:23:28.993Z",
- "ultimoCiclo": "2026-12-01T02:23:28.993Z",
+ "generado": "2026-12-01T19:58:30.937Z",
+ "ultimoCiclo": "2026-12-01T19:58:30.937Z",
  "cadaMin": 360,
  "categorias": {
   "energia": "Energía",
@@ -17,8 +17,8 @@
    "nombre": "FRED (Fed de St. Louis)",
    "url": "https://fred.stlouisfed.org/",
    "licencia": "Datos públicos; las series P…USDM provienen del FMI (Primary Commodity Prices).",
-   "ultimoIntento": "2026-12-01T02:22:52.067Z",
-   "ultimoExito": "2026-12-01T02:23:28.970Z",
+   "ultimoIntento": "2026-12-01T19:57:54.594Z",
+   "ultimoExito": "2026-12-01T19:58:30.891Z",
    "ultimoError": null,
    "seriesOk": 43,
    "seriesError": 0
@@ -27,8 +27,8 @@
    "nombre": "EIA (Administración de Información Energética de EE. UU.)",
    "url": "https://www.eia.gov/opendata/",
    "licencia": "Datos públicos del gobierno de EE. UU.",
-   "ultimoIntento": "2026-12-01T02:22:37.586Z",
-   "ultimoExito": "2026-12-01T02:22:51.745Z",
+   "ultimoIntento": "2026-12-01T19:57:32.515Z",
+   "ultimoExito": "2026-12-01T19:57:54.327Z",
    "ultimoError": null,
    "usaClaveDemo": true
   },
@@ -36,8 +36,8 @@
    "nombre": "Banco Mundial – Pink Sheet",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
    "licencia": "CC BY 4.0. Fuente: World Bank Commodity Price Data (The Pink Sheet).",
-   "ultimoIntento": "2026-12-01T02:22:51.745Z",
-   "ultimoExito": "2026-12-01T02:22:52.067Z",
+   "ultimoIntento": "2026-12-01T19:57:54.327Z",
+   "ultimoExito": "2026-12-01T19:57:54.594Z",
    "ultimoError": null,
    "archivo": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   }
@@ -78,8 +78,8 @@
      "n": 1243,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.970Z",
-      "ultimoExito": "2026-12-01T02:23:28.972Z",
+      "ultimoIntento": "2026-12-01T19:58:30.891Z",
+      "ultimoExito": "2026-12-01T19:58:30.894Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -121,8 +121,8 @@
      "n": 1254,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.972Z",
-      "ultimoExito": "2026-12-01T02:23:28.973Z",
+      "ultimoIntento": "2026-12-01T19:58:30.894Z",
+      "ultimoExito": "2026-12-01T19:58:30.894Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -164,8 +164,8 @@
      "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.973Z",
-      "ultimoExito": "2026-12-01T02:23:28.974Z",
+      "ultimoIntento": "2026-12-01T19:58:30.895Z",
+      "ultimoExito": "2026-12-01T19:58:30.895Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -180,18 +180,18 @@
      "clave": "fred-PNGASEUUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PNGASEUUSDM",
      "ultimo": [
+      "2026-10-01",
+      28.626
+     ],
+     "anterior": [
       "2026-09-01",
       25.494
      ],
-     "anterior": [
-      "2026-08-01",
-      20.922
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.974Z",
-      "ultimoExito": "2026-12-01T02:23:28.975Z",
+      "ultimoIntento": "2026-12-01T19:58:30.895Z",
+      "ultimoExito": "2026-12-01T19:58:30.896Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -206,18 +206,18 @@
      "clave": "fred-PNGASJPUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PNGASJPUSDM",
      "ultimo": [
+      "2026-10-01",
+      28.98
+     ],
+     "anterior": [
       "2026-09-01",
       26.637
      ],
-     "anterior": [
-      "2026-08-01",
-      22.038
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.975Z",
-      "ultimoExito": "2026-12-01T02:23:28.975Z",
+      "ultimoIntento": "2026-12-01T19:58:30.896Z",
+      "ultimoExito": "2026-12-01T19:58:30.896Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -243,18 +243,18 @@
      "clave": "fred-PCOALAUUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PCOALAUUSDM",
      "ultimo": [
+      "2026-10-01",
+      158.7953571
+     ],
+     "anterior": [
       "2026-09-01",
       153.84
      ],
-     "anterior": [
-      "2026-08-01",
-      140.5082143
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.975Z",
-      "ultimoExito": "2026-12-01T02:23:28.976Z",
+      "ultimoIntento": "2026-12-01T19:58:30.896Z",
+      "ultimoExito": "2026-12-01T19:58:30.897Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -290,8 +290,8 @@
      "n": 1244,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.976Z",
-      "ultimoExito": "2026-12-01T02:23:28.976Z",
+      "ultimoIntento": "2026-12-01T19:58:30.897Z",
+      "ultimoExito": "2026-12-01T19:58:30.898Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -327,8 +327,8 @@
      "n": 1244,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.976Z",
-      "ultimoExito": "2026-12-01T02:23:28.976Z",
+      "ultimoIntento": "2026-12-01T19:58:30.898Z",
+      "ultimoExito": "2026-12-01T19:58:30.899Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -364,8 +364,8 @@
      "n": 1244,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.976Z",
-      "ultimoExito": "2026-12-01T02:23:28.977Z",
+      "ultimoIntento": "2026-12-01T19:58:30.899Z",
+      "ultimoExito": "2026-12-01T19:58:30.901Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -401,8 +401,8 @@
      "n": 1243,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.977Z",
-      "ultimoExito": "2026-12-01T02:23:28.978Z",
+      "ultimoIntento": "2026-12-01T19:58:30.901Z",
+      "ultimoExito": "2026-12-01T19:58:30.903Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -428,18 +428,18 @@
      "clave": "fred-PURANUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PURANUSDM",
      "ultimo": [
+      "2026-10-01",
+      72.887620785
+     ],
+     "anterior": [
       "2026-09-01",
       72.47442565545455
      ],
-     "anterior": [
-      "2026-08-01",
-      71.09474744380952
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.978Z",
-      "ultimoExito": "2026-12-01T02:23:28.978Z",
+      "ultimoIntento": "2026-12-01T19:58:30.903Z",
+      "ultimoExito": "2026-12-01T19:58:30.904Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -480,8 +480,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.978Z",
-      "ultimoExito": "2026-12-01T02:23:28.978Z",
+      "ultimoIntento": "2026-12-01T19:58:30.904Z",
+      "ultimoExito": "2026-12-01T19:58:30.906Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -522,8 +522,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.978Z",
-      "ultimoExito": "2026-12-01T02:23:28.979Z",
+      "ultimoIntento": "2026-12-01T19:58:30.906Z",
+      "ultimoExito": "2026-12-01T19:58:30.908Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -564,8 +564,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.979Z",
-      "ultimoExito": "2026-12-01T02:23:28.979Z",
+      "ultimoIntento": "2026-12-01T19:58:30.908Z",
+      "ultimoExito": "2026-12-01T19:58:30.909Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -613,18 +613,18 @@
      "clave": "fred-PCOPPUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PCOPPUSDM",
      "ultimo": [
+      "2026-10-01",
+      14507.9736363636
+     ],
+     "anterior": [
       "2026-09-01",
       14473.05590909091
      ],
-     "anterior": [
-      "2026-08-01",
-      14331.26476190476
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.979Z",
-      "ultimoExito": "2026-12-01T02:23:28.980Z",
+      "ultimoIntento": "2026-12-01T19:58:30.909Z",
+      "ultimoExito": "2026-12-01T19:58:30.911Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -650,18 +650,18 @@
      "clave": "fred-PALUMUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PALUMUSDM",
      "ultimo": [
-      "2026-09-01",
-      3283.054285714286
+      "2026-10-01",
+      3060.8809090909
      ],
      "anterior": [
-      "2026-08-01",
-      3250.121428571429
+      "2026-09-01",
+      3277.4281818182
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.980Z",
-      "ultimoExito": "2026-12-01T02:23:28.980Z",
+      "ultimoIntento": "2026-12-01T19:58:30.911Z",
+      "ultimoExito": "2026-12-01T19:58:30.913Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -687,18 +687,18 @@
      "clave": "fred-PNICKUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PNICKUSDM",
      "ultimo": [
-      "2026-09-01",
-      16323.8219047619
+      "2026-10-01",
+      15436.3190909091
      ],
      "anterior": [
-      "2026-08-01",
-      16748.1819047619
+      "2026-09-01",
+      16297.1913636364
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.980Z",
-      "ultimoExito": "2026-12-01T02:23:28.980Z",
+      "ultimoIntento": "2026-12-01T19:58:30.913Z",
+      "ultimoExito": "2026-12-01T19:58:30.914Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -724,18 +724,18 @@
      "clave": "fred-PZINCUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PZINCUSDM",
      "ultimo": [
-      "2026-09-01",
-      4020.549047619048
+      "2026-10-01",
+      3817.5968181818
      ],
      "anterior": [
-      "2026-08-01",
-      3884.5261904761905
+      "2026-09-01",
+      4015.7636363636
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.980Z",
-      "ultimoExito": "2026-12-01T02:23:28.981Z",
+      "ultimoIntento": "2026-12-01T19:58:30.914Z",
+      "ultimoExito": "2026-12-01T19:58:30.916Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -761,18 +761,18 @@
      "clave": "fred-PLEADUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PLEADUSDM",
      "ultimo": [
-      "2026-09-01",
-      1872.874761904762
+      "2026-10-01",
+      1859.7131818182
      ],
      "anterior": [
-      "2026-08-01",
-      1855.725238095238
+      "2026-09-01",
+      1871.2445454545
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.981Z",
-      "ultimoExito": "2026-12-01T02:23:28.981Z",
+      "ultimoIntento": "2026-12-01T19:58:30.916Z",
+      "ultimoExito": "2026-12-01T19:58:30.918Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -798,18 +798,18 @@
      "clave": "fred-PTINUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PTINUSDM",
      "ultimo": [
-      "2026-09-01",
-      53711.67666666667
+      "2026-10-01",
+      51696.305909090894
      ],
      "anterior": [
-      "2026-08-01",
-      55360.30952380952
+      "2026-09-01",
+      53714.3954545454
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.981Z",
-      "ultimoExito": "2026-12-01T02:23:28.981Z",
+      "ultimoIntento": "2026-12-01T19:58:30.918Z",
+      "ultimoExito": "2026-12-01T19:58:30.919Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -835,18 +835,18 @@
      "clave": "fred-PIORECRUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PIORECRUSDM",
      "ultimo": [
+      "2026-10-01",
+      94.3136363636
+     ],
+     "anterior": [
       "2026-09-01",
       100.4409090909091
      ],
-     "anterior": [
-      "2026-08-01",
-      99.61904761904762
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.981Z",
-      "ultimoExito": "2026-12-01T02:23:28.982Z",
+      "ultimoIntento": "2026-12-01T19:58:30.919Z",
+      "ultimoExito": "2026-12-01T19:58:30.919Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -908,18 +908,18 @@
      "clave": "fred-PWHEAMTUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PWHEAMTUSDM",
      "ultimo": [
+      "2026-10-01",
+      217.4910908317
+     ],
+     "anterior": [
       "2026-09-01",
       246.85180245
      ],
-     "anterior": [
-      "2026-08-01",
-      237.8554019809524
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.982Z",
-      "ultimoExito": "2026-12-01T02:23:28.982Z",
+      "ultimoIntento": "2026-12-01T19:58:30.919Z",
+      "ultimoExito": "2026-12-01T19:58:30.920Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -951,18 +951,18 @@
      "clave": "fred-PMAIZMTUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PMAIZMTUSDM",
      "ultimo": [
+      "2026-10-01",
+      216.923334375
+     ],
+     "anterior": [
       "2026-09-01",
       236.91612410714288
      ],
-     "anterior": [
-      "2026-08-01",
-      221.3034955803572
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.982Z",
-      "ultimoExito": "2026-12-01T02:23:28.982Z",
+      "ultimoIntento": "2026-12-01T19:58:30.920Z",
+      "ultimoExito": "2026-12-01T19:58:30.921Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -994,18 +994,18 @@
      "clave": "fred-PSOYBUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSOYBUSDM",
      "ultimo": [
+      "2026-10-01",
+      458.8316234249
+     ],
+     "anterior": [
       "2026-09-01",
       481.7223363582059
      ],
-     "anterior": [
-      "2026-08-01",
-      449.043925962608
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.982Z",
-      "ultimoExito": "2026-12-01T02:23:28.983Z",
+      "ultimoIntento": "2026-12-01T19:58:30.921Z",
+      "ultimoExito": "2026-12-01T19:58:30.922Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1031,18 +1031,18 @@
      "clave": "fred-PRICENPQUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PRICENPQUSDM",
      "ultimo": [
+      "2026-10-01",
+      467
+     ],
+     "anterior": [
       "2026-09-01",
       466.4545454545454
      ],
-     "anterior": [
-      "2026-08-01",
-      440.4285714285714
-     ],
-     "n": 197,
+     "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.983Z",
-      "ultimoExito": "2026-12-01T02:23:28.983Z",
+      "ultimoIntento": "2026-12-01T19:58:30.922Z",
+      "ultimoExito": "2026-12-01T19:58:30.922Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1068,18 +1068,18 @@
      "clave": "fred-PBARLUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PBARLUSDM",
      "ultimo": [
+      "2026-10-01",
+      125.7479360139
+     ],
+     "anterior": [
       "2026-09-01",
       125.1051854735405
      ],
-     "anterior": [
-      "2026-08-01",
-      124.1710257387747
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.983Z",
-      "ultimoExito": "2026-12-01T02:23:28.983Z",
+      "ultimoIntento": "2026-12-01T19:58:30.922Z",
+      "ultimoExito": "2026-12-01T19:58:30.923Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1114,8 +1114,8 @@
      "n": 285,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.983Z",
-      "ultimoExito": "2026-12-01T02:23:28.984Z",
+      "ultimoIntento": "2026-12-01T19:58:30.923Z",
+      "ultimoExito": "2026-12-01T19:58:30.923Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1141,18 +1141,18 @@
      "clave": "fred-PPOILUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PPOILUSDM",
      "ultimo": [
+      "2026-10-01",
+      1087.3633185446
+     ],
+     "anterior": [
       "2026-09-01",
       1133.128854318491
      ],
-     "anterior": [
-      "2026-08-01",
-      1131.585213143737
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.984Z",
-      "ultimoExito": "2026-12-01T02:23:28.984Z",
+      "ultimoIntento": "2026-12-01T19:58:30.923Z",
+      "ultimoExito": "2026-12-01T19:58:30.924Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1178,18 +1178,18 @@
      "clave": "fred-PSOILUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSOILUSDM",
      "ultimo": [
+      "2026-10-01",
+      1554.493724921
+     ],
+     "anterior": [
       "2026-09-01",
       1596.491412653566
      ],
-     "anterior": [
-      "2026-08-01",
-      1577.085584494794
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.984Z",
-      "ultimoExito": "2026-12-01T02:23:28.985Z",
+      "ultimoIntento": "2026-12-01T19:58:30.924Z",
+      "ultimoExito": "2026-12-01T19:58:30.924Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1215,18 +1215,18 @@
      "clave": "fred-PSMEAUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSMEAUSDM",
      "ultimo": [
+      "2026-10-01",
+      488.2560290976
+     ],
+     "anterior": [
       "2026-09-01",
       488.2656993089945
      ],
-     "anterior": [
-      "2026-08-01",
-      367.665544124595
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.985Z",
-      "ultimoExito": "2026-12-01T02:23:28.985Z",
+      "ultimoIntento": "2026-12-01T19:58:30.924Z",
+      "ultimoExito": "2026-12-01T19:58:30.925Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1252,18 +1252,18 @@
      "clave": "fred-PSUNOUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSUNOUSDM",
      "ultimo": [
+      "2026-10-01",
+      1698.9062499545
+     ],
+     "anterior": [
       "2026-09-01",
       1676.527083272727
      ],
-     "anterior": [
-      "2026-08-01",
-      1794.674008
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.985Z",
-      "ultimoExito": "2026-12-01T02:23:28.985Z",
+      "ultimoIntento": "2026-12-01T19:58:30.925Z",
+      "ultimoExito": "2026-12-01T19:58:30.925Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1289,18 +1289,18 @@
      "clave": "fred-POLVOILUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/POLVOILUSDM",
      "ultimo": [
+      "2026-10-01",
+      6146.64264
+     ],
+     "anterior": [
       "2026-09-01",
       6205.01161125
      ],
-     "anterior": [
-      "2026-08-01",
-      6261.785875714286
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.985Z",
-      "ultimoExito": "2026-12-01T02:23:28.986Z",
+      "ultimoIntento": "2026-12-01T19:58:30.925Z",
+      "ultimoExito": "2026-12-01T19:58:30.926Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1326,18 +1326,18 @@
      "clave": "fred-PROILUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PROILUSDM",
      "ultimo": [
+      "2026-10-01",
+      1422.6897727273
+     ],
+     "anterior": [
       "2026-09-01",
       1430.015013636364
      ],
-     "anterior": [
-      "2026-08-01",
-      1449.449233333333
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.986Z",
-      "ultimoExito": "2026-12-01T02:23:28.986Z",
+      "ultimoIntento": "2026-12-01T19:58:30.926Z",
+      "ultimoExito": "2026-12-01T19:58:30.926Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1363,18 +1363,18 @@
      "clave": "fred-PBEEFUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PBEEFUSDM",
      "ultimo": [
-      "2026-09-01",
-      300.6136363636364
+      "2026-10-01",
+      293.0454545455
      ],
      "anterior": [
-      "2026-08-01",
-      314.2380952380952
+      "2026-09-01",
+      300.4090909091
      ],
-     "n": 197,
+     "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.986Z",
-      "ultimoExito": "2026-12-01T02:23:28.986Z",
+      "ultimoIntento": "2026-12-01T19:58:30.926Z",
+      "ultimoExito": "2026-12-01T19:58:30.927Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1400,18 +1400,18 @@
      "clave": "fred-PPORKUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PPORKUSDM",
      "ultimo": [
+      "2026-10-01",
+      72.5770312586
+     ],
+     "anterior": [
       "2026-09-01",
       83.29203768136364
      ],
-     "anterior": [
-      "2026-08-01",
-      91.7002405652381
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.986Z",
-      "ultimoExito": "2026-12-01T02:23:28.987Z",
+      "ultimoIntento": "2026-12-01T19:58:30.927Z",
+      "ultimoExito": "2026-12-01T19:58:30.927Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1437,18 +1437,18 @@
      "clave": "fred-PPOULTUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PPOULTUSDM",
      "ultimo": [
+      "2026-10-01",
+      165.7414529974
+     ],
+     "anterior": [
       "2026-09-01",
       163.1823029951616
      ],
-     "anterior": [
-      "2026-08-01",
-      164.8704383486793
-     ],
-     "n": 285,
+     "n": 286,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.987Z",
-      "ultimoExito": "2026-12-01T02:23:28.987Z",
+      "ultimoIntento": "2026-12-01T19:58:30.927Z",
+      "ultimoExito": "2026-12-01T19:58:30.928Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1474,18 +1474,18 @@
      "clave": "fred-PLAMBUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PLAMBUSDM",
      "ultimo": [
+      "2026-10-01",
+      164.543160872
+     ],
+     "anterior": [
       "2026-09-01",
       166.0264192060991
      ],
-     "anterior": [
-      "2026-08-01",
-      168.1244724818638
-     ],
-     "n": 197,
+     "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.987Z",
-      "ultimoExito": "2026-12-01T02:23:28.987Z",
+      "ultimoIntento": "2026-12-01T19:58:30.928Z",
+      "ultimoExito": "2026-12-01T19:58:30.928Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1511,18 +1511,18 @@
      "clave": "fred-PSALMUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSALMUSDM",
      "ultimo": [
+      "2026-10-01",
+      7.8417673761
+     ],
+     "anterior": [
       "2026-09-01",
       7.577719818462025
      ],
-     "anterior": [
-      "2026-08-01",
-      7.806495938982282
-     ],
-     "n": 197,
+     "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.987Z",
-      "ultimoExito": "2026-12-01T02:23:28.988Z",
+      "ultimoIntento": "2026-12-01T19:58:30.928Z",
+      "ultimoExito": "2026-12-01T19:58:30.929Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1548,18 +1548,18 @@
      "clave": "fred-PSHRIUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSHRIUSDM",
      "ultimo": [
+      "2026-10-01",
+      7.327040971
+     ],
+     "anterior": [
       "2026-09-01",
       6.998634183
      ],
-     "anterior": [
-      "2026-08-01",
-      6.710866913
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.988Z",
-      "ultimoExito": "2026-12-01T02:23:28.988Z",
+      "ultimoIntento": "2026-12-01T19:58:30.929Z",
+      "ultimoExito": "2026-12-01T19:58:30.929Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1585,18 +1585,18 @@
      "clave": "fred-PCOFFOTMUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PCOFFOTMUSDM",
      "ultimo": [
-      "2026-09-01",
-      330.1219047619048
+      "2026-10-01",
+      335.1427272727
      ],
      "anterior": [
-      "2026-08-01",
-      360.6319047619048
+      "2026-09-01",
+      330.0345454545
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.988Z",
-      "ultimoExito": "2026-12-01T02:23:28.988Z",
+      "ultimoIntento": "2026-12-01T19:58:30.929Z",
+      "ultimoExito": "2026-12-01T19:58:30.929Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1611,18 +1611,18 @@
      "clave": "fred-PCOFFROBUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PCOFFROBUSDM",
      "ultimo": [
-      "2026-09-01",
-      167.5071428571429
+      "2026-10-01",
+      164.2454545455
      ],
      "anterior": [
-      "2026-08-01",
-      180.53619047619048
+      "2026-09-01",
+      167.5077272727
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.988Z",
-      "ultimoExito": "2026-12-01T02:23:28.989Z",
+      "ultimoIntento": "2026-12-01T19:58:30.929Z",
+      "ultimoExito": "2026-12-01T19:58:30.930Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1648,18 +1648,18 @@
      "clave": "fred-PCOCOUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PCOCOUSDM",
      "ultimo": [
-      "2026-09-01",
-      5918.981427980948
+      "2026-10-01",
+      5741.8164353153
      ],
      "anterior": [
-      "2026-08-01",
-      5990.497009722438
+      "2026-09-01",
+      5898.1347846263
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.989Z",
-      "ultimoExito": "2026-12-01T02:23:28.989Z",
+      "ultimoIntento": "2026-12-01T19:58:30.930Z",
+      "ultimoExito": "2026-12-01T19:58:30.931Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1691,18 +1691,18 @@
      "clave": "fred-PSUGAISAUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PSUGAISAUSDM",
      "ultimo": [
-      "2026-09-01",
-      17.93714285714286
+      "2026-10-01",
+      20.2186363636
      ],
      "anterior": [
-      "2026-08-01",
-      16.82619047619048
+      "2026-09-01",
+      17.9231818182
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.989Z",
-      "ultimoExito": "2026-12-01T02:23:28.989Z",
+      "ultimoIntento": "2026-12-01T19:58:30.931Z",
+      "ultimoExito": "2026-12-01T19:58:30.931Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1728,18 +1728,18 @@
      "clave": "fred-PCOTTINDUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PCOTTINDUSDM",
      "ultimo": [
-      "2026-09-01",
-      95.8404761904762
+      "2026-10-01",
+      90.8227272727
      ],
      "anterior": [
-      "2026-08-01",
-      95.61428571428571
+      "2026-09-01",
+      95.7272727273
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.989Z",
-      "ultimoExito": "2026-12-01T02:23:28.990Z",
+      "ultimoIntento": "2026-12-01T19:58:30.931Z",
+      "ultimoExito": "2026-12-01T19:58:30.932Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1765,18 +1765,18 @@
      "clave": "fred-PRUBBUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PRUBBUSDM",
      "ultimo": [
-      "2026-09-01",
-      125.0750048275246
+      "2026-10-01",
+      129.2760409751
      ],
      "anterior": [
-      "2026-08-01",
-      124.8762879338671
+      "2026-09-01",
+      125.1215422819
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.990Z",
-      "ultimoExito": "2026-12-01T02:23:28.990Z",
+      "ultimoIntento": "2026-12-01T19:58:30.932Z",
+      "ultimoExito": "2026-12-01T19:58:30.932Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1802,18 +1802,18 @@
      "clave": "fred-PTEAUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PTEAUSDM",
      "ultimo": [
+      "2026-10-01",
+      307.40079265
+     ],
+     "anterior": [
       "2026-09-01",
       310.2137725909091
      ],
-     "anterior": [
-      "2026-08-01",
-      294.0864149428571
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.990Z",
-      "ultimoExito": "2026-12-01T02:23:28.990Z",
+      "ultimoIntento": "2026-12-01T19:58:30.932Z",
+      "ultimoExito": "2026-12-01T19:58:30.933Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1839,18 +1839,18 @@
      "clave": "fred-PORANGUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PORANGUSDM",
      "ultimo": [
-      "2026-09-01",
-      1.424333333333333
+      "2026-10-01",
+      1.4103863636
      ],
      "anterior": [
-      "2026-08-01",
-      1.454452380952381
+      "2026-09-01",
+      1.4285454545
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.990Z",
-      "ultimoExito": "2026-12-01T02:23:28.991Z",
+      "ultimoIntento": "2026-12-01T19:58:30.933Z",
+      "ultimoExito": "2026-12-01T19:58:30.933Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1876,18 +1876,18 @@
      "clave": "fred-PBANSOPUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PBANSOPUSDM",
      "ultimo": [
+      "2026-10-01",
+      1187.8453091708
+     ],
+     "anterior": [
       "2026-09-01",
       1135.108021129261
      ],
-     "anterior": [
-      "2026-08-01",
-      1104.972383045015
-     ],
-     "n": 197,
+     "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.991Z",
-      "ultimoExito": "2026-12-01T02:23:28.991Z",
+      "ultimoIntento": "2026-12-01T19:58:30.933Z",
+      "ultimoExito": "2026-12-01T19:58:30.934Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1913,18 +1913,18 @@
      "clave": "fred-PLOGOREUSDM",
      "fuenteUrl": "https://fred.stlouisfed.org/series/PLOGOREUSDM",
      "ultimo": [
-      "2026-09-01",
-      242.2117066
+      "2026-10-01",
+      195.0749314
      ],
      "anterior": [
-      "2026-08-01",
-      242.2117066
+      "2026-09-01",
+      195.0749314
      ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.991Z",
-      "ultimoExito": "2026-12-01T02:23:28.991Z",
+      "ultimoIntento": "2026-12-01T19:58:30.934Z",
+      "ultimoExito": "2026-12-01T19:58:30.934Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1959,8 +1959,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.991Z",
-      "ultimoExito": "2026-12-01T02:23:28.992Z",
+      "ultimoIntento": "2026-12-01T19:58:30.934Z",
+      "ultimoExito": "2026-12-01T19:58:30.935Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1995,8 +1995,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.992Z",
-      "ultimoExito": "2026-12-01T02:23:28.992Z",
+      "ultimoIntento": "2026-12-01T19:58:30.935Z",
+      "ultimoExito": "2026-12-01T19:58:30.935Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2031,8 +2031,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.992Z",
-      "ultimoExito": "2026-12-01T02:23:28.992Z",
+      "ultimoIntento": "2026-12-01T19:58:30.935Z",
+      "ultimoExito": "2026-12-01T19:58:30.936Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2067,8 +2067,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.992Z",
-      "ultimoExito": "2026-12-01T02:23:28.993Z",
+      "ultimoIntento": "2026-12-01T19:58:30.936Z",
+      "ultimoExito": "2026-12-01T19:58:30.936Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2103,8 +2103,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-01T02:23:28.993Z",
-      "ultimoExito": "2026-12-01T02:23:28.993Z",
+      "ultimoIntento": "2026-12-01T19:58:30.936Z",
+      "ultimoExito": "2026-12-01T19:58:30.937Z",
       "ultimoError": null,
       "verificada": true
      }
