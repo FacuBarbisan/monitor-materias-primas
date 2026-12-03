@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-02T16:15:01.355Z",
- "ultimoCiclo": "2026-12-02T16:15:01.355Z",
+ "generado": "2026-12-03T18:18:08.072Z",
+ "ultimoCiclo": "2026-12-03T18:18:08.072Z",
  "cadaMin": 360,
  "categorias": {
   "energia": "Energía",
@@ -17,8 +17,8 @@
    "nombre": "FRED (Fed de St. Louis)",
    "url": "https://fred.stlouisfed.org/",
    "licencia": "Datos públicos; las series P…USDM provienen del FMI (Primary Commodity Prices).",
-   "ultimoIntento": "2026-12-02T16:14:24.719Z",
-   "ultimoExito": "2026-12-02T16:15:01.323Z",
+   "ultimoIntento": "2026-12-03T18:17:31.824Z",
+   "ultimoExito": "2026-12-03T18:18:08.045Z",
    "ultimoError": null,
    "seriesOk": 43,
    "seriesError": 0
@@ -27,17 +27,17 @@
    "nombre": "EIA (Administración de Información Energética de EE. UU.)",
    "url": "https://www.eia.gov/opendata/",
    "licencia": "Datos públicos del gobierno de EE. UU.",
-   "ultimoIntento": "2026-12-02T16:13:54.439Z",
-   "ultimoExito": "2026-12-01T19:57:54.327Z",
-   "ultimoError": "The operation was aborted due to timeout",
+   "ultimoIntento": "2026-12-03T18:17:26.776Z",
+   "ultimoExito": "2026-12-03T18:17:31.503Z",
+   "ultimoError": null,
    "usaClaveDemo": true
   },
   "wb": {
    "nombre": "Banco Mundial – Pink Sheet",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
    "licencia": "CC BY 4.0. Fuente: World Bank Commodity Price Data (The Pink Sheet).",
-   "ultimoIntento": "2026-12-02T16:14:24.441Z",
-   "ultimoExito": "2026-12-02T16:14:24.719Z",
+   "ultimoIntento": "2026-12-03T18:17:31.503Z",
+   "ultimoExito": "2026-12-03T18:17:31.824Z",
    "ultimoError": null,
    "archivo": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   }
@@ -68,19 +68,19 @@
      "clave": "eia-RWTC",
      "fuenteUrl": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
      "ultimo": [
-      "2026-11-24",
-      82.24
+      "2026-12-01",
+      86.72
      ],
      "anterior": [
-      "2026-11-23",
-      81.42
+      "2026-11-30",
+      82.77
      ],
-     "n": 1243,
+     "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.323Z",
-      "ultimoExito": "2026-12-01T19:58:30.894Z",
-      "ultimoError": "The operation was aborted due to timeout",
+      "ultimoIntento": "2026-12-03T18:18:08.045Z",
+      "ultimoExito": "2026-12-03T18:18:08.047Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -111,19 +111,19 @@
      "clave": "eia-RBRTE",
      "fuenteUrl": "https://www.eia.gov/dnav/pet/pet_pri_spt_s1_d.htm",
      "ultimo": [
-      "2026-11-24",
-      91.8
+      "2026-12-01",
+      98.28
      ],
      "anterior": [
-      "2026-11-23",
-      91.2
+      "2026-11-30",
+      99.13
      ],
-     "n": 1254,
+     "n": 1257,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.323Z",
-      "ultimoExito": "2026-12-01T19:58:30.894Z",
-      "ultimoError": "The operation was aborted due to timeout",
+      "ultimoIntento": "2026-12-03T18:18:08.047Z",
+      "ultimoExito": "2026-12-03T18:18:08.048Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -154,18 +154,18 @@
      "clave": "fred-DHHNGSP",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DHHNGSP",
      "ultimo": [
-      "2026-11-24",
-      3.3
+      "2026-12-01",
+      3.14
      ],
      "anterior": [
-      "2026-11-23",
-      3.28
+      "2026-11-30",
+      3.1
      ],
-     "n": 1244,
+     "n": 1247,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.323Z",
-      "ultimoExito": "2026-12-02T16:15:01.329Z",
+      "ultimoIntento": "2026-12-03T18:18:08.048Z",
+      "ultimoExito": "2026-12-03T18:18:08.049Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -190,8 +190,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.329Z",
-      "ultimoExito": "2026-12-02T16:15:01.330Z",
+      "ultimoIntento": "2026-12-03T18:18:08.049Z",
+      "ultimoExito": "2026-12-03T18:18:08.049Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -216,8 +216,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.330Z",
-      "ultimoExito": "2026-12-02T16:15:01.330Z",
+      "ultimoIntento": "2026-12-03T18:18:08.049Z",
+      "ultimoExito": "2026-12-03T18:18:08.050Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -253,8 +253,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.330Z",
-      "ultimoExito": "2026-12-02T16:15:01.331Z",
+      "ultimoIntento": "2026-12-03T18:18:08.050Z",
+      "ultimoExito": "2026-12-03T18:18:08.050Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -280,18 +280,18 @@
      "clave": "fred-DGASNYH",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DGASNYH",
      "ultimo": [
-      "2026-11-24",
-      2.237
+      "2026-12-01",
+      2.347
      ],
      "anterior": [
-      "2026-11-23",
-      2.2
+      "2026-11-30",
+      2.213
      ],
-     "n": 1243,
+     "n": 1246,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.331Z",
-      "ultimoExito": "2026-12-02T16:15:01.332Z",
+      "ultimoIntento": "2026-12-03T18:18:08.050Z",
+      "ultimoExito": "2026-12-03T18:18:08.051Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -317,18 +317,18 @@
      "clave": "fred-DHOILNYH",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DHOILNYH",
      "ultimo": [
-      "2026-11-24",
-      3.603
+      "2026-12-01",
+      3.654
      ],
      "anterior": [
-      "2026-11-23",
-      3.616
+      "2026-11-30",
+      3.539
      ],
-     "n": 1243,
+     "n": 1246,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.332Z",
-      "ultimoExito": "2026-12-02T16:15:01.333Z",
+      "ultimoIntento": "2026-12-03T18:18:08.051Z",
+      "ultimoExito": "2026-12-03T18:18:08.052Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -354,18 +354,18 @@
      "clave": "fred-DJFUELUSGULF",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DJFUELUSGULF",
      "ultimo": [
-      "2026-11-24",
-      3.397
+      "2026-12-01",
+      3.338
      ],
      "anterior": [
-      "2026-11-23",
-      3.397
+      "2026-11-30",
+      3.236
      ],
-     "n": 1243,
+     "n": 1246,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.333Z",
-      "ultimoExito": "2026-12-02T16:15:01.333Z",
+      "ultimoIntento": "2026-12-03T18:18:08.052Z",
+      "ultimoExito": "2026-12-03T18:18:08.053Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -391,18 +391,18 @@
      "clave": "fred-DPROPANEMBTX",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DPROPANEMBTX",
      "ultimo": [
-      "2026-11-24",
-      0.974
+      "2026-12-01",
+      1.023
      ],
      "anterior": [
-      "2026-11-23",
-      0.981
+      "2026-11-30",
+      1.008
      ],
-     "n": 1242,
+     "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.333Z",
-      "ultimoExito": "2026-12-02T16:15:01.334Z",
+      "ultimoIntento": "2026-12-03T18:18:08.053Z",
+      "ultimoExito": "2026-12-03T18:18:08.053Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -438,8 +438,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.334Z",
-      "ultimoExito": "2026-12-02T16:15:01.335Z",
+      "ultimoIntento": "2026-12-03T18:18:08.053Z",
+      "ultimoExito": "2026-12-03T18:18:08.054Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -470,18 +470,18 @@
      "clave": "wb-Gold",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      3821
+     ],
+     "anterior": [
       "2026-10-01",
       4105
      ],
-     "anterior": [
-      "2026-09-01",
-      4319
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.335Z",
-      "ultimoExito": "2026-12-02T16:15:01.336Z",
+      "ultimoIntento": "2026-12-03T18:18:08.054Z",
+      "ultimoExito": "2026-12-03T18:18:08.054Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -512,18 +512,18 @@
      "clave": "wb-Silver",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      47.4
+     ],
+     "anterior": [
       "2026-10-01",
       57
      ],
-     "anterior": [
-      "2026-09-01",
-      64.6
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.336Z",
-      "ultimoExito": "2026-12-02T16:15:01.336Z",
+      "ultimoIntento": "2026-12-03T18:18:08.054Z",
+      "ultimoExito": "2026-12-03T18:18:08.055Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -554,18 +554,18 @@
      "clave": "wb-Platinum",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      1421
+     ],
+     "anterior": [
       "2026-10-01",
       1621
      ],
-     "anterior": [
-      "2026-09-01",
-      1784
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.336Z",
-      "ultimoExito": "2026-12-02T16:15:01.337Z",
+      "ultimoIntento": "2026-12-03T18:18:08.055Z",
+      "ultimoExito": "2026-12-03T18:18:08.055Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -623,8 +623,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.337Z",
-      "ultimoExito": "2026-12-02T16:15:01.337Z",
+      "ultimoIntento": "2026-12-03T18:18:08.055Z",
+      "ultimoExito": "2026-12-03T18:18:08.055Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -660,8 +660,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.337Z",
-      "ultimoExito": "2026-12-02T16:15:01.338Z",
+      "ultimoIntento": "2026-12-03T18:18:08.055Z",
+      "ultimoExito": "2026-12-03T18:18:08.056Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -697,8 +697,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.338Z",
-      "ultimoExito": "2026-12-02T16:15:01.338Z",
+      "ultimoIntento": "2026-12-03T18:18:08.056Z",
+      "ultimoExito": "2026-12-03T18:18:08.056Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -734,8 +734,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.338Z",
-      "ultimoExito": "2026-12-02T16:15:01.339Z",
+      "ultimoIntento": "2026-12-03T18:18:08.056Z",
+      "ultimoExito": "2026-12-03T18:18:08.057Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -771,8 +771,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.339Z",
-      "ultimoExito": "2026-12-02T16:15:01.339Z",
+      "ultimoIntento": "2026-12-03T18:18:08.057Z",
+      "ultimoExito": "2026-12-03T18:18:08.057Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -808,8 +808,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.339Z",
-      "ultimoExito": "2026-12-02T16:15:01.340Z",
+      "ultimoIntento": "2026-12-03T18:18:08.057Z",
+      "ultimoExito": "2026-12-03T18:18:08.058Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -845,8 +845,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.340Z",
-      "ultimoExito": "2026-12-02T16:15:01.340Z",
+      "ultimoIntento": "2026-12-03T18:18:08.058Z",
+      "ultimoExito": "2026-12-03T18:18:08.058Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -918,8 +918,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.340Z",
-      "ultimoExito": "2026-12-02T16:15:01.341Z",
+      "ultimoIntento": "2026-12-03T18:18:08.058Z",
+      "ultimoExito": "2026-12-03T18:18:08.059Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -961,8 +961,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.341Z",
-      "ultimoExito": "2026-12-02T16:15:01.341Z",
+      "ultimoIntento": "2026-12-03T18:18:08.059Z",
+      "ultimoExito": "2026-12-03T18:18:08.059Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1004,8 +1004,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.341Z",
-      "ultimoExito": "2026-12-02T16:15:01.342Z",
+      "ultimoIntento": "2026-12-03T18:18:08.059Z",
+      "ultimoExito": "2026-12-03T18:18:08.060Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1041,8 +1041,8 @@
      "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.342Z",
-      "ultimoExito": "2026-12-02T16:15:01.342Z",
+      "ultimoIntento": "2026-12-03T18:18:08.060Z",
+      "ultimoExito": "2026-12-03T18:18:08.060Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1078,8 +1078,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.342Z",
-      "ultimoExito": "2026-12-02T16:15:01.342Z",
+      "ultimoIntento": "2026-12-03T18:18:08.060Z",
+      "ultimoExito": "2026-12-03T18:18:08.060Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1114,8 +1114,8 @@
      "n": 284,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.342Z",
-      "ultimoExito": "2026-12-02T16:15:01.343Z",
+      "ultimoIntento": "2026-12-03T18:18:08.061Z",
+      "ultimoExito": "2026-12-03T18:18:08.061Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1151,8 +1151,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.343Z",
-      "ultimoExito": "2026-12-02T16:15:01.343Z",
+      "ultimoIntento": "2026-12-03T18:18:08.061Z",
+      "ultimoExito": "2026-12-03T18:18:08.061Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1188,8 +1188,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.343Z",
-      "ultimoExito": "2026-12-02T16:15:01.344Z",
+      "ultimoIntento": "2026-12-03T18:18:08.061Z",
+      "ultimoExito": "2026-12-03T18:18:08.062Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1225,8 +1225,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.344Z",
-      "ultimoExito": "2026-12-02T16:15:01.344Z",
+      "ultimoIntento": "2026-12-03T18:18:08.062Z",
+      "ultimoExito": "2026-12-03T18:18:08.062Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1262,8 +1262,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.344Z",
-      "ultimoExito": "2026-12-02T16:15:01.345Z",
+      "ultimoIntento": "2026-12-03T18:18:08.062Z",
+      "ultimoExito": "2026-12-03T18:18:08.063Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1299,8 +1299,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.345Z",
-      "ultimoExito": "2026-12-02T16:15:01.345Z",
+      "ultimoIntento": "2026-12-03T18:18:08.063Z",
+      "ultimoExito": "2026-12-03T18:18:08.063Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1336,8 +1336,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.345Z",
-      "ultimoExito": "2026-12-02T16:15:01.346Z",
+      "ultimoIntento": "2026-12-03T18:18:08.063Z",
+      "ultimoExito": "2026-12-03T18:18:08.063Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1373,8 +1373,8 @@
      "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.346Z",
-      "ultimoExito": "2026-12-02T16:15:01.346Z",
+      "ultimoIntento": "2026-12-03T18:18:08.063Z",
+      "ultimoExito": "2026-12-03T18:18:08.064Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1410,8 +1410,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.346Z",
-      "ultimoExito": "2026-12-02T16:15:01.346Z",
+      "ultimoIntento": "2026-12-03T18:18:08.064Z",
+      "ultimoExito": "2026-12-03T18:18:08.064Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1447,8 +1447,8 @@
      "n": 286,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.346Z",
-      "ultimoExito": "2026-12-02T16:15:01.347Z",
+      "ultimoIntento": "2026-12-03T18:18:08.064Z",
+      "ultimoExito": "2026-12-03T18:18:08.065Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1484,8 +1484,8 @@
      "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.347Z",
-      "ultimoExito": "2026-12-02T16:15:01.347Z",
+      "ultimoIntento": "2026-12-03T18:18:08.065Z",
+      "ultimoExito": "2026-12-03T18:18:08.065Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1521,8 +1521,8 @@
      "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.347Z",
-      "ultimoExito": "2026-12-02T16:15:01.348Z",
+      "ultimoIntento": "2026-12-03T18:18:08.065Z",
+      "ultimoExito": "2026-12-03T18:18:08.065Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1558,8 +1558,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.348Z",
-      "ultimoExito": "2026-12-02T16:15:01.348Z",
+      "ultimoIntento": "2026-12-03T18:18:08.065Z",
+      "ultimoExito": "2026-12-03T18:18:08.066Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1595,8 +1595,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.348Z",
-      "ultimoExito": "2026-12-02T16:15:01.349Z",
+      "ultimoIntento": "2026-12-03T18:18:08.066Z",
+      "ultimoExito": "2026-12-03T18:18:08.066Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1621,8 +1621,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.349Z",
-      "ultimoExito": "2026-12-02T16:15:01.349Z",
+      "ultimoIntento": "2026-12-03T18:18:08.066Z",
+      "ultimoExito": "2026-12-03T18:18:08.067Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1658,8 +1658,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.349Z",
-      "ultimoExito": "2026-12-02T16:15:01.349Z",
+      "ultimoIntento": "2026-12-03T18:18:08.067Z",
+      "ultimoExito": "2026-12-03T18:18:08.067Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1701,8 +1701,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.350Z",
-      "ultimoExito": "2026-12-02T16:15:01.350Z",
+      "ultimoIntento": "2026-12-03T18:18:08.067Z",
+      "ultimoExito": "2026-12-03T18:18:08.068Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1738,8 +1738,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.350Z",
-      "ultimoExito": "2026-12-02T16:15:01.350Z",
+      "ultimoIntento": "2026-12-03T18:18:08.068Z",
+      "ultimoExito": "2026-12-03T18:18:08.068Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1775,8 +1775,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.350Z",
-      "ultimoExito": "2026-12-02T16:15:01.351Z",
+      "ultimoIntento": "2026-12-03T18:18:08.068Z",
+      "ultimoExito": "2026-12-03T18:18:08.068Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1812,8 +1812,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.351Z",
-      "ultimoExito": "2026-12-02T16:15:01.351Z",
+      "ultimoIntento": "2026-12-03T18:18:08.068Z",
+      "ultimoExito": "2026-12-03T18:18:08.069Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1849,8 +1849,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.351Z",
-      "ultimoExito": "2026-12-02T16:15:01.352Z",
+      "ultimoIntento": "2026-12-03T18:18:08.069Z",
+      "ultimoExito": "2026-12-03T18:18:08.069Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1886,8 +1886,8 @@
      "n": 198,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.352Z",
-      "ultimoExito": "2026-12-02T16:15:01.352Z",
+      "ultimoIntento": "2026-12-03T18:18:08.069Z",
+      "ultimoExito": "2026-12-03T18:18:08.070Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1923,8 +1923,8 @@
      "n": 358,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.352Z",
-      "ultimoExito": "2026-12-02T16:15:01.352Z",
+      "ultimoIntento": "2026-12-03T18:18:08.070Z",
+      "ultimoExito": "2026-12-03T18:18:08.070Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1949,18 +1949,18 @@
      "clave": "wb-Urea",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      414.4
+     ],
+     "anterior": [
       "2026-10-01",
       420
      ],
-     "anterior": [
-      "2026-09-01",
-      407.5
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.353Z",
-      "ultimoExito": "2026-12-02T16:15:01.353Z",
+      "ultimoIntento": "2026-12-03T18:18:08.070Z",
+      "ultimoExito": "2026-12-03T18:18:08.071Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1985,18 +1985,18 @@
      "clave": "wb-DAP",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      779.8
+     ],
+     "anterior": [
       "2026-10-01",
       803.1
      ],
-     "anterior": [
-      "2026-09-01",
-      800.6
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.353Z",
-      "ultimoExito": "2026-12-02T16:15:01.353Z",
+      "ultimoIntento": "2026-12-03T18:18:08.071Z",
+      "ultimoExito": "2026-12-03T18:18:08.071Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2021,18 +2021,18 @@
      "clave": "wb-TSP",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      675.6
+     ],
+     "anterior": [
       "2026-10-01",
       692
      ],
-     "anterior": [
-      "2026-09-01",
-      690
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.353Z",
-      "ultimoExito": "2026-12-02T16:15:01.354Z",
+      "ultimoIntento": "2026-12-03T18:18:08.071Z",
+      "ultimoExito": "2026-12-03T18:18:08.071Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2057,18 +2057,18 @@
      "clave": "wb-Potassium_chloride",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      354.3
+     ],
+     "anterior": [
       "2026-10-01",
       357.5
      ],
-     "anterior": [
-      "2026-09-01",
-      367.5
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.354Z",
-      "ultimoExito": "2026-12-02T16:15:01.354Z",
+      "ultimoIntento": "2026-12-03T18:18:08.071Z",
+      "ultimoExito": "2026-12-03T18:18:08.072Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2093,18 +2093,18 @@
      "clave": "wb-Phosphate_rock",
      "fuenteUrl": "https://www.worldbank.org/en/research/commodity-markets",
      "ultimo": [
+      "2026-11-01",
+      130
+     ],
+     "anterior": [
       "2026-10-01",
       170
      ],
-     "anterior": [
-      "2026-09-01",
-      170
-     ],
-     "n": 358,
+     "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-02T16:15:01.354Z",
-      "ultimoExito": "2026-12-02T16:15:01.355Z",
+      "ultimoIntento": "2026-12-03T18:18:08.072Z",
+      "ultimoExito": "2026-12-03T18:18:08.072Z",
       "ultimoError": null,
       "verificada": true
      }
