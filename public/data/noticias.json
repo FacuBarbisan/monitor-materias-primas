@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-13T02:03:26.023Z",
+ "generado": "2026-12-13T16:06:59.586Z",
  "diasRetencion": 10,
  "modoPrueba": false,
  "catalogo": {
@@ -790,6 +790,1032 @@
  },
  "items": [
   {
+   "id": "4eb468d6688a",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Germany’s Renewable Energy Boom Enters a Critical New Phase",
+   "link": "https://oilprice.com/Energy/Energy-General/Germanys-Renewable-Energy-Boom-Enters-a-Critical-New-Phase.html",
+   "fecha": "2026-12-13T16:00:00.000Z",
+   "obtenido": "2026-12-13T16:06:18.318Z",
+   "fechaEstimada": false,
+   "extracto": "Germany has ambitious plans for its renewable energy sector, following over two decades of successful renewable energy growth and decarbonisation. The government plans to continue providing financial incentives to encourage private investment in the sector, which is expected to help accelerate the deployment of more…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "de"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "actividad",
+    "energia"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g4eb468d6688a"
+  },
+  {
+   "id": "de146dfe738a",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Iran’s authorities defiant as US eyes squeezed Chinese oil exports",
+   "link": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports?traffic_source=rss",
+   "fecha": "2026-12-13T15:41:55.000Z",
+   "obtenido": "2026-12-13T16:06:17.573Z",
+   "fechaEstimada": false,
+   "extracto": "China has reduced consumption and bought from other suppliers, but is expected to resume Iranian imports.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "ir",
+    "cn",
+    "us"
+   ],
+   "regiones": [
+    "me",
+    "as",
+    "na"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "oil exports",
+    "brent": "oil exports"
+   },
+   "temas": [
+    "comercio"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gde146dfe738a"
+  },
+  {
+   "id": "b101f7c002d8",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Eisenkot takes over as autopilot strikes hit Gaza’s shrinking ‘kill zone’",
+   "link": "https://www.aljazeera.com/news/2026/12/13/eisenkot-takes-over-as-autopilot-strikes-hit-gazas-shrinking-kill?traffic_source=rss",
+   "fecha": "2026-12-13T15:35:31.000Z",
+   "obtenido": "2026-12-13T16:06:17.574Z",
+   "fechaEstimada": false,
+   "extracto": "Israel’s new PM puts Gaza strikes on military autopilot as creeping berms lock 65 percent of Gaza Strip off limits.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "il",
+    "ps"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gb101f7c002d8"
+  },
+  {
+   "id": "d4be0beb695a",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "“Ningún plan ganadero iba a funcionar prohibiendo exportaciones de carne”",
+   "link": "https://www.infocampo.com.ar/ningun-plan-ganadero-iba-a-funcionar-prohibiendo-exportaciones-de-carne/",
+   "fecha": "2026-12-13T14:49:48.000Z",
+   "obtenido": "2026-12-13T16:06:18.487Z",
+   "fechaEstimada": false,
+   "extracto": "En la última edición de Agro Management, el subsecretario de Producción Agropecuaria y Forestal de la Nación, Manuel Chiappe, habló sobre las medidas que está tomando el Gobierno para impulsar al agro, e hizo especial foco en el crecimiento de la ganadería.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "madera"
+   ],
+   "categorias": [
+    "agricolas"
+   ],
+   "coincidencias": {
+    "madera": "forestal"
+   },
+   "temas": [
+    "actividad",
+    "comercio"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar las compras de importadores o el consumo de alimentos."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gd4be0beb695a"
+  },
+  {
+   "id": "fb9afe90e47a",
+   "fuente": "f24_economia",
+   "fuenteNombre": "France 24 Español – Economía",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Ormuz: el bloqueo que sacudió la economía mundial",
+   "link": "https://www.france24.com/es/programas/lo-m%C3%A1s-destacado-de-2026/20261213-ormuz-el-bloqueo-que-sacudi%C3%B3-la-econom%C3%ADa-mundial",
+   "fecha": "2026-12-13T14:15:13.000Z",
+   "obtenido": "2026-12-13T16:06:17.237Z",
+   "fechaEstimada": false,
+   "extracto": "El bloqueo del estrecho de Ormuz alteró el comercio energético mundial y obligó a las compañías a buscar rutas alternativas para transportar petróleo y gas a distintas partes del mundo. Arabia Saudita y Emiratos Árabes Unidos recurrieron a sus oleoductos, mientras América Latina encontró oportunidades en los precios…",
+   "imagen": "https://s.france24.com/media/display/fd46e11e-f4d8-11f1-84f0-f11af202405b/w:1024/p:16x9/WEB-PORTADA-07DIC-ORMUZ-PETROLEO.png",
+   "imagenes": [
+    "https://s.france24.com/media/display/fd46e11e-f4d8-11f1-84f0-f11af202405b/w:1024/p:16x9/WEB-PORTADA-07DIC-ORMUZ-PETROLEO.png"
+   ],
+   "imagenCredito": "France 24 Español – Economía",
+   "tax": 5,
+   "paises": [
+    "sa",
+    "ae",
+    "ir"
+   ],
+   "regiones": [
+    "me",
+    "latam",
+    "global"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "petroleo",
+    "brent": "petroleo"
+   },
+   "temas": [
+    "actividad",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "gfb9afe90e47a"
+  },
+  {
+   "id": "8a239ed43bb0",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Israel’s Eisenkot to establish inquiry into October 7 attack failures",
+   "link": "https://www.aljazeera.com/news/2026/12/13/israels-eisenkot-to-establish-inquiry-into-october-7-attack-failures?traffic_source=rss",
+   "fecha": "2026-12-13T14:13:37.000Z",
+   "obtenido": "2026-12-13T16:06:17.575Z",
+   "fechaEstimada": false,
+   "extracto": "The new prime minister campaigned on delivering an independent inquiry, which his predecessor Netanyahu had resisted.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "il"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g8a239ed43bb0"
+  },
+  {
+   "id": "8ad885cc7a08",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del maíz en Rosario hoy 13 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-maiz-hoy-13-diciembre-2026/",
+   "fecha": "2026-12-13T14:06:21.000Z",
+   "obtenido": "2026-12-13T16:06:18.487Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización de maíz, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "maiz"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "maiz": "maiz"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g3b15b1668226"
+  },
+  {
+   "id": "4fdc656b14f3",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del Trigo en Rosario hoy 13 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-trigo-hoy-13-diciembre-2026/",
+   "fecha": "2026-12-13T14:06:03.000Z",
+   "obtenido": "2026-12-13T16:06:18.488Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización del trigo, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "trigo"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "trigo": "trigo"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g3b15b1668226"
+  },
+  {
+   "id": "8bacb77e6251",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del Girasol en Rosario hoy 13 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-girasol-hoy-13-diciembre-2026/",
+   "fecha": "2026-12-13T14:05:49.000Z",
+   "obtenido": "2026-12-13T16:06:18.488Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización del Girasol, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "aceite_girasol"
+   ],
+   "categorias": [
+    "aceites"
+   ],
+   "coincidencias": {
+    "aceite_girasol": "girasol"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g3b15b1668226"
+  },
+  {
+   "id": "238ae2c35d35",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio de la Soja en Rosario hoy 13 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-de-la-soja-hoy-13-diciembre-2026/",
+   "fecha": "2026-12-13T14:05:35.000Z",
+   "obtenido": "2026-12-13T16:06:18.488Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización de soja, precio en tiempo real. Pizarra Rosario, cotización de cereales",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "soja"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "soja": "soja"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g3b15b1668226"
+  },
+  {
+   "id": "842d6eea7126",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del Sorgo en Rosario hoy 13 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-sorgo-hoy-13-diciembre-2026/",
+   "fecha": "2026-12-13T14:05:12.000Z",
+   "obtenido": "2026-12-13T16:06:18.488Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización del Sorgo, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "sorgo"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "sorgo": "sorgo"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g3b15b1668226"
+  },
+  {
+   "id": "11ac31c74c10",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "How will China’s navy balance Sichuan’s role as drone carrier and amphibious landing ship?",
+   "link": "https://www.scmp.com/news/china/military/article/3377885/how-will-chinas-navy-balance-sichuans-role-drone-carrier-and-amphibious-landing-ship",
+   "fecha": "2026-12-13T14:00:06.000Z",
+   "obtenido": "2026-12-13T16:06:18.105Z",
+   "fechaEstimada": false,
+   "extracto": "Hours before China’s premier defence show opened in Zhuhai last Monday, the PLA Navy announced that the Sichuan, the nation’s pioneering Type 076 drone carrier, would enter service soon. In the main exhibition hall, a model of the vessel with a number of drones and helicopters on the deck drew massive crowds…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/13a35c8b-94a0-44de-be86-579e095159e3_0973ff25.jpg?itok=BNPP87JW&v=1797149901",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/13a35c8b-94a0-44de-be86-579e095159e3_0973ff25.jpg?itok=BNPP87JW&v=1797149901"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g11ac31c74c10"
+  },
+  {
+   "id": "a615ac2e8c7e",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Houthi drone downed near Riyadh as fighting in Yemen’s Taiz intensifies",
+   "link": "https://www.aljazeera.com/news/2026/12/13/houthi-drone-downed-near-riyadh-as-fighting-in-yemens-taiz-intensifies?traffic_source=rss",
+   "fecha": "2026-12-13T13:54:56.000Z",
+   "obtenido": "2026-12-13T16:06:17.577Z",
+   "fechaEstimada": false,
+   "extracto": "Yemen's armed forces claim 68 attacks on Houthi positions in Taiz, on fourth day of fighting for control of city.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "sa",
+    "ye"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "ga615ac2e8c7e"
+  },
+  {
+   "id": "14ba56b8e12d",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "How war is reshaping business, trade and the economy in Sudan",
+   "link": "https://www.aljazeera.com/economy/2026/12/13/how-war-is-reshaping-business-trade-and-the-economy-in-sudan?traffic_source=rss",
+   "fecha": "2026-12-13T12:37:55.000Z",
+   "obtenido": "2026-12-13T16:06:17.578Z",
+   "fechaEstimada": false,
+   "extracto": "Companies in Sudan are struggling to do business in a country divided by war.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "actividad",
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g14ba56b8e12d"
+  },
+  {
+   "id": "ded3e6fdc4d2",
+   "fuente": "bbc_mundo",
+   "fuenteNombre": "BBC News Mundo",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Qué era la xenía, la obligación griega de tratar bien a los extraños que se contrapone a la xenofobia",
+   "link": "https://www.bbc.com/mundo/articles/c7839k9rydpo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-13T12:03:36.000Z",
+   "obtenido": "2026-12-13T16:06:17.348Z",
+   "fechaEstimada": false,
+   "extracto": "La ley sagrada de la hospitalidad, pasó de desatar la guerra de Troya en Homero a convertirse en pilar de la ciudad ideal de Platón.",
+   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9aa/live/0718ce00-aad8-11f1-aed2-8d6da8d75094.jpg",
+   "imagenes": [
+    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/f9aa/live/0718ce00-aad8-11f1-aed2-8d6da8d75094.jpg"
+   ],
+   "imagenCredito": "BBC News Mundo",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gded3e6fdc4d2"
+  },
+  {
+   "id": "4487e3a4e3c4",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Fuerza Aérea de Ucrania derriba 80 de 105 drones lanzados por Rusia",
+   "link": "https://www.dw.com/es/fuerza-aérea-de-ucrania-derriba-80-de-105-drones-lanzados-por-rusia/a-80212257?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-13T11:44:00.000Z",
+   "obtenido": "2026-12-13T16:06:19.045Z",
+   "fechaEstimada": false,
+   "extracto": "Las autoridades ucranianas reportaron daños en distintas localidades tras los ataques de los agresores. El presidente Zelenski pidió a la comunidad internacional no olvidar quién comenzó la guerra.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "ua",
+    "ru"
+   ],
+   "regiones": [
+    "eu",
+    "eurasia"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g4487e3a4e3c4"
+  },
+  {
+   "id": "1013d3ebdb9a",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Zhuhai air show: what did the world make of China’s latest military technology?",
+   "link": "https://www.scmp.com/news/china/military/article/3377894/zhuhai-air-show-what-did-world-make-chinas-latest-military-technology",
+   "fecha": "2026-12-13T11:00:30.000Z",
+   "obtenido": "2026-12-13T16:06:18.107Z",
+   "fechaEstimada": false,
+   "extracto": "As China’s largest air show closed on Sunday, international visitors and observers took stock of the rising power’s technological advances, with the exhibition offering potential arms buyers and strategic competitors fresh insights into the country’s military and industrial capabilities. The December 7-13 Airshow…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/593e2bd4-5aa0-4170-a152-9562e1d0f006_15a2ddbc.jpg?itok=48jkHmXz&v=1797158109",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/593e2bd4-5aa0-4170-a152-9562e1d0f006_15a2ddbc.jpg?itok=48jkHmXz&v=1797158109"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g1013d3ebdb9a"
+  },
+  {
+   "id": "d5c2f6270914",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Chinese refiner says oil demand has peaked: What it means for Gulf, others",
+   "link": "https://www.aljazeera.com/news/2026/12/13/chinese-refiner-says-oil-demand-has-peaked-what-it-means-for-gulf-others?traffic_source=rss",
+   "fecha": "2026-12-13T10:42:33.000Z",
+   "obtenido": "2026-12-13T16:06:17.580Z",
+   "fechaEstimada": false,
+   "extracto": "Oil producers from the Gulf region to Latin America have relied on Chinese demand for two decades. What happens now?",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as",
+    "latam",
+    "me"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "oil demand",
+    "brent": "oil demand"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "gd5c2f6270914"
+  },
+  {
+   "id": "0ba61395810b",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Taiwan quadruples US advisory budget to embed Pentagon expertise year-round",
+   "link": "https://www.scmp.com/news/china/military/article/3377892/taiwan-quadruples-us-advisory-budget-embed-pentagon-expertise-year-round",
+   "fecha": "2026-12-13T10:02:17.000Z",
+   "obtenido": "2026-12-13T16:06:18.107Z",
+   "fechaEstimada": false,
+   "extracto": "Taiwan is expanding US involvement in its military planning and command structures nearly fourfold under a new agreement signalling closer operational cooperation amid mounting military pressure from Beijing. Disclosed by Taiwan’s defence ministry on Wednesday, the NT$93.94 million (US$2.84 million) contract is…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/a925641b-72dd-4391-8edb-f162e0e69e1f_b24196c3.jpg?itok=l7nRWUV_&v=1797156128",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/a925641b-72dd-4391-8edb-f162e0e69e1f_b24196c3.jpg?itok=l7nRWUV_&v=1797156128"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "cn",
+    "tw",
+    "us"
+   ],
+   "regiones": [
+    "as",
+    "na"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "politica_fiscal",
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g0ba61395810b"
+  },
+  {
+   "id": "531bc2c2e549",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Irán: tres petroleros se incendiaron tras chocar con minas en Ormuz",
+   "link": "https://www.dw.com/es/irán-tres-petroleros-se-incendiaron-tras-chocar-con-minas-en-ormuz/a-80211600?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-13T09:28:00.000Z",
+   "obtenido": "2026-12-13T16:06:19.046Z",
+   "fechaEstimada": false,
+   "extracto": "La Guardia Revolucionaria aseguró que las embarcaciones navegaban por “rutas no autorizadas” y sufrieron daños pese a ser escoltadas por fuerzas estadounidenses.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "ir"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "mineria",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g531bc2c2e549"
+  },
+  {
+   "id": "4a7bcd73e826",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Burkina Faso expands Chinese-made arsenal with rocket and air-defence systems",
+   "link": "https://www.scmp.com/news/china/military/article/3377880/burkina-faso-expands-chinese-made-arsenal-rocket-and-air-defence-systems",
+   "fecha": "2026-12-13T07:19:32.000Z",
+   "obtenido": "2026-12-13T16:06:18.109Z",
+   "fechaEstimada": false,
+   "extracto": "Burkina Faso has added two advanced weapons systems to its growing arsenal of Chinese-made military equipment, highlighting Beijing’s expanding role in the West African arms market. The A200 long-range guided rocket launcher and what appeared to be an LY-80 medium-range air-defence system were among an array of…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c33be12a-e774-4a9f-a718-9535f25437ea_5d641866.jpg?itok=YjuCKb6Z&v=1797146362",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/13/c33be12a-e774-4a9f-a718-9535f25437ea_5d641866.jpg?itok=YjuCKb6Z&v=1797146362"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as",
+    "af"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g4a7bcd73e826"
+  },
+  {
+   "id": "324ccdc32718",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Why African students are choosing China for degrees – but not for jobs",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3377626/why-african-students-are-choosing-china-degrees-not-jobs",
+   "fecha": "2026-12-13T04:00:09.000Z",
+   "obtenido": "2026-12-13T16:06:18.110Z",
+   "fechaEstimada": false,
+   "extracto": "Benson Kamau spent years in China reading for his master’s degree on a scholarship – but he did not really want to stay on. He was eager instead to return to Kenya, where tour-guiding offered a chance to travel and put his Chinese skills to work. The 39-year-old is now a lecturer at the Confucius Institute at Kenyatta…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/fdb1af96-c280-428f-91ea-3c8ff612d9c1_0f825963.jpg?itok=hFD9I9Dz&v=1796908023",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/10/fdb1af96-c280-428f-91ea-3c8ff612d9c1_0f825963.jpg?itok=hFD9I9Dz&v=1796908023"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "ke",
+    "cn"
+   ],
+   "regiones": [
+    "af",
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "empleo"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g324ccdc32718"
+  },
+  {
+   "id": "1297381a575e",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Norcorea fijará como objetivos militares las bases de misiles de Japón",
+   "link": "https://www.dw.com/es/norcorea-fijará-como-objetivos-militares-las-bases-de-misiles-de-japón/a-80210984?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-13T03:25:00.000Z",
+   "obtenido": "2026-12-13T16:06:19.046Z",
+   "fechaEstimada": false,
+   "extracto": "La amenaza de Pyongyang surge tras el despliegue de un sistema de misiles de largo alcance Tipo 25 en la isla japonesa de Hokkaido, el viernes pasado.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "jp",
+    "kp"
+   ],
+   "regiones": [
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g1297381a575e"
+  },
+  {
+   "id": "e3de612b9244",
+   "fuente": "scmp_business",
+   "fuenteNombre": "South China Morning Post – Business",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Amid slow sales, Chinese carmakers steer around price-war scrutiny with aggressive perks",
+   "link": "https://www.scmp.com/business/china-business/article/3377258/amid-slow-sales-chinese-carmakers-steer-around-price-war-scrutiny-aggressive-perks",
+   "fecha": "2026-12-13T03:00:09.000Z",
+   "obtenido": "2026-12-13T16:06:18.062Z",
+   "fechaEstimada": false,
+   "extracto": "Chinese carmakers, under pressure to meet their full-year sales targets, are doubling down on promotional packages, raising the prospect of a new round of discount wars in an already sluggish market. Major automotive companies from Tesla to Leapmotor were offering interest-free loans, insurance subsidies and free…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/c33ea1f8-6f73-4093-b132-67bd63d831bc_4ef33094.jpg?itok=vEVWJFTs&v=1796716245",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/08/c33ea1f8-6f73-4093-b132-67bd63d831bc_4ef33094.jpg?itok=vEVWJFTs&v=1796716245"
+   ],
+   "imagenCredito": "South China Morning Post – Business",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "politica_fiscal",
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "ge3de612b9244"
+  },
+  {
    "id": "878862bc5e8b",
    "fuente": "scmp_china",
    "fuenteNombre": "South China Morning Post – China",
@@ -1420,7 +2446,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "cde9462018f8",
@@ -1452,7 +2478,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "d7fdabcf7c86",
@@ -1484,7 +2510,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "e6b50673b4be",
@@ -1516,7 +2542,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "c8f341cd261b",
@@ -1548,7 +2574,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "6c237c61b6c0",
@@ -3844,7 +4870,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "cb87be483808",
@@ -3876,7 +4902,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "03189146bbe4",
@@ -3908,7 +4934,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "66cc19c150ee",
@@ -3940,7 +4966,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "d23efdcce07e",
@@ -3972,7 +4998,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "a0167ada3ad5",
@@ -7855,7 +8881,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "9ed7680de2ab",
@@ -7887,7 +8913,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "2c05e6806a3d",
@@ -7919,7 +8945,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "bd5788aacf9e",
@@ -7951,7 +8977,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "718623eef2e6",
@@ -7983,7 +9009,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "501bcaa85976",
@@ -12021,7 +13047,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "0515e7608413",
@@ -12053,7 +13079,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "54ddce7f9663",
@@ -12085,7 +13111,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "d2d9ea9e64f3",
@@ -12117,7 +13143,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "fae40829b30d",
@@ -12149,7 +13175,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "9e5086861d44",
@@ -15847,7 +16873,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "f612590552eb",
@@ -15879,7 +16905,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "dbf5d9045371",
@@ -15911,7 +16937,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "5acdf89038a4",
@@ -15943,7 +16969,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "4172ad0913cc",
@@ -15975,7 +17001,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "be45b601fef1",
@@ -19519,7 +20545,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "0a0a2f6ca940",
@@ -19551,7 +20577,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "3504e3485055",
@@ -19583,7 +20609,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "e782c273d8f2",
@@ -19615,7 +20641,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "2a9ac67933c0",
@@ -19647,7 +20673,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "ab2d462a2512",
@@ -22602,7 +23628,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "ca17bbbea185",
@@ -22634,7 +23660,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "7436524663f1",
@@ -22666,7 +23692,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "3362e9544c56",
@@ -22698,7 +23724,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "4b61c5772fce",
@@ -22730,7 +23756,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "0b5bc5ce0013",
@@ -25193,7 +26219,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "b939ae560040",
@@ -25225,7 +26251,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "f8ee2e56fa8e",
@@ -25257,7 +26283,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "a6ec5c57ae6d",
@@ -25289,7 +26315,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "9e0b074eddfb",
@@ -25321,7 +26347,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "a787a5858f5a",
@@ -28150,7 +29176,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "5f57dfe4483e",
@@ -28182,7 +29208,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "db9b3160c6cb",
@@ -28214,7 +29240,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "703ea43047dd",
@@ -28246,7 +29272,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "3b15b1668226",
@@ -28278,7 +29304,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g787b1832a16a"
+   "grupo": "g3b15b1668226"
   },
   {
    "id": "777e94d6b208",
@@ -31683,2529 +32709,6 @@
     "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
    },
    "grupo": "g64ca9c841445"
-  },
-  {
-   "id": "62f2b5fdd706",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Trump's Diesel Deal With Putin Ends Without a Single Delivery",
-   "link": "https://oilprice.com/Energy/Gas-Prices/Trumps-Diesel-Deal-With-Putin-Ends-Without-a-Single-Delivery.html",
-   "fecha": "2026-12-03T16:00:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.143Z",
-   "fechaEstimada": false,
-   "extracto": "President Trump's controversial plan to ease US diesel prices with Russian imports now finally appears 'dead in the water' - and as a Wednesday FT headline made clear this is quite literal, given the last US-inbound tanker changed course without making a delivery. What the White House initially hailed as a \"deal for…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "us",
-    "ru"
-   ],
-   "regiones": [
-    "na",
-    "eurasia"
-   ],
-   "materias": [
-    "diesel"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "diesel": "diesel"
-   },
-   "temas": [
-    "comercio",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g62f2b5fdd706"
-  },
-  {
-   "id": "de1cfb51bbb9",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Flydubai resumes flights to Israel after ‘terrorist’ axe attack on board",
-   "link": "https://www.aljazeera.com/news/2026/12/3/flydubai-resumes-flights-to-israel-after-terrorist-axe-attack-on-board?traffic_source=rss",
-   "fecha": "2026-12-03T15:35:08.000Z",
-   "obtenido": "2026-12-03T18:17:23.871Z",
-   "fechaEstimada": false,
-   "extracto": "Israel's transport minister approved flydubai’s operations after two-month halt following talks with officials in Dubai.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "ae",
-    "il"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gde1cfb51bbb9"
-  },
-  {
-   "id": "65d0faa0a69e",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "US senators attack Jensen Huang as he responds to questions on security risks, affairs",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls",
-   "fecha": "2026-12-03T15:32:13.000Z",
-   "obtenido": "2026-12-04T09:50:04.222Z",
-   "fechaEstimada": false,
-   "extracto": "Under withering questioning from both Republican and Democratic senators on Thursday, Jensen Huang, chief executive of US chipmaker Nvidia, said he believed chips were diverted to China and disclosed further details about his relationship with a woman suspected of links to Chinese espionage. The Senate Banking…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/07a3bcef-ec11-4a30-856f-56fab3725f50_7a381257.jpg?itok=-_jcc7nm&v=1796331911",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/07a3bcef-ec11-4a30-856f-56fab3725f50_7a381257.jpg?itok=-_jcc7nm&v=1796331911"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "us",
-    "cn"
-   ],
-   "regiones": [
-    "na",
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g65d0faa0a69e"
-  },
-  {
-   "id": "fa120cd2c95c",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "European Gas Prices Tumble 4.5% as LNG Flows Rise",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/European-Gas-Prices-Tumble-45-as-LNG-Flows-Rise.html",
-   "fecha": "2026-12-03T15:30:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.144Z",
-   "fechaEstimada": false,
-   "extracto": "Europe’s benchmark natural gas price crashed by 4.5% in morning trade in Amsterdam on Thursday amid a continued price premium in Europe over Asia for spot LNG supply from the United States. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas trading, tumbled by 4.46% to $90…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "us",
-    "gb",
-    "nl"
-   ],
-   "regiones": [
-    "na",
-    "eu",
-    "as"
-   ],
-   "materias": [
-    "gas_natural"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "gas_natural": "gas prices"
-   },
-   "temas": [
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gfa120cd2c95c"
-  },
-  {
-   "id": "7765aa786aa1",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Amid Trump attacks, Nobel Prize panel shake-up puts Israel critic in charge",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/3/amid-trump-attacks-norway-nobel-panel-shakeup-puts-israel-critic-in-charge?traffic_source=rss",
-   "fecha": "2026-12-03T15:23:38.000Z",
-   "obtenido": "2026-12-03T18:17:23.871Z",
-   "fechaEstimada": false,
-   "extracto": "Experts say shuffle reflects Norwegian domestic political dynamics more than a shift within the Nobel Committee itself.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "us",
-    "no",
-    "il"
-   ],
-   "regiones": [
-    "na",
-    "eu",
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g7765aa786aa1"
-  },
-  {
-   "id": "4abc13c9f1b9",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "El maní quiere ampliar más su frontera: lanzan una red de ensayos para saber cómo incluirlo en la rotación",
-   "link": "https://www.infocampo.com.ar/el-mani-quiere-ampliar-mas-su-frontera-lanzan-una-red-de-ensayos-para-saber-como-incluirlo-en-la-rotacion/",
-   "fecha": "2026-12-03T15:18:27.000Z",
-   "obtenido": "2026-12-03T18:17:25.355Z",
-   "fechaEstimada": false,
-   "extracto": "La Fundación Maní Argentino pondrá en marcha en la campaña 2026/27 la Red de Nutrición de Sistemas de Cultivos con Maní: en tres campos de Córdoba se medirán los resultados de una rotación con maíz, soja y trigo.",
-   "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.42.55.jpeg",
-   "imagenes": [
-    "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.42.55.jpeg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.43.51.jpeg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.42.55-1536x864.jpeg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.43.51-1536x864.jpeg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-03-at-12.42.55-1024x576.jpeg"
-   ],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [
-    "ar"
-   ],
-   "regiones": [
-    "latam"
-   ],
-   "materias": [
-    "trigo",
-    "maiz",
-    "soja"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "trigo": "trigo",
-    "maiz": "maiz",
-    "soja": "soja"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g4abc13c9f1b9"
-  },
-  {
-   "id": "10d146f49ced",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Four injured in Riyadh after Houthi missile intercepted",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/four-injured-in-riyadh-after-houthi-missile-intercepted?traffic_source=rss",
-   "fecha": "2026-12-03T15:03:59.000Z",
-   "obtenido": "2026-12-03T18:17:23.871Z",
-   "fechaEstimada": false,
-   "extracto": "Four people were injured after shrapnel from an intercepted missile launched by Houthis fell on a tower in Riyadh.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "sa",
-    "ye"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g10d146f49ced"
-  },
-  {
-   "id": "4ef73a8d1baf",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Pentagon’s tougher China mineral rules risk disrupting US weapons supply",
-   "link": "https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply",
-   "fecha": "2026-12-03T15:00:07.000Z",
-   "obtenido": "2026-12-03T18:17:24.215Z",
-   "fechaEstimada": false,
-   "extracto": "The Pentagon is weeks away from tightening restrictions on Chinese-origin critical minerals used in US military equipment, risking disruptions to weapons production even as Beijing’s own export controls already strain American supply chains. From January 1, the Pentagon will expand sourcing restrictions on certain…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/dcc99afd-cb57-4261-8b67-becf48a9b5dd_fe448003.jpg?itok=Rj0LGzxC&v=1796285815",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/dcc99afd-cb57-4261-8b67-becf48a9b5dd_fe448003.jpg?itok=Rj0LGzxC&v=1796285815"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn",
-    "us"
-   ],
-   "regiones": [
-    "as",
-    "na"
-   ],
-   "materias": [
-    "tierras_raras"
-   ],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {
-    "tierras_raras": "critical minerals"
-   },
-   "temas": [
-    "conflicto",
-    "aranceles",
-    "comercio",
-    "mineria",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "En la plata y los metales industriales, la actividad industrial pesa en la demanda; en el oro, la demanda de inversión y de bancos centrales suele pesar más."
-     },
-     {
-      "canal": "dolar",
-      "nombre": "Dólar",
-      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g4ef73a8d1baf"
-  },
-  {
-   "id": "d7e28ba2eb68",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "EU Sanctions and Ukrainian Strikes Put Russia’s LNG Trade at Risk",
-   "link": "https://oilprice.com/Energy/Energy-General/EU-Sanctions-and-Ukrainian-Strikes-Put-Russias-LNG-Trade-at-Risk.html",
-   "fecha": "2026-12-03T15:00:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.144Z",
-   "fechaEstimada": false,
-   "extracto": "From the icy waters of the Arctic to the sands of Libya, Europe’s biggest armed conflict since 1945 is being felt well beyond Ukraine. And there’s a direct line to be drawn between these two disparate regions. Powerful new EU sanctions on Russia’s Arctic gas exports take effect next month and Ukrainian attacks on…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "eu",
-    "ua",
-    "ru",
-    "ly"
-   ],
-   "regiones": [
-    "eu",
-    "eurasia",
-    "me"
-   ],
-   "materias": [
-    "gas_natural"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "gas_natural": "lng"
-   },
-   "temas": [
-    "conflicto",
-    "sanciones",
-    "comercio",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gd7e28ba2eb68"
-  },
-  {
-   "id": "dbb531a9a2b1",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Eighty UK MPs sign motion demanding gov’t urgently act to get aid into Gaza",
-   "link": "https://www.aljazeera.com/news/2026/12/3/eighty-uk-mps-sign-motion-demanding-govt-urgently-act-to-get-aid-into-gaza?traffic_source=rss",
-   "fecha": "2026-12-03T14:56:18.000Z",
-   "obtenido": "2026-12-03T18:17:23.871Z",
-   "fechaEstimada": false,
-   "extracto": "MP Richard Burgon, who tabled the motion, tells Al Jazeera UK sanctions 'should be extended to the Israeli government'.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "gb",
-    "il",
-    "ps"
-   ],
-   "regiones": [
-    "eu",
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "sanciones"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gdbb531a9a2b1"
-  },
-  {
-   "id": "b1d17c2aaad5",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "¿Puede Musk unir Tesla y SpaceX en un solo gigante tecnológico?",
-   "link": "https://www.dw.com/es/¿puede-musk-unir-tesla-y-spacex-en-un-solo-gigante-tecnológico/a-80132260?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-03T14:55:00.000Z",
-   "obtenido": "2026-12-03T18:17:23.649Z",
-   "fechaEstimada": false,
-   "extracto": "La posible fusión entre SpaceX y Tesla crearía un gigante tecnológico valorado en 3,4 billones de dólares. Sin embargo, la operación plantea dudas sobre el poder de Musk y despierta inquietudes geopolíticas.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "sanciones"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gb1d17c2aaad5"
-  },
-  {
-   "id": "25cd2a5fdce6",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Oil Falls More Than 2% as U.S. Stockpiles Grow",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Falls-More-Than-2-as-US-Stockpiles-Grow.html",
-   "fecha": "2026-12-03T14:20:21.000Z",
-   "obtenido": "2026-12-03T18:17:25.145Z",
-   "fechaEstimada": false,
-   "extracto": "Oil prices declined by more than 2% early on Thursday as U.S. crude oil inventories rose for the fourth week in a row, easing concerns that intensified attacks on tankers in the Strait of Hormuz could materially disrupt Middle Eastern oil exports once again. As of late morning in Europe, the front-month Brent Crude…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "us",
-    "ir"
-   ],
-   "regiones": [
-    "na",
-    "me",
-    "eu"
-   ],
-   "materias": [
-    "wti",
-    "brent"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "wti": "oil prices",
-    "brent": "oil prices"
-   },
-   "temas": [
-    "conflicto",
-    "comercio",
-    "inventarios",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g25cd2a5fdce6"
-  },
-  {
-   "id": "b933b91ef5a5",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "New Ebola vaccine now being tested in DRC: Is it a silver bullet?",
-   "link": "https://www.aljazeera.com/news/2026/12/3/new-ebola-vaccine-now-being-tested-in-drc-is-it-a-silver-bullet?traffic_source=rss",
-   "fecha": "2026-12-03T14:11:29.000Z",
-   "obtenido": "2026-12-03T18:17:23.872Z",
-   "fechaEstimada": false,
-   "extracto": "International health advocacy groups welcome rapid progress of the vaccine into human trials amid ongoing outbreak.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "cd"
-   ],
-   "regiones": [
-    "af"
-   ],
-   "materias": [
-    "plata"
-   ],
-   "categorias": [
-    "preciosos"
-   ],
-   "coincidencias": {
-    "plata": "silver"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "gb933b91ef5a5"
-  },
-  {
-   "id": "787b1832a16a",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio del Sorgo en Rosario hoy 3 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-del-sorgo-hoy-3-diciembre-2026/",
-   "fecha": "2026-12-03T14:05:25.000Z",
-   "obtenido": "2026-12-03T18:17:25.357Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización del Sorgo, precio en tiempo real.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "sorgo"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "sorgo": "sorgo"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g787b1832a16a"
-  },
-  {
-   "id": "eaff636920dd",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio del Sorgo en Rosario hoy 3 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-del-sorgo-hoy-3-diciembre-2026-2/",
-   "fecha": "2026-12-03T14:05:25.000Z",
-   "obtenido": "2026-12-03T18:17:25.357Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización del Sorgo, precio en tiempo real.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "sorgo"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "sorgo": "sorgo"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g787b1832a16a"
-  },
-  {
-   "id": "ba9b802efe72",
-   "fuente": "mining_technology",
-   "fuenteNombre": "Mining Technology – Minería",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project",
-   "link": "https://www.mining-technology.com/news/bhp-lundin-8-7bn-stage-1-vicuna-project/",
-   "fecha": "2026-12-03T14:01:43.000Z",
-   "obtenido": "2026-12-03T18:17:24.726Z",
-   "fechaEstimada": false,
-   "extracto": "BHP, via its subsidiary BHP Investments Canada, and Lundin Mining together have approved $8.7bn in final investment decision (FID) for Stage 1 of the Vicuña copper-gold project in Argentina, committing $4.35bn each to the venture. The post BHP, Lundin approve $8.7bn for Stage 1 of Vicuña copper project appeared first…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Mining Technology – Minería",
-   "tax": 5,
-   "paises": [
-    "ca",
-    "ar"
-   ],
-   "regiones": [
-    "na",
-    "latam"
-   ],
-   "materias": [
-    "oro",
-    "cobre"
-   ],
-   "categorias": [
-    "preciosos",
-    "industriales"
-   ],
-   "coincidencias": {
-    "oro": "gold",
-    "cobre": "copper"
-   },
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gba9b802efe72"
-  },
-  {
-   "id": "a7beb7a0fb96",
-   "fuente": "mining_technology",
-   "fuenteNombre": "Mining Technology – Minería",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Fortescue deploys first battery-electric haul truck at Eliwana mine",
-   "link": "https://www.mining-technology.com/news/fortescue-deploys-first-battery-truck-eliwana-mine/",
-   "fecha": "2026-12-03T14:01:34.000Z",
-   "obtenido": "2026-12-03T18:17:24.726Z",
-   "fechaEstimada": false,
-   "extracto": "Fortescue has introduced its first battery-electric haul truck at the Eliwana iron ore mine in Western Australia (WA), marking a step towards decarbonising its mining operations. The post Fortescue deploys first battery-electric haul truck at Eliwana mine appeared first on Mining Technology .",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Mining Technology – Minería",
-   "tax": 5,
-   "paises": [
-    "au"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [
-    "hierro"
-   ],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {
-    "hierro": "iron ore"
-   },
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "ga7beb7a0fb96"
-  },
-  {
-   "id": "25ad7eb11c0d",
-   "fuente": "eia_tie",
-   "fuenteNombre": "EIA – Today in Energy",
-   "tipoFuente": "oficial",
-   "idioma": "en",
-   "titulo": "Natural gas generation set summer record as renewables gained market share",
-   "link": "https://www.eia.gov/todayinenergy/detail.php?id=68564",
-   "fecha": "2026-12-03T14:00:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.102Z",
-   "fechaEstimada": false,
-   "extracto": "U.S. electric power sector generation reached a record high this summer (June–September), in part because record-high temperatures led to increased space cooling demand. Increases in generation from natural gas and renewables met the elevated demand.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "EIA – Today in Energy",
-   "tax": 5,
-   "paises": [
-    "us"
-   ],
-   "regiones": [
-    "na"
-   ],
-   "materias": [
-    "gas_natural"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "gas_natural": "natural gas"
-   },
-   "temas": [
-    "energia"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g25ad7eb11c0d"
-  },
-  {
-   "id": "68ff3ec11c0a",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Four Syrian soldiers killed in ‘military exercise’ in Saudi Arabia",
-   "link": "https://www.aljazeera.com/news/2026/12/3/several-syrian-soldiers-killed-in-military-exercise-in-saudi-arabia?traffic_source=rss",
-   "fecha": "2026-12-03T13:53:02.000Z",
-   "obtenido": "2026-12-03T18:17:23.872Z",
-   "fechaEstimada": false,
-   "extracto": "Saudi Defence Ministry spokesperson says the officers were killed during a 'joint naval exercise'.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "sa",
-    "sy"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g68ff3ec11c0a"
-  },
-  {
-   "id": "a582dd3ec758",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "‘Tragedy’: Rains flood tents, hospitals in Gaza amid Israeli aid curbs",
-   "link": "https://www.aljazeera.com/news-analysis/2026/12/3/tragedy-rains-flood-tents-hospitals-in-gaza-amid-israeli-aid-curbs?traffic_source=rss",
-   "fecha": "2026-12-03T13:52:13.000Z",
-   "obtenido": "2026-12-03T18:17:23.872Z",
-   "fechaEstimada": false,
-   "extracto": "Aid pleas go unanswered as Gaza reels from torrential rain, resulting in collapsed shelters and overwhelmed hospitals.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "il",
-    "ps"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "clima"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "ga582dd3ec758"
-  },
-  {
-   "id": "ca801db86e56",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Russia-Owned Serbian Refinery Seeks Extension of U.S. Sanctions Waiver",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Owned-Serbian-Refinery-Seeks-Extension-of-US-Sanctions-Waiver.html",
-   "fecha": "2026-12-03T13:30:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.146Z",
-   "fechaEstimada": false,
-   "extracto": "Serbian refinery Naftna Industrija Srbije (NIS), majority owned by Russian state energy firms and sanctioned by the United States, on Thursday announced it had applied for a further extension of the U.S. sanction waiver. NIS has submitted a new application to the U.S. Department of the Treasury’s Office of Foreign…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "us",
-    "ru"
-   ],
-   "regiones": [
-    "na",
-    "eurasia"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "sanciones",
-    "energia"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gca801db86e56"
-  },
-  {
-   "id": "cc5737a6df8f",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Four killed in Russian attack on Kyiv shopping centre",
-   "link": "https://www.aljazeera.com/news/2026/12/3/four-killed-in-russian-attack-on-kyiv-shopping-centre?traffic_source=rss",
-   "fecha": "2026-12-03T13:15:18.000Z",
-   "obtenido": "2026-12-03T18:17:23.873Z",
-   "fechaEstimada": false,
-   "extracto": "Missile hits roof of a shopping centre in Obolon in northern Kyiv after days of deadly Russian attacks on the capital.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "ua",
-    "ru"
-   ],
-   "regiones": [
-    "eu",
-    "eurasia"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gcc5737a6df8f"
-  },
-  {
-   "id": "d6b9b8b4cd3f",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Chinese firm launches commercial space station to test manufacturing in orbit",
-   "link": "https://www.scmp.com/news/china/science/article/3376699/chinese-firm-launches-commercial-space-station-test-manufacturing-orbit",
-   "fecha": "2026-12-03T13:00:15.000Z",
-   "obtenido": "2026-12-03T18:17:24.215Z",
-   "fechaEstimada": false,
-   "extracto": "A Chinese start-up launched an uncrewed lab on Wednesday that it hopes will grow into the country’s first private space station – a cheaper, faster rival to the state-run Tiangong for testing new computer chip materials, medicines and crop seeds. Many commercial space stations have been proposed or planned, but none…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/667241e9-9aae-4c26-b924-aaaaac216339_2eaccaf4.jpg?itok=r7HP9lr3&v=1796281975",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/667241e9-9aae-4c26-b924-aaaaac216339_2eaccaf4.jpg?itok=r7HP9lr3&v=1796281975"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {},
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "gd6b9b8b4cd3f"
-  },
-  {
-   "id": "cd3f433a0843",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "UNRWA chief says agency fired 70 Gaza workers over risk of Israeli attacks",
-   "link": "https://www.aljazeera.com/news/2026/12/3/unrwa-chief-says-agency-fired-70-gaza-workers-over-risk-of-israeli-attacks?traffic_source=rss",
-   "fecha": "2026-12-03T12:47:07.000Z",
-   "obtenido": "2026-12-03T18:17:23.873Z",
-   "fechaEstimada": false,
-   "extracto": "UNRWA’s acting commissioner-general Christian Saunders says there was strong reason to believe they would be targeted.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "il",
-    "ps"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gcd3f433a0843"
-  },
-  {
-   "id": "0c9ff508f3d4",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Back to business: Kim Jong-un pivots to economic playbook during state visit to China",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3376761/back-business-kim-jong-un-pivots-economic-playbook-during-state-visit-china",
-   "fecha": "2026-12-03T12:38:22.000Z",
-   "obtenido": "2026-12-03T18:17:24.216Z",
-   "fechaEstimada": false,
-   "extracto": "North Korean leader Kim Jong-un revived the economic focus of his earlier trips to China by capping his first state visit with a stop in Tianjin to look at urban development and living standards. Chinese foreign ministry spokeswoman Mao Ning said on Thursday afternoon that Kim’s visit had concluded. Before returning…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/fec7d54b-3bf9-48f6-a3de-af5c42504dfb_153a2801.jpg?itok=JmOi06LG&v=1796301492",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/fec7d54b-3bf9-48f6-a3de-af5c42504dfb_153a2801.jpg?itok=JmOi06LG&v=1796301492"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "actividad",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g0c9ff508f3d4"
-  },
-  {
-   "id": "668c19b40786",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Why US bet on proprietary AI against Chinese open-source models is doomed",
-   "link": "https://www.scmp.com/opinion/world-opinion/article/3376484/why-us-bet-proprietary-ai-against-chinese-open-source-models-doomed",
-   "fecha": "2026-12-03T12:30:12.000Z",
-   "obtenido": "2026-12-03T18:17:24.217Z",
-   "fechaEstimada": false,
-   "extracto": "The United States is doubling down on the semiconductor war, progressively cutting China off from its chip stack to stop open-source artificial intelligence undermining the duopoly of Anthropic and OpenAI. Washington’s actions may widen the lag between Chinese open-source models and US frontier models by a few months,…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/14650dc3-cdb1-4816-be33-e2d99934986a_806cd969.jpg?itok=6ve4WIug&v=1796140580",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/01/14650dc3-cdb1-4816-be33-e2d99934986a_806cd969.jpg?itok=6ve4WIug&v=1796140580"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "us",
-    "cn",
-    "jp"
-   ],
-   "regiones": [
-    "na",
-    "as",
-    "eu"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g668c19b40786"
-  },
-  {
-   "id": "b3fa02175b55",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Indian State Miner IREL to Test Rare Earths from Vietnam",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Indian-State-Miner-IREL-to-Test-Rare-Earths-from-Vietnam.html",
-   "fecha": "2026-12-03T12:30:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.146Z",
-   "fechaEstimada": false,
-   "extracto": "India’s state-controlled miner IREL will soon source rare earths concentrate samples from Vietnam under a cooperation agreement signed earlier this year, Reuters reported on Thursday, quoting a source with direct knowledge of the plans. IREL (India) Ltd, a government-owned enterprise, and the Institute for Technology…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "in",
-    "vn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [
-    "tierras_raras"
-   ],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {
-    "tierras_raras": "rare earths"
-   },
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gb3fa02175b55"
-  },
-  {
-   "id": "2a2f33624a6b",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "China unveils life-size humanoid combat support robot",
-   "link": "https://www.scmp.com/news/china/military/article/3376760/chinese-military-unveils-life-size-humanoid-combat-support-robot",
-   "fecha": "2026-12-03T12:28:50.000Z",
-   "obtenido": "2026-12-03T18:17:24.217Z",
-   "fechaEstimada": false,
-   "extracto": "China has unveiled a new humanoid robot designed to support frontline combat units. On Thursday, state broadcaster CCTV’s military channel aired footage of the helmeted, armour-clad prototype operating on an ordnance testing ground days ahead of its appearance at the country’s largest air show. Developed by…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/4eddfee7-cdd1-4585-ae24-8cc50ec2cbfc_692a226f.jpg?itok=TBkx9PWD&v=1796300783",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/4eddfee7-cdd1-4585-ae24-8cc50ec2cbfc_692a226f.jpg?itok=TBkx9PWD&v=1796300783"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g2a2f33624a6b"
-  },
-  {
-   "id": "a4826b039f7e",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "La ‘hermana seca’ de El Niño: qué es La Niña y por qué el campo la sigue de cerca",
-   "link": "https://www.infocampo.com.ar/la-nina-impacto-campo/",
-   "fecha": "2026-12-03T12:25:37.000Z",
-   "obtenido": "2026-12-03T18:17:25.358Z",
-   "fechaEstimada": false,
-   "extracto": "La Niña es una fase fría del ENOS que provoca sequía en Argentina, afectando al campo y la producción agrícola. Descubrí cómo se forma y sus diferencias con El Niño.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [
-    "ar"
-   ],
-   "regiones": [
-    "latam"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "clima"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "ga4826b039f7e"
-  },
-  {
-   "id": "dd0ba6ce0a9c",
-   "fuente": "bbc_mundo",
-   "fuenteNombre": "BBC News Mundo",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "\"Las empresas no están preparadas\": cómo la menopausia lleva a mujeres latinoamericanas a dejar sus empleos en la cima de sus carreras",
-   "link": "https://www.bbc.com/mundo/articles/cm930n75gjgzo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T12:12:26.000Z",
-   "obtenido": "2026-12-03T18:17:23.630Z",
-   "fechaEstimada": false,
-   "extracto": "\"No es el embarazo sino la menopausia donde las mujeres dejan de trabajar\", nos dice una trabajadora. Y la realidad es que ignorar la menopausia tiene un costo económico.",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
-   "imagenes": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg"
-   ],
-   "imagenCredito": "BBC News Mundo",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "empleo",
-    "actividad"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gdd0ba6ce0a9c"
-  },
-  {
-   "id": "35f9e7344f00",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Mother grieves drowned child amid flooding in Gaza",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/3/mother-grieves-drowned-child-amid-flooding-in-gaza?traffic_source=rss",
-   "fecha": "2026-12-03T12:08:55.000Z",
-   "obtenido": "2026-12-03T18:17:23.874Z",
-   "fechaEstimada": false,
-   "extracto": "A Palestinian child has drowned amid severe flooding in Gaza.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "ps"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "clima"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g35f9e7344f00"
-  },
-  {
-   "id": "13dd5c664f62",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "‘Strongest El Nino on record’ to peak in December-January, UN warns",
-   "link": "https://www.aljazeera.com/news/2026/12/3/strongest-el-nino-on-record-to-peak-in-december-and-january-un-warns?traffic_source=rss",
-   "fecha": "2026-12-03T12:01:23.000Z",
-   "obtenido": "2026-12-03T18:17:23.874Z",
-   "fechaEstimada": false,
-   "extracto": "Strongest El Nino event since modern records began is expected to persist well into next year, UN weather agency warns.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "clima"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g13dd5c664f62"
-  },
-  {
-   "id": "5961ba8ffcbf",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "What Kim Jong-un’s China visit tells us about North Korea’s strategic goals",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3376728/what-kim-jong-uns-china-visit-tells-us-about-north-koreas-strategic-goals",
-   "fecha": "2026-12-03T12:00:17.000Z",
-   "obtenido": "2026-12-03T18:17:24.218Z",
-   "fechaEstimada": false,
-   "extracto": "During his state visit to China this week, North Korean leader Kim Jong-un described relations with Beijing as his “top strategic priority”, prompting questions about whether Pyongyang was pivoting away from Moscow or merely hedging its bets. However, analysts said the visit, Kim’s third to China in 15 months, did not…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/cfc8ec6c-99fd-4ff1-8af6-858370dbe2f8_e34854b5.jpg?itok=GFT5i7QC&v=1796288651",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/cfc8ec6c-99fd-4ff1-8af6-858370dbe2f8_e34854b5.jpg?itok=GFT5i7QC&v=1796288651"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "ru",
-    "cn",
-    "kp"
-   ],
-   "regiones": [
-    "eurasia",
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "actividad",
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     },
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g5961ba8ffcbf"
-  },
-  {
-   "id": "2d63b60d1add",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "El Niño “excepcionalmente intenso” se acerca a su punto máximo y se extenderá hasta el otoño",
-   "link": "https://www.infocampo.com.ar/el-nino-excepcionalmente-intenso-se-acerca-a-su-punto-maximo-y-se-extendera-hasta-el-otono/",
-   "fecha": "2026-12-03T11:58:26.000Z",
-   "obtenido": "2026-12-03T18:17:25.359Z",
-   "fechaEstimada": false,
-   "extracto": "\"Se espera que las condiciones excepcionalmente fuertes de El Niño persistan durante el verano, con un calentamiento considerable que se extenderá hasta el otoño de 2027\", señalaron desde la Oficina de Riesgo Agropecuario.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "clima"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g2d63b60d1add"
-  },
-  {
-   "id": "a9a24071532d",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "France to Announce Eight New Nuclear Reactors in Major Atomic Power Push",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/France-to-Announce-Eight-New-Nuclear-Reactors-in-Major-Atomic-Power-Push.html",
-   "fecha": "2026-12-03T11:00:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.147Z",
-   "fechaEstimada": false,
-   "extracto": "France will announce in the coming days plans to build eight new large nuclear reactors of the European Pressurised Reactor (EPR) type, French President Emmanuel Macron told Politico in an interview this week, as France looks to boost power supply to support Europe’s AI development. “I will announce eight new EPR…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "fr"
-   ],
-   "regiones": [
-    "eu"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "energia"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "ga9a24071532d"
-  },
-  {
-   "id": "dfd391267d86",
-   "fuente": "mining_technology",
-   "fuenteNombre": "Mining Technology – Minería",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Endeavour Mining discovers gold resource at Kawsara Main in Senegal",
-   "link": "https://www.mining-technology.com/news/endeavour-gold-resource-kawsara-main-senegal/",
-   "fecha": "2026-12-03T10:55:30.000Z",
-   "obtenido": "2026-12-03T18:17:24.727Z",
-   "fechaEstimada": false,
-   "extracto": "Endeavour Mining has announced the discovery of a large mineral resource at the Kawsara Main deposit, located approximately 32km south-southeast of the Sabodala-Massawa processing plant in Senegal. The post Endeavour Mining discovers gold resource at Kawsara Main in Senegal appeared first on Mining Technology .",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Mining Technology – Minería",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "oro"
-   ],
-   "categorias": [
-    "preciosos",
-    "industriales"
-   ],
-   "coincidencias": {
-    "oro": "gold"
-   },
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gdfd391267d86"
-  },
-  {
-   "id": "cad195b2eab6",
-   "fuente": "bbc_mundo",
-   "fuenteNombre": "BBC News Mundo",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "El monje budista que entrenó a ratas \"superestrella\" para detectar minas terrestres",
-   "link": "https://www.bbc.com/mundo/articles/c51k9p9yj4l3o?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T10:42:53.000Z",
-   "obtenido": "2026-12-03T18:17:23.634Z",
-   "fechaEstimada": false,
-   "extracto": "Su afición infantil por los roedores lo llevó a la idea de entrenar ratas para que detectaran minas terrestres ocultas que quedaban tras las guerras.",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4422/live/c6036830-ee5c-11f1-b874-cd6f22e3a956.jpg",
-   "imagenes": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/4422/live/c6036830-ee5c-11f1-b874-cd6f22e3a956.jpg"
-   ],
-   "imagenCredito": "BBC News Mundo",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gcad195b2eab6"
-  },
-  {
-   "id": "da9f5eb57d23",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Berlín convoca a embajador ruso por daños a embajada alemana en Kiev",
-   "link": "https://www.dw.com/es/berlín-convoca-a-embajador-ruso-por-daños-a-embajada-alemana-en-kiev/a-80127084?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-03T10:38:00.000Z",
-   "obtenido": "2026-12-03T18:17:23.651Z",
-   "fechaEstimada": false,
-   "extracto": "Durante un ataque ruso, un dron se estrelló en las inmediaciones de la embajada de Alemania en Kiev. El Gobierno alemán reacciona con una señal diplomática.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "de",
-    "ua",
-    "ru"
-   ],
-   "regiones": [
-    "eu",
-    "eurasia"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gda9f5eb57d23"
-  },
-  {
-   "id": "86599dd598a9",
-   "fuente": "scmp_business",
-   "fuenteNombre": "South China Morning Post – Business",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "HKEX weighs 15½-hour trading day amid turf war over Nasdaq’s nearly round-the-clock plan",
-   "link": "https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan",
-   "fecha": "2026-12-03T10:02:06.000Z",
-   "obtenido": "2026-12-03T18:17:24.254Z",
-   "fechaEstimada": false,
-   "extracto": "Hong Kong is a step closer to extending stock market trading hours after bourse operator Hong Kong Exchanges and Clearing (HKEX) issued a discussion paper on Thursday seeking market feedback on adding two trading sessions that could expand the trading day to 15½ hours. Confirming a report by the South China Morning…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/72acbd61-5976-4765-b4e3-b13fda1ac579_db28b4eb.jpg?itok=E6kSS8yD&v=1796291488",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/72acbd61-5976-4765-b4e3-b13fda1ac579_db28b4eb.jpg?itok=E6kSS8yD&v=1796291488"
-   ],
-   "imagenCredito": "South China Morning Post – Business",
-   "tax": 5,
-   "paises": [
-    "cn",
-    "hk"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g86599dd598a9"
-  },
-  {
-   "id": "f01e4721b751",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Loyalty first: China overhauls military promotions to root out ‘two-faced’ brass",
-   "link": "https://www.scmp.com/news/china/military/article/3376738/loyalty-first-china-overhauls-military-promotions-root-out-two-faced-brass",
-   "fecha": "2026-12-03T10:00:25.000Z",
-   "obtenido": "2026-12-03T18:17:24.220Z",
-   "fechaEstimada": false,
-   "extracto": "China’s top military command has issued new regulations further tightening how People’s Liberation Army officers are assessed, promoted and rotated, ramping up political vetting to root out disloyalty and corruption in the ranks. Announced by state news agency Xinhua on Thursday, the latest measures on “strengthening…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/1c10d7a5-2751-486c-a8af-cd341a7399c5_5106ac15.jpg?itok=ESDZe2q6&v=1796291054",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/1c10d7a5-2751-486c-a8af-cd341a7399c5_5106ac15.jpg?itok=ESDZe2q6&v=1796291054"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gf01e4721b751"
-  },
-  {
-   "id": "e69ceec9512e",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Saudi Arabia’s Non-Oil Economy Shows Signs of Strain",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Saudi-Arabias-Non-Oil-Economy-Shows-Signs-of-Strain.html",
-   "fecha": "2026-12-03T09:30:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.148Z",
-   "fechaEstimada": false,
-   "extracto": "Business conditions in Saudi Arabia’s non-oil private sector continued to improve in November, but growth was at its slowest pace since April this year, when the Strait of Hormuz crisis started to really hit the economies of the Gulf oil producers. The pace of expansion in Saudi Arabia’s non-oil private sector eased,…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "sa",
-    "ir"
-   ],
-   "regiones": [
-    "me",
-    "global"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "actividad",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "ge69ceec9512e"
-  },
-  {
-   "id": "72199edf3424",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Indonesia anuncia hallazgo de millonarias reservas de tierras raras",
-   "link": "https://www.dw.com/es/indonesia-anuncia-hallazgo-de-millonarias-reservas-de-tierras-raras/a-80126047?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-03T09:22:00.000Z",
-   "obtenido": "2026-12-03T18:17:23.652Z",
-   "fechaEstimada": false,
-   "extracto": "Según el presidente Prabowo Subianto, Indonesia descubrió el mes pasado nuevos yacimientos de tierras raras valorados en más de 200.000 millones de dólares. No dio detalles sobre el hallazgo o el cálculo del valor.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "id"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [
-    "tierras_raras"
-   ],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {
-    "tierras_raras": "tierras raras"
-   },
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g72199edf3424"
-  },
-  {
-   "id": "5b15c77a53b3",
-   "fuente": "scmp_business",
-   "fuenteNombre": "South China Morning Post – Business",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Riches revived: AI links power sharpest Hong Kong billionaire wealth surge in 7 years",
-   "link": "https://www.scmp.com/business/money/wealth/article/3376673/riches-revived-ai-links-power-sharpest-hong-kong-billionaire-wealth-surge-7-years",
-   "fecha": "2026-12-03T09:00:10.000Z",
-   "obtenido": "2026-12-03T18:17:24.256Z",
-   "fechaEstimada": false,
-   "extracto": "The combined wealth of Hong Kong billionaires surged at the fastest pace in seven years, driven by the city’s close links to the Greater Bay Area’s artificial intelligence supply chain and the return of global fund managers, according to a UBS report. Hong Kong counted 82 US dollar billionaires this year, a net…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/0f94821a-24fb-41fb-a3a7-1f9e2ec23cd4_5f3124a9.jpg?itok=RFdql_Lp&v=1796274109",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/0f94821a-24fb-41fb-a3a7-1f9e2ec23cd4_5f3124a9.jpg?itok=RFdql_Lp&v=1796274109"
-   ],
-   "imagenCredito": "South China Morning Post – Business",
-   "tax": 5,
-   "paises": [
-    "hk",
-    "us"
-   ],
-   "regiones": [
-    "as",
-    "na",
-    "global"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g5b15c77a53b3"
-  },
-  {
-   "id": "5508e7e28c0f",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "EU Snaps Up 44% of Russian LNG Exports Ahead of Landmark Ban",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Snaps-Up-44-of-Russian-LNG-Exports-Ahead-of-Landmark-Ban.html",
-   "fecha": "2026-12-03T08:30:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.148Z",
-   "fechaEstimada": false,
-   "extracto": "The European Union bought 44% of the liquefied natural gas Russia exported over the first 11 months of the year, business daily Kommersant reported, noting total LNG exports from the country rose by 12.4% on the year in the period. In absolute terms, Russia exported 31.87 million tons of liquefied gas between January…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "eu",
-    "ru",
-    "cn"
-   ],
-   "regiones": [
-    "eu",
-    "eurasia",
-    "as"
-   ],
-   "materias": [
-    "gas_natural"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "gas_natural": "lng"
-   },
-   "temas": [
-    "actividad",
-    "comercio"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g5508e7e28c0f"
-  },
-  {
-   "id": "660ee766bbe4",
-   "fuente": "mining_technology",
-   "fuenteNombre": "Mining Technology – Minería",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Origen begins auger drilling at Brazil’s Campo de Cima project",
-   "link": "https://www.mining-technology.com/news/origen-auger-drilling-brazils-campo-de-cima/",
-   "fecha": "2026-12-03T08:22:03.000Z",
-   "obtenido": "2026-12-03T18:17:24.727Z",
-   "fechaEstimada": false,
-   "extracto": "Origen Resources has commenced auger drilling at its Campo de Cima Rare Earth Element (REE) Project in Brazil, marking the company's first subsurface exploration on the property. The post Origen begins auger drilling at Brazil’s Campo de Cima project appeared first on Mining Technology .",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Mining Technology – Minería",
-   "tax": 5,
-   "paises": [
-    "br"
-   ],
-   "regiones": [
-    "latam"
-   ],
-   "materias": [
-    "tierras_raras"
-   ],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {
-    "tierras_raras": "rare earth"
-   },
-   "temas": [
-    "energia",
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "En la plata y los metales industriales, la actividad industrial pesa en la demanda; en el oro, la demanda de inversión y de bancos centrales suele pesar más."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g660ee766bbe4"
-  },
-  {
-   "id": "1bf049f33308",
-   "fuente": "mining_technology",
-   "fuenteNombre": "Mining Technology – Minería",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Blue Moon Metals finalises sale of Norwegian subsidiary to ACG",
-   "link": "https://www.mining-technology.com/news/blue-moon-sale-norwegian-subsidiary-acg/",
-   "fecha": "2026-12-03T08:21:53.000Z",
-   "obtenido": "2026-12-03T18:17:24.728Z",
-   "fechaEstimada": false,
-   "extracto": "Blue Moon Metals has completed the sale of its Norwegian holdings, transferring full ownership of Blue Moon Norway to ACG Metals and finalising the sale of Nye Sulitjelma Gruver to VMS Explorations. The post Blue Moon Metals finalises sale of Norwegian subsidiary to ACG appeared first on Mining Technology .",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Mining Technology – Minería",
-   "tax": 5,
-   "paises": [
-    "no"
-   ],
-   "regiones": [
-    "eu"
-   ],
-   "materias": [],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {},
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g1bf049f33308"
-  },
-  {
-   "id": "381e9fd12eac",
-   "fuente": "mining_technology",
-   "fuenteNombre": "Mining Technology – Minería",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Roy Hill enters second decade of running Pilbara ore mine from Perth",
-   "link": "https://www.mining-technology.com/analysis/roy-hill-enters-second-decade-of-running-pilbara-ore-mine-from-perth/",
-   "fecha": "2026-12-03T08:00:00.000Z",
-   "obtenido": "2026-12-03T18:17:24.728Z",
-   "fechaEstimada": false,
-   "extracto": "The Australian operation, Roy Hill, has shipped more than 500 mt since 2015, coordinating mine-to-port activities as the wider industry increases investment in automation and AI. The post Roy Hill enters second decade of running Pilbara ore mine from Perth appeared first on Mining Technology .",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Mining Technology – Minería",
-   "tax": 5,
-   "paises": [
-    "au"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [
-    "industriales"
-   ],
-   "coincidencias": {},
-   "temas": [
-    "mineria",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g381e9fd12eac"
-  },
-  {
-   "id": "2b5ef9419bac",
-   "fuente": "f24_latam",
-   "fuenteNombre": "France 24 Español – América Latina",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Haití busca recuperar una zona estratégica, bajo control de pandillas, con apoyo militar salvadoreño",
-   "link": "https://www.france24.com/es/am%C3%A9rica-latina/20261203-hait%C3%AD-busca-recuperar-una-zona-estrat%C3%A9gica-bajo-control-de-pandillas-con-apoyo-militar-salvadore%C3%B1o",
-   "fecha": "2026-12-03T07:43:35.000Z",
-   "obtenido": "2026-12-03T18:17:26.703Z",
-   "fechaEstimada": false,
-   "extracto": "Las autoridades haitianas anunciaron el miércoles una operación conjunta con soldados salvadoreños para recuperar Carrefour, un municipio estratégico cercano a Puerto Príncipe controlado por pandillas desde hace tres años. El despliegue coincide con la reapertura del Hospital General de la capital, mientras el primer…",
-   "imagen": "https://s.france24.com/media/display/55d93bdc-eebd-11f1-a1b2-7347ce762d59/w:1024/p:16x9/AP26336799959122.jpg",
-   "imagenes": [
-    "https://s.france24.com/media/display/55d93bdc-eebd-11f1-a1b2-7347ce762d59/w:1024/p:16x9/AP26336799959122.jpg"
-   ],
-   "imagenCredito": "France 24 Español – América Latina",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g2b5ef9419bac"
-  },
-  {
-   "id": "09e476c2fb62",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Australia Greenlights Massive Coal Mine Extension Despite Climate Goals",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Australia-Greenlights-Massive-Coal-Mine-Extension-Despite-Climate-Goals.html",
-   "fecha": "2026-12-03T07:30:00.000Z",
-   "obtenido": "2026-12-03T18:17:25.149Z",
-   "fechaEstimada": false,
-   "extracto": "Australia’s government has granted permission for extending the life of a coal mine operation into the 2040s despite its climate change ambitions, allowing operators to mine 430 million additional tons from the Hunter Valley project. The project's two mines were earlier scheduled to shut down in 2026 and 2030,…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "au"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [
-    "carbon"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "carbon": "coal"
-   },
-   "temas": [
-    "energia",
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g09e476c2fb62"
-  },
-  {
-   "id": "c6808d321539",
-   "fuente": "bbc_business",
-   "fuenteNombre": "BBC News – Business",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Petrol prices fall 16p in November in biggest monthly drop on record",
-   "link": "https://www.bbc.co.uk/news/articles/c6jrejp0x2pyo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T07:12:58.000Z",
-   "obtenido": "2026-12-03T18:17:23.540Z",
-   "fechaEstimada": false,
-   "extracto": "Despite the reduction, petrol and diesel prices remain much more expensive than before the US-Israel conflict with Iran.",
-   "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg",
-   "imagenes": [
-    "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/4597/live/facb5ae0-eead-11f1-b6e0-4d13b04cbf05.jpg"
-   ],
-   "imagenCredito": "BBC News – Business",
-   "tax": 5,
-   "paises": [
-    "ir",
-    "il",
-    "us"
-   ],
-   "regiones": [
-    "me",
-    "na"
-   ],
-   "materias": [
-    "gasolina",
-    "diesel"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "gasolina": "petrol prices",
-    "diesel": "diesel"
-   },
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gc6808d321539"
-  },
-  {
-   "id": "56b6f56952fc",
-   "fuente": "scmp_business",
-   "fuenteNombre": "South China Morning Post – Business",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Charting new waters: why belt and road banks are anchoring in Hong Kong",
-   "link": "https://www.scmp.com/native/business/topics/domestic-global-success/article/3376232/charting-new-waters-why-belt-and-road-banks-are-anchoring-hong-kong",
-   "fecha": "2026-12-03T07:07:38.000Z",
-   "obtenido": "2026-12-03T18:17:24.257Z",
-   "fechaEstimada": false,
-   "extracto": "[The content of this article has been produced by our advertising partner.] Hong Kong’s standing as a financial centre needs little introduction. More than 70 of the world’s top 100 banks operate in the city. It is the world’s largest offshore renminbi centre and a premier platform for initial public offerings and…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/6c0832a1-2168-410d-8832-ce7e39ce1e2b_ef52dc48.jpg?itok=0wJdOv00&v=1796091209",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/11/30/6c0832a1-2168-410d-8832-ce7e39ce1e2b_ef52dc48.jpg?itok=0wJdOv00&v=1796091209"
-   ],
-   "imagenCredito": "South China Morning Post – Business",
-   "tax": 5,
-   "paises": [
-    "cn",
-    "hk"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g56b6f56952fc"
-  },
-  {
-   "id": "529a490e8b57",
-   "fuente": "bbc_business",
-   "fuenteNombre": "BBC News – Business",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "The risks of selling your gold in 'Wild West' market",
-   "link": "https://www.bbc.co.uk/news/articles/ck792l83ee8eo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T06:24:57.000Z",
-   "obtenido": "2026-12-03T18:17:23.589Z",
-   "fechaEstimada": false,
-   "extracto": "A BBC test and Trading Standards investigation found gold valuations can vary by hundreds of pounds.",
-   "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1cae/live/cf0d8690-ed76-11f1-85fa-2f5ea19ff05f.jpg",
-   "imagenes": [
-    "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1cae/live/cf0d8690-ed76-11f1-85fa-2f5ea19ff05f.jpg"
-   ],
-   "imagenCredito": "BBC News – Business",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "oro"
-   ],
-   "categorias": [
-    "preciosos"
-   ],
-   "coincidencias": {
-    "oro": "gold"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g529a490e8b57"
-  },
-  {
-   "id": "21590eebcb8f",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "EU and US revive China talks with roles reversed under Trump",
-   "link": "https://www.scmp.com/news/china/diplomacy/article/3376678/eu-and-us-revive-china-talks-roles-reversed-under-trump",
-   "fecha": "2026-12-03T06:00:12.000Z",
-   "obtenido": "2026-12-03T18:17:24.221Z",
-   "fechaEstimada": false,
-   "extracto": "Officials from the United States and European Union will meet in Brussels on Thursday for their first official talks on China for more than two years, against a geopolitical backdrop that could hardly be more different from when they last convened. On the heels of a trilateral meeting of the US, Chinese and Russian…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/d2aedbef-27eb-4089-85d7-705ff40461e1_e7e05127.jpg?itok=ZFPv4d2q&v=1796276258",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/03/d2aedbef-27eb-4089-85d7-705ff40461e1_e7e05127.jpg?itok=ZFPv4d2q&v=1796276258"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "us",
-    "eu",
-    "ua",
-    "ru",
-    "cn"
-   ],
-   "regiones": [
-    "na",
-    "eu",
-    "eurasia",
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g21590eebcb8f"
-  },
-  {
-   "id": "436533cd8f0a",
-   "fuente": "bbc_mundo",
-   "fuenteNombre": "BBC News Mundo",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "\"Papá, tengo miedo\": cómo se vive en Arabia Saudita la intensificación de los ataques de los hutíes con drones y misiles",
-   "link": "https://www.bbc.com/mundo/articles/cq1k9z1j9ryzo?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-03T04:53:38.000Z",
-   "obtenido": "2026-12-03T18:17:23.634Z",
-   "fechaEstimada": false,
-   "extracto": "A pesar de los ataques, los mercados y restaurantes de Riad siguen concurridos, ya que los residentes afirman confiar en que el gobierno los protegerá.",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56c4/live/551558a0-e96f-11f1-99a1-253766e7ad8b.jpg",
-   "imagenes": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/56c4/live/551558a0-e96f-11f1-99a1-253766e7ad8b.jpg"
-   ],
-   "imagenCredito": "BBC News Mundo",
-   "tax": 5,
-   "paises": [
-    "sa",
-    "ye"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g436533cd8f0a"
   }
  ]
 }
