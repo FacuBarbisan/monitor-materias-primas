@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T10:20:29.176Z",
+ "generado": "2026-12-16T20:05:04.915Z",
  "diasRetencion": 10,
  "modoPrueba": false,
  "catalogo": {
@@ -790,6 +790,2135 @@
  },
  "items": [
   {
+   "id": "4fd2d37de4e0",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Oman Pitches AI Investors Cheap Power Outside Hormuz",
+   "link": "https://oilprice.com/Energy/Natural-Gas/Oman-Pitches-AI-Investors-Cheap-Power-Outside-Hormuz.html",
+   "fecha": "2026-12-16T20:00:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.771Z",
+   "fechaEstimada": false,
+   "extracto": "Oman is betting that sun, wind and a coastline outside the Strait of Hormuz can do for its economy what oil did. Omantel's $1.5 billion data centre in Salalah, announced on Monday, takes the sultanate's AI pipeline to about 1.65 GW of projects worth more than $5.8 billion. Omantel is leading the consortium behind the…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "ir"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "actividad",
+    "energia",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g4fd2d37de4e0"
+  },
+  {
+   "id": "b64d609c78c0",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Irán lleva las armas a las aulas: niños entrenados para la guerra",
+   "link": "https://www.dw.com/es/irán-lleva-las-armas-a-las-aulas-niños-entrenados-para-la-guerra/a-80244805?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-16T19:36:00.000Z",
+   "obtenido": "2026-12-16T20:04:01.649Z",
+   "fechaEstimada": false,
+   "extracto": "La televisión estatal iraní emite tutoriales sobre el uso de armas. Padres y docentes critican critican el adoctrinamiento e instrucción militar de escolares.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "ir"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gb64d609c78c0"
+  },
+  {
+   "id": "d8eda5d94057",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Ucrania y Rusia intercambian otros 1.004 prisioneros de guerra",
+   "link": "https://www.dw.com/es/ucrania-y-rusia-intercambian-otros-1-004-prisioneros-de-guerra/a-80244942?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-16T17:58:00.000Z",
+   "obtenido": "2026-12-16T20:04:01.691Z",
+   "fechaEstimada": false,
+   "extracto": "Se concretó la segunda parte del mayor canje de soldados en lo que va de conflicto. Esta vez la operación se llevó a cabo con la presencia de los emisarios de Estados Unidos.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "us",
+    "ua",
+    "ru"
+   ],
+   "regiones": [
+    "na",
+    "eu",
+    "eurasia"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gd8eda5d94057"
+  },
+  {
+   "id": "4c3dde8140e9",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
+   "fecha": "2026-12-16T17:35:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.773Z",
+   "fechaEstimada": false,
+   "extracto": "Higher oil prices are no longer enough to convince America's oil producers to accelerate expansion, with the latest Dallas Fed Energy Survey pointing to a more selective approach to investment heading into 2027. Nearly three-quarters of oil and gas executives surveyed by the Dallas Fed said sustained crude prices…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "oil prices",
+    "brent": "oil prices"
+   },
+   "temas": [
+    "energia"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g4c3dde8140e9"
+  },
+  {
+   "id": "8e54b659d054",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
+   "link": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
+   "fecha": "2026-12-16T17:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.774Z",
+   "fechaEstimada": false,
+   "extracto": "China is importing more iron ore than it can turn into steel, and the difference is piling up at its ports. Imports ran 3.1% higher through October while steel output fell 2.8%, and Reuters columnist Clyde Russell put stocks at Chinese ports at 157.36 million metric tons in the week to Nov. 20. That is the glut in its…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as",
+    "global"
+   ],
+   "materias": [
+    "hierro"
+   ],
+   "categorias": [
+    "industriales"
+   ],
+   "coincidencias": {
+    "hierro": "iron ore"
+   },
+   "temas": [
+    "comercio",
+    "energia",
+    "mineria",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "En la plata y los metales industriales, la actividad industrial pesa en la demanda; en el oro, la demanda de inversión y de bancos centrales suele pesar más."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g8e54b659d054"
+  },
+  {
+   "id": "546f8cbf1bde",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
+   "fecha": "2026-12-16T17:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.774Z",
+   "fechaEstimada": false,
+   "extracto": "For the first time since 2018, Argentina's state-run YPF is considering importing crude oil, because Vaca Muerta's record shale output is light oil and the heavy crude its refineries were built to run is dwindling. YPF is looking at heavy, low-sulfur crude to replace the domestic Escalante grade, whose output has…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "ar"
+   ],
+   "regiones": [
+    "latam"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "crude",
+    "brent": "crude"
+   },
+   "temas": [
+    "energia"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g546f8cbf1bde"
+  },
+  {
+   "id": "f0b08c82346a",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Ucrania busca soldados: las medidas para movilizar a más hombres",
+   "link": "https://www.dw.com/es/ucrania-busca-soldados-las-medidas-para-movilizar-a-más-hombres/a-80242197?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-16T17:18:00.000Z",
+   "obtenido": "2026-12-16T20:04:01.692Z",
+   "fechaEstimada": false,
+   "extracto": "Hasta ahora, los trabajadores aptos para el servicio militar en Ucrania podían solicitar una exención, pero el Gobierno ha endurecido los criterios. Decenas de miles de hombres podrían verse afectados.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "ua"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gf0b08c82346a"
+  },
+  {
+   "id": "1141c61c6b66",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "G20 Summit Exposes Deep Divisions Between Trump and Europe Over Russia",
+   "link": "https://oilprice.com/Geopolitics/Europe/G20-Summit-Exposes-Deep-Divisions-Between-Trump-and-Europe-Over-Russia.html",
+   "fecha": "2026-12-16T17:00:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.775Z",
+   "fechaEstimada": false,
+   "extracto": "World leaders directly challenged Russian President Vladimir Putin over the war in Ukraine, rejecting Moscow's justification for the invasion and pressing him to bring the fighting to an end. Putin addressed the G20 summit on December 14 by video link from Moscow, disputed the fact that Russia invaded its neighbor --…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "us",
+    "ua",
+    "ru"
+   ],
+   "regiones": [
+    "na",
+    "eu",
+    "eurasia",
+    "global"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g1141c61c6b66"
+  },
+  {
+   "id": "bfae6950370f",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "La guerra en Sudán: una tragedia humanitaria internacional",
+   "link": "https://www.dw.com/es/la-guerra-en-sudán-una-tragedia-humanitaria-internacional/a-80243622?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-16T16:56:00.000Z",
+   "obtenido": "2026-12-16T20:04:01.692Z",
+   "fechaEstimada": false,
+   "extracto": "La guerra en Sudán exacerba la catástrofe humanitaria en el país. La influencia de actores extranjeros va en aumento: Emiratos Árabes Unidos, Etiopía, Libia y Rusia persiguen sus propios intereses.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "ru",
+    "ae",
+    "ly",
+    "et"
+   ],
+   "regiones": [
+    "eurasia",
+    "me",
+    "af"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gbfae6950370f"
+  },
+  {
+   "id": "44a55c67fc1d",
+   "fuente": "dw_es",
+   "fuenteNombre": "DW Español",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Dos muertos en ataque “por error” de Israel contra puesto de la ONU",
+   "link": "https://www.dw.com/es/dos-muertos-en-ataque-por-error-de-israel-contra-puesto-de-la-onu/a-80244539?maca=spa-rss-sp-all-1122-xml-mrss",
+   "fecha": "2026-12-16T16:48:00.000Z",
+   "obtenido": "2026-12-16T20:04:01.693Z",
+   "fechaEstimada": false,
+   "extracto": "Un proyectil de artillería golpeó contra instalaciones de la UNDOF, en el sur de Siria. Hay al menos doce personas heridas, algunas de ellas de gravedad.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "DW Español",
+   "tax": 5,
+   "paises": [
+    "il",
+    "sy"
+   ],
+   "regiones": [
+    "me",
+    "global"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g44a55c67fc1d"
+  },
+  {
+   "id": "4a5c79337eae",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Canadian Oil and Gas M&A Hits Highest Level Since 2014",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Canadian-Oil-and-Gas-MA-Hits-Highest-Level-Since-2014.html",
+   "fecha": "2026-12-16T16:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.776Z",
+   "fechaEstimada": false,
+   "extracto": "Canadian oil and gas mergers and acquisitions jumped 54% this year to more than C$48.8 billion (US$33.9 billion), as high crude prices and Ottawa's push to expand oil and gas development fuel a wave of consolidation. Data provided to Reuters by Sayer Energy Advisors puts 2026 dealmaking at its highest since 2014,…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "ca",
+    "us"
+   ],
+   "regiones": [
+    "na"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "crude",
+    "brent": "crude"
+   },
+   "temas": [
+    "energia"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g4a5c79337eae"
+  },
+  {
+   "id": "e32afbb7d2f0",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "International coalition appeals to church leaders to act on Palestine",
+   "link": "https://www.aljazeera.com/news/2026/12/16/international-coalition-appeals-to-church-leaders-to-act-on-palestine?traffic_source=rss",
+   "fecha": "2026-12-16T16:14:11.000Z",
+   "obtenido": "2026-12-16T20:04:02.195Z",
+   "fechaEstimada": false,
+   "extracto": "The alliance, which includes more than 2,600 Catholic priests, has called for support for arms embargo on Israel.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "il",
+    "ps"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "sanciones"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "ge32afbb7d2f0"
+  },
+  {
+   "id": "5caeed66b35c",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Israeli forces raid school, detain students in occupied West Bank",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-forces-raid-school-detain-students-in-occupied-west-bank?traffic_source=rss",
+   "fecha": "2026-12-16T16:07:43.000Z",
+   "obtenido": "2026-12-16T20:04:02.196Z",
+   "fechaEstimada": false,
+   "extracto": "Several students and teachers were detained by Israeli forces following a raid on al-Mughayyir secondary school.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "il",
+    "ps"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g184eb4ca237c"
+  },
+  {
+   "id": "e120b0e83df6",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Xi Jinping leaves for China from Miami as G20 summit concludes",
+   "link": "https://www.scmp.com/news/us/diplomacy/article/3378376/xi-jinping-leaves-china-miami-g20-summit-concludes",
+   "fecha": "2026-12-16T16:07:38.000Z",
+   "obtenido": "2026-12-16T20:04:02.470Z",
+   "fechaEstimada": false,
+   "extracto": "Chinese President Xi Jinping departed from Miami aboard “Air China One” on Wednesday morning for the long flight back to Beijing after dinner with US President Donald Trump a few hours earlier, bilateral meetings with several leaders and a message to G20 delegates on the ills of protectionism and tariffs. During his…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/19f64040-18e2-4365-a475-d8a0af42381b_3ee4e70e.jpg?itok=KXug2L5k&v=1797437245",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/19f64040-18e2-4365-a475-d8a0af42381b_3ee4e70e.jpg?itok=KXug2L5k&v=1797437245"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "us",
+    "cn"
+   ],
+   "regiones": [
+    "na",
+    "as",
+    "global"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "aranceles"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "dolar",
+      "nombre": "Dólar",
+      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "ge120b0e83df6"
+  },
+  {
+   "id": "7d7a341da3cd",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Scientists could be one step closer to high-temperature superconductors",
+   "link": "https://www.scmp.com/news/china/science/article/3378351/scientists-could-be-one-step-closer-high-temperature-superconductors",
+   "fecha": "2026-12-16T16:00:10.000Z",
+   "obtenido": "2026-12-16T20:04:02.471Z",
+   "fechaEstimada": false,
+   "extracto": "Researchers in China and Germany have created a superconductor that brings physicists a step closer to their holy grail – a material that lets electricity flow with zero resistance at room temperature. Two groups at Jilin University in northeast China and a third led by Germany’s Max Planck Institutes found that by…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/ad9ed6f2-113f-4d74-b4bc-9e3f6bf1f6e9_943630f8.jpg?itok=xqd1vC9r&v=1797422588",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/ad9ed6f2-113f-4d74-b4bc-9e3f6bf1f6e9_943630f8.jpg?itok=xqd1vC9r&v=1797422588"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "de",
+    "cn"
+   ],
+   "regiones": [
+    "eu",
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "energia",
+    "mineria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g7d7a341da3cd"
+  },
+  {
+   "id": "5796efc2ed84",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "US states seek moratorium on AI development without safeguards",
+   "link": "https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss",
+   "fecha": "2026-12-16T15:55:41.000Z",
+   "obtenido": "2026-12-16T20:04:02.196Z",
+   "fechaEstimada": false,
+   "extracto": "In lawsuit naming top AI companies, four states ask judge to halt AI development until regulations are put in place.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "us"
+   ],
+   "regiones": [
+    "na"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "aranceles"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "dolar",
+      "nombre": "Dólar",
+      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g5796efc2ed84"
+  },
+  {
+   "id": "90672a52d077",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "US Oil Inventory Rise Falters",
+   "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Inventory-Rise-Falters.html",
+   "fecha": "2026-12-16T15:45:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.776Z",
+   "fechaEstimada": false,
+   "extracto": "Crude oil inventories in the United States saw a decrease of 2.1 million barrels during the week ending December 11, according to new data from the U.S. Energy Information Administration (EIA) released on Wednesday. The decrease brings commercial stockpiles to 422.5 million barrels, according to government data, which…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "us"
+   ],
+   "regiones": [
+    "na"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "crude",
+    "brent": "crude"
+   },
+   "temas": [
+    "energia",
+    "inventarios"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g90672a52d077"
+  },
+  {
+   "id": "7dcf3ca40328",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Israeli military ‘inadvertently’ fires on UN facility in southern Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria-2?traffic_source=rss",
+   "fecha": "2026-12-16T15:42:52.000Z",
+   "obtenido": "2026-12-16T20:04:02.196Z",
+   "fechaEstimada": false,
+   "extracto": "The ⁠Israeli ⁠military says its forces fired an artillery ⁠shell that “inadvertently” struck a UN facility in Syria.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "il",
+    "sy"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g7dcf3ca40328"
+  },
+  {
+   "id": "925eb9118bf1",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "India’s Crude Oil Imports Slump 16% to Three-Month Low",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Crude-Oil-Imports-Slump-16-to-Three-Month-Low.html",
+   "fecha": "2026-12-16T15:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.777Z",
+   "fechaEstimada": false,
+   "extracto": "India’s crude oil imports slumped by 16% in November from October, government data showed on Wednesday, as high October crude prices deterred purchases. Total crude oil imports in India dropped to 19.65 million tons, or about 4.8 million barrels per day (bpd) last month, down from the record high of 5.58 million bpd…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "in"
+   ],
+   "regiones": [
+    "as"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "crude",
+    "brent": "crude"
+   },
+   "temas": [
+    "comercio"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g925eb9118bf1"
+  },
+  {
+   "id": "51095c50d999",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Gaza families struggle to survive winter as rain floods displacement tents",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/16/gaza-families-struggle-to-survive-winter-as-rain-floods-displacement-tents?traffic_source=rss",
+   "fecha": "2026-12-16T15:29:24.000Z",
+   "obtenido": "2026-12-16T20:04:02.196Z",
+   "fechaEstimada": false,
+   "extracto": "",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "ps"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "clima"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g51095c50d999"
+  },
+  {
+   "id": "346d369de2d3",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "BP Shares Sink as New CEO Unveils Major Strategic Overhaul",
+   "link": "https://oilprice.com/Energy/Energy-General/BP-Shares-Sink-as-New-CEO-Unveils-Major-Strategic-Overhaul.html",
+   "fecha": "2026-12-16T15:00:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.778Z",
+   "fechaEstimada": false,
+   "extracto": "BP’s shares slumped on Tuesday after the energy major laid out plans to double down on its cost-cutting agenda and halve its borrowing in a new strategic overhaul. At a capital markets day in New York, chief executive Meg O’Neill vowed to step up the hydrocarbon giant’s drive to shore up its balance sheet, floating…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "oil prices",
+    "brent": "oil prices"
+   },
+   "temas": [
+    "energia"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g346d369de2d3"
+  },
+  {
+   "id": "764984dbff18",
+   "fuente": "mining_technology",
+   "fuenteNombre": "Mining Technology – Minería",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Vizsla Copper completes 40,000m exploration programme across Alaska and British Columbia",
+   "link": "https://www.mining-technology.com/news/vizsla-copper-completes-40000m-exploration-programme-across-alaska-and-british-columbia/",
+   "fecha": "2026-12-16T14:59:52.000Z",
+   "obtenido": "2026-12-16T20:04:02.552Z",
+   "fechaEstimada": false,
+   "extracto": "Drilling expanded by Vizsla, while acquisitions strengthened the company's Alaska portfolio ahead of further exploration in 2027. The post Vizsla Copper completes 40,000m exploration programme across Alaska and British Columbia appeared first on Mining Technology .",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Mining Technology – Minería",
+   "tax": 5,
+   "paises": [
+    "gb"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [
+    "cobre"
+   ],
+   "categorias": [
+    "industriales"
+   ],
+   "coincidencias": {
+    "cobre": "copper"
+   },
+   "temas": [
+    "energia",
+    "mineria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "En la plata y los metales industriales, la actividad industrial pesa en la demanda; en el oro, la demanda de inversión y de bancos centrales suele pesar más."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g764984dbff18"
+  },
+  {
+   "id": "c3769e8766c7",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Four peacekeepers killed as Israeli fire hits UN post in Syria",
+   "link": "https://www.aljazeera.com/news/2026/12/16/israeli-military-inadvertently-fires-on-un-facility-in-southern-syria?traffic_source=rss",
+   "fecha": "2026-12-16T14:53:16.000Z",
+   "obtenido": "2026-12-16T20:04:02.197Z",
+   "fechaEstimada": false,
+   "extracto": "Israeli military says an artillery shell 'inadvertently' struck the UN facility in southern Syria.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "il",
+    "sy"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gc3769e8766c7"
+  },
+  {
+   "id": "e06edd1a1b9b",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Why has Australia sold half of its gold reserves?",
+   "link": "https://www.aljazeera.com/news/2026/12/16/why-has-australia-sold-half-of-its-gold-reserves?traffic_source=rss",
+   "fecha": "2026-12-16T14:34:41.000Z",
+   "obtenido": "2026-12-16T20:04:02.198Z",
+   "fechaEstimada": false,
+   "extracto": "Central bank reallocates $4.67bn from gold sales to strengthen currency reserves.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "au"
+   ],
+   "regiones": [
+    "as"
+   ],
+   "materias": [
+    "oro"
+   ],
+   "categorias": [
+    "preciosos"
+   ],
+   "coincidencias": {
+    "oro": "gold"
+   },
+   "temas": [
+    "politica_monetaria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "tasas",
+      "nombre": "Tasas de interés",
+      "explicacion": "Tasas más altas aumentan el costo de oportunidad de mantener oro y plata (no pagan interés) y pueden enfriar la actividad; tasas más bajas, lo contrario. Importa la diferencia con lo que el mercado ya esperaba."
+     },
+     {
+      "canal": "dolar",
+      "nombre": "Dólar",
+      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "ge06edd1a1b9b"
+  },
+  {
+   "id": "a65d9d6000c3",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Europe's Gas Price Drops Below €70 for First Time Since September",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Europes-Gas-Price-Drops-Below-70-for-First-Time-Since-September.html",
+   "fecha": "2026-12-16T14:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.778Z",
+   "fechaEstimada": false,
+   "extracto": "Amid record LNG flows into European terminals, Europe’s benchmark natural gas tumbled by 3.6% early on Wednesday in Amsterdam, extending a week-long decline and sending prices to the lowest level in nearly three months. The front-month price at the Dutch Title Transfer Facility (TTF), the benchmark for Europe’s gas…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "nl"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [
+    "gas_natural"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "gas_natural": "lng"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "ga65d9d6000c3"
+  },
+  {
+   "id": "faacd1616bcf",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Satellite images show Houthis digging ‘trenches’ around Bab al-Mandeb",
+   "link": "https://www.aljazeera.com/news/2026/12/16/satellite-images-show-houthis-digging-trenches-around-bab-al-mandeb?traffic_source=rss",
+   "fecha": "2026-12-16T14:25:59.000Z",
+   "obtenido": "2026-12-16T20:04:02.199Z",
+   "fechaEstimada": false,
+   "extracto": "Southwest Yemen’s new fortifications suggest a strategy to dominate a key sea route and threaten vessels deep at sea.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "ye"
+   ],
+   "regiones": [
+    "me"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gfaacd1616bcf"
+  },
+  {
+   "id": "4e4104ca8646",
+   "fuente": "aljazeera",
+   "fuenteNombre": "Al Jazeera English",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Turkiye in talks with Indonesia over S-400 systems, says Erdogan",
+   "link": "https://www.aljazeera.com/news/2026/12/16/erdogan-says-political-will-growing-for-turkiye-rejoining-f-35-programme?traffic_source=rss",
+   "fecha": "2026-12-16T14:16:44.000Z",
+   "obtenido": "2026-12-16T20:04:02.199Z",
+   "fechaEstimada": false,
+   "extracto": "Turkish president says Ankara has held talks with Indonesia over selling its Russian-made S-400 missile defence systems.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Al Jazeera English",
+   "tax": 5,
+   "paises": [
+    "tr",
+    "ru",
+    "id"
+   ],
+   "regiones": [
+    "me",
+    "eurasia",
+    "as"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "conflicto"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g4e4104ca8646"
+  },
+  {
+   "id": "f2b05849a433",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del maíz en Rosario hoy 16 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-maiz-hoy-16-diciembre-2026/",
+   "fecha": "2026-12-16T14:06:34.000Z",
+   "obtenido": "2026-12-16T20:04:03.402Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización de maíz, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "maiz"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "maiz": "maiz"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g2a9ac67933c0"
+  },
+  {
+   "id": "ce26d69b34b2",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del Trigo en Rosario hoy 16 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-trigo-hoy-16-diciembre-2026/",
+   "fecha": "2026-12-16T14:06:12.000Z",
+   "obtenido": "2026-12-16T20:04:03.402Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización del trigo, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "trigo"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "trigo": "trigo"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g2a9ac67933c0"
+  },
+  {
+   "id": "494c164c169d",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del Girasol en Rosario hoy 16 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-girasol-hoy-16-diciembre-2026/",
+   "fecha": "2026-12-16T14:05:52.000Z",
+   "obtenido": "2026-12-16T20:04:03.402Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización del Girasol, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "aceite_girasol"
+   ],
+   "categorias": [
+    "aceites"
+   ],
+   "coincidencias": {
+    "aceite_girasol": "girasol"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g2a9ac67933c0"
+  },
+  {
+   "id": "98fa8aae2abb",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio de la Soja en Rosario hoy 16 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-de-la-soja-hoy-16-diciembre-2026/",
+   "fecha": "2026-12-16T14:05:32.000Z",
+   "obtenido": "2026-12-16T20:04:03.402Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización de soja, precio en tiempo real. Pizarra Rosario, cotización de cereales",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "soja"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "soja": "soja"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g2a9ac67933c0"
+  },
+  {
+   "id": "9b77a3caf47e",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Precio del Sorgo en Rosario hoy 16 diciembre 2026",
+   "link": "https://www.infocampo.com.ar/precio-del-sorgo-hoy-16-diciembre-2026/",
+   "fecha": "2026-12-16T14:05:12.000Z",
+   "obtenido": "2026-12-16T20:04:03.402Z",
+   "fechaEstimada": false,
+   "extracto": "Todo sobre la cotización del Sorgo, precio en tiempo real.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [
+    "sorgo"
+   ],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {
+    "sorgo": "sorgo"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g2a9ac67933c0"
+  },
+  {
+   "id": "8d3f2a75f2d3",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Rebounding Gulf Exports Keep Oil Prices Near 4-Month Low",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Rebounding-Gulf-Exports-Keep-Oil-Prices-Near-4-Month-Low.html",
+   "fecha": "2026-12-16T13:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.779Z",
+   "fechaEstimada": false,
+   "extracto": "Recovering oil flows from the Persian Gulf are easing concerns about supply disruptions despite continued attacks against tankers, keeping oil prices near the four-month low hit earlier this week. As of European morning trade on Wednesday, the front-month Brent Crude futures were up by 0.28% at $83.48 per barrel, the…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "us"
+   ],
+   "regiones": [
+    "na",
+    "eu",
+    "me"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "oil prices",
+    "brent": "oil prices"
+   },
+   "temas": [
+    "conflicto",
+    "comercio",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g8d3f2a75f2d3"
+  },
+  {
+   "id": "03ad5333aaeb",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Sanae Takaichi courts Xi Jinping at G20 while rallying allies against China’s squeeze",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378329/sanae-takaichi-courts-xi-jinping-g20-while-rallying-allies-against-chinas-squeeze",
+   "fecha": "2026-12-16T13:00:07.000Z",
+   "obtenido": "2026-12-16T20:04:02.473Z",
+   "fechaEstimada": false,
+   "extracto": "With a handshake on Monday and a 90-second chat about Gansu earthquake relief support on Tuesday, Japanese Prime Minister Sanae Takaichi made a second high-profile overture in as many months to Chinese President Xi Jinping. Takaichi’s outreach at the Group of 20 (G20) summit in Miami followed a similar encounter at…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/2bdaf361-13a5-4677-b1f8-593b9901e87d_1a12d442.jpg?itok=3adk3uda&v=1797414910",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/2bdaf361-13a5-4677-b1f8-593b9901e87d_1a12d442.jpg?itok=3adk3uda&v=1797414910"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "cn",
+    "jp"
+   ],
+   "regiones": [
+    "as",
+    "global"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "actividad",
+    "clima"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g03ad5333aaeb"
+  },
+  {
+   "id": "d36d135fdd93",
+   "fuente": "mining_technology",
+   "fuenteNombre": "Mining Technology – Minería",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Five key cost benefits to doubling your drain intervals",
+   "link": "https://www.mining-technology.com/sponsored/five-key-cost-benefits-to-doubling-your-drain-intervals/",
+   "fecha": "2026-12-16T12:43:26.000Z",
+   "obtenido": "2026-12-16T20:04:02.552Z",
+   "fechaEstimada": false,
+   "extracto": "In the face of rising costs, mining operators are looking to oil and fluid drain intervals to help the bottom line. The post Five key cost benefits to doubling your drain intervals appeared first on Mining Technology .",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Mining Technology – Minería",
+   "tax": 5,
+   "paises": [],
+   "regiones": [],
+   "materias": [],
+   "categorias": [
+    "industriales"
+   ],
+   "coincidencias": {},
+   "temas": [
+    "mineria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "gd36d135fdd93"
+  },
+  {
+   "id": "2c9fff559469",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "From Trump’s logos to a US$4,000 dress, things you may have missed from G20 in Miami",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
+   "fecha": "2026-12-16T12:40:08.000Z",
+   "obtenido": "2026-12-16T20:04:02.474Z",
+   "fechaEstimada": false,
+   "extracto": "We have put together stories from our reporting of the 2026 G20 summit in Miami. If you would like to see more of our reporting, please consider subscribing. 1. G20 or T20? Inside Trump’s logo-filled Miami summit At the summit, the Trump brand is unavoidable. It appears on the crested coffee cups, bags and water…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/94debcdf-baf2-40ec-b521-3ebeae61df71_29ec5baf.jpg?itok=kt5By8Lm&v=1797406664",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/94debcdf-baf2-40ec-b521-3ebeae61df71_29ec5baf.jpg?itok=kt5By8Lm&v=1797406664"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "us"
+   ],
+   "regiones": [
+    "na",
+    "global"
+   ],
+   "materias": [
+    "cafe"
+   ],
+   "categorias": [
+    "agricolas"
+   ],
+   "coincidencias": {
+    "cafe": "coffee"
+   },
+   "temas": [],
+   "relevante": true,
+   "impacto": null,
+   "grupo": "g2c9fff559469"
+  },
+  {
+   "id": "b2db03de001d",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "High LNG Prices Keep Asia Hooked on Coal",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/High-LNG-Prices-Keeps-Asia-Hooked-on-Coal.html",
+   "fecha": "2026-12-16T12:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.780Z",
+   "fechaEstimada": false,
+   "extracto": "The spike in LNG prices following the Middle East conflict has prompted Asian countries to boost production and consumption of thermal coal this year, and the trend will likely continue as gas prices remain nearly double compared to last year’s levels. China’s coal production has been essentially flat this year, amid…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as",
+    "me"
+   ],
+   "materias": [
+    "gas_natural",
+    "carbon"
+   ],
+   "categorias": [
+    "energia",
+    "industriales"
+   ],
+   "coincidencias": {
+    "gas_natural": "lng",
+    "carbon": "coal"
+   },
+   "temas": [
+    "conflicto",
+    "energia",
+    "mineria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "riesgo",
+      "nombre": "Riesgo geopolítico",
+      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "gb2db03de001d"
+  },
+  {
+   "id": "072763dac95c",
+   "fuente": "bbc_business",
+   "fuenteNombre": "BBC News – Business",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "What is happening to UK prices?",
+   "link": "https://www.bbc.co.uk/news/articles/c17rgd8e9gjo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-16T12:28:25.000Z",
+   "obtenido": "2026-12-16T20:04:01.850Z",
+   "fechaEstimada": false,
+   "extracto": "UK inflation rose in September, pushed up by higher petrol and diesel prices.",
+   "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg",
+   "imagenes": [
+    "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/73aa/live/9eb3d5f0-a8dd-11f0-a522-95977dce8b09.jpg"
+   ],
+   "imagenCredito": "BBC News – Business",
+   "tax": 5,
+   "paises": [
+    "gb"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [
+    "diesel"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "diesel": "diesel"
+   },
+   "temas": [
+    "inflacion"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "tasas",
+      "nombre": "Tasas de interés",
+      "explicacion": "Tasas más altas aumentan el costo de oportunidad de mantener oro y plata (no pagan interés) y pueden enfriar la actividad; tasas más bajas, lo contrario. Importa la diferencia con lo que el mercado ya esperaba."
+     },
+     {
+      "canal": "dolar",
+      "nombre": "Dólar",
+      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g072763dac95c"
+  },
+  {
+   "id": "d11cf7ddfd22",
+   "fuente": "mining_technology",
+   "fuenteNombre": "Mining Technology – Minería",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Energy Fuels signs MoU to expand German rare earth magnet output",
+   "link": "https://www.mining-technology.com/news/energy-fuels-german-rare-earth-magnet/",
+   "fecha": "2026-12-16T12:01:39.000Z",
+   "obtenido": "2026-12-16T20:04:02.553Z",
+   "fechaEstimada": false,
+   "extracto": "Energy Fuels has signed a memorandum of understanding (Mou) with the German and Dutch governments and European industrial companies to explore expanding rare earth permanent magnet production in Germany. The post Energy Fuels signs MoU to expand German rare earth magnet output appeared first on Mining Technology .",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Mining Technology – Minería",
+   "tax": 5,
+   "paises": [
+    "de",
+    "nl"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [
+    "tierras_raras"
+   ],
+   "categorias": [
+    "industriales"
+   ],
+   "coincidencias": {
+    "tierras_raras": "rare earth"
+   },
+   "temas": [
+    "energia",
+    "mineria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "En la plata y los metales industriales, la actividad industrial pesa en la demanda; en el oro, la demanda de inversión y de bancos centrales suele pesar más."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "gd11cf7ddfd22"
+  },
+  {
+   "id": "5789c326011a",
+   "fuente": "scmp_china",
+   "fuenteNombre": "South China Morning Post – China",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Trump and Xi’s G20 body language: warm friendship or political theatre?",
+   "link": "https://www.scmp.com/news/china/diplomacy/article/3378337/trump-and-xis-g20-body-language-warm-friendship-or-political-theatre",
+   "fecha": "2026-12-16T12:00:10.000Z",
+   "obtenido": "2026-12-16T20:04:02.475Z",
+   "fechaEstimada": false,
+   "extracto": "From friendly pats on the arm during the G20 summit to walking into Monday’s Mar-a-Lago banquet side by side, the body language between Chinese President Xi Jinping and US President Donald Trump was a striking display of personal diplomacy. Despite persistent friction over tariffs, AI and export controls, the two…",
+   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/16d9d3d7-f1c2-44d0-ad20-c1772fbb7784_5c36646b.jpg?itok=Z7lJw7pu&v=1797428133",
+   "imagenes": [
+    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/16/16d9d3d7-f1c2-44d0-ad20-c1772fbb7784_5c36646b.jpg?itok=Z7lJw7pu&v=1797428133"
+   ],
+   "imagenCredito": "South China Morning Post – China",
+   "tax": 5,
+   "paises": [
+    "us",
+    "cn"
+   ],
+   "regiones": [
+    "na",
+    "as",
+    "global"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "aranceles",
+    "comercio"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     },
+     {
+      "canal": "dolar",
+      "nombre": "Dólar",
+      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g5789c326011a"
+  },
+  {
+   "id": "0e806da2f259",
+   "fuente": "bbc_business",
+   "fuenteNombre": "BBC News – Business",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Is Christmas more expensive this year?",
+   "link": "https://www.bbc.co.uk/news/videos/ckregy49d7nzo?at_medium=RSS&at_campaign=rss",
+   "fecha": "2026-12-16T11:50:47.000Z",
+   "obtenido": "2026-12-16T20:04:01.855Z",
+   "fechaEstimada": false,
+   "extracto": "Is Christmas more expensive this year? One stallholder at this Canterbury Christmas Market said her costs have \"gone up dramatically”. The UK inflation rate stays at 3.6% in the year to November, the Office for National Statistics has said.",
+   "imagen": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/177a2b40-f948-11f1-a177-cdd300155b36.jpg",
+   "imagenes": [
+    "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/082c/live/177a2b40-f948-11f1-a177-cdd300155b36.jpg"
+   ],
+   "imagenCredito": "BBC News – Business",
+   "tax": 5,
+   "paises": [
+    "gb"
+   ],
+   "regiones": [
+    "eu"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "inflacion"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "tasas",
+      "nombre": "Tasas de interés",
+      "explicacion": "Tasas más altas aumentan el costo de oportunidad de mantener oro y plata (no pagan interés) y pueden enfriar la actividad; tasas más bajas, lo contrario. Importa la diferencia con lo que el mercado ya esperaba."
+     },
+     {
+      "canal": "dolar",
+      "nombre": "Dólar",
+      "explicacion": "Estas materias primas cotizan en dólares: un dólar más fuerte tiende a encarecerlas para compradores de otros países y puede presionar a la baja su precio en USD, aunque esa relación no se cumple siempre."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g0e806da2f259"
+  },
+  {
+   "id": "735e019f81a8",
+   "fuente": "mining_technology",
+   "fuenteNombre": "Mining Technology – Minería",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "WSP to assess Great Southern Copper’s Mostaza deposit in Chile",
+   "link": "https://www.mining-technology.com/news/wsp-great-southern-coppers-mostaza-deposit/",
+   "fecha": "2026-12-16T11:44:48.000Z",
+   "obtenido": "2026-12-16T20:04:02.554Z",
+   "fechaEstimada": false,
+   "extracto": "Great Southern Copper has appointed WSP Australia to carry out an initial review of the mineral deposit along with development potential at its Mostaza copper-silver discovery in Chile. The post WSP to assess Great Southern Copper’s Mostaza deposit in Chile appeared first on Mining Technology .",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Mining Technology – Minería",
+   "tax": 5,
+   "paises": [
+    "cl",
+    "au"
+   ],
+   "regiones": [
+    "latam",
+    "as"
+   ],
+   "materias": [
+    "plata",
+    "cobre"
+   ],
+   "categorias": [
+    "preciosos",
+    "industriales"
+   ],
+   "coincidencias": {
+    "plata": "silver",
+    "cobre": "copper"
+   },
+   "temas": [
+    "mineria"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g735e019f81a8"
+  },
+  {
+   "id": "d64731269bbb",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Asian Coal Prices Hit Three-Year High as China’s Cold Snap Boosts Demand",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Asian-Coal-Prices-Hit-Three-Year-High-as-Chinas-Cold-Snap-Boosts-Demand.html",
+   "fecha": "2026-12-16T11:30:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.780Z",
+   "fechaEstimada": false,
+   "extracto": "Higher Chinese coal demand amid a cold snap has pushed Asia’s benchmark coal prices this week to the highest level in more than three years. Newcastle coal futures, the Asian regional benchmark, broke above $160 per ton, settling at $160.65 per ton on Tuesday, the highest price since September 2023, according to data…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "cn"
+   ],
+   "regiones": [
+    "as",
+    "eu",
+    "me"
+   ],
+   "materias": [
+    "gas_natural",
+    "carbon"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "gas_natural": "lng",
+    "carbon": "coal"
+   },
+   "temas": [
+    "energia"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "gd64731269bbb"
+  },
+  {
+   "id": "b3e389d90540",
+   "fuente": "infocampo",
+   "fuenteNombre": "Infocampo – Agro y mercados",
+   "tipoFuente": "periodistica",
+   "idioma": "es",
+   "titulo": "Imparable: Brasil va por otra cosecha récord, con más de 365 millones de toneladas",
+   "link": "https://www.infocampo.com.ar/imparable-brasil-va-por-otra-cosecha-record-con-mas-de-365-millones-de-toneladas/",
+   "fecha": "2026-12-16T10:40:38.000Z",
+   "obtenido": "2026-12-16T20:04:03.404Z",
+   "fechaEstimada": false,
+   "extracto": "Una nueva estimación de la CONAB de Brasil ubica a la producción 2026/27 unas 4,3 millones de toneladas por encima del ciclo anterior. Esto ocurre pese a que se proyectan menos rindes, debido a que El Niño en ese país es en general perjudicial.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "Infocampo – Agro y mercados",
+   "tax": 5,
+   "paises": [
+    "br"
+   ],
+   "regiones": [
+    "latam"
+   ],
+   "materias": [],
+   "categorias": [
+    "granos"
+   ],
+   "coincidencias": {},
+   "temas": [
+    "clima"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "gb3e389d90540"
+  },
+  {
+   "id": "336fc80add0b",
+   "fuente": "oilprice",
+   "fuenteNombre": "OilPrice – Energía",
+   "tipoFuente": "periodistica",
+   "idioma": "en",
+   "titulo": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/1-Goldman-Sachs-Predicts-Global-Energy-Investment-Boom-After-Hormuz-Crisis.html",
+   "fecha": "2026-12-16T10:20:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.781Z",
+   "fechaEstimada": false,
+   "extracto": "Global energy investment in oil and gas supply and infrastructure is set to jump as both exporters and importers seek to mitigate supply risks following the Strait of Hormuz disruption, according to Goldman Sachs. As producers and buyers seek diversification of export outlets and greater energy security, the combined…",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OilPrice – Energía",
+   "tax": 5,
+   "paises": [
+    "ir"
+   ],
+   "regiones": [
+    "me",
+    "global"
+   ],
+   "materias": [
+    "wti",
+    "brent"
+   ],
+   "categorias": [
+    "energia"
+   ],
+   "coincidencias": {
+    "wti": "barrels per day",
+    "brent": "barrels per day"
+   },
+   "temas": [
+    "comercio",
+    "energia",
+    "transporte"
+   ],
+   "relevante": true,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
+     },
+     {
+      "canal": "oferta",
+      "nombre": "Oferta",
+      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
+     },
+     {
+      "canal": "transporte",
+      "nombre": "Transporte",
+      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
+     }
+    ],
+    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
+   },
+   "grupo": "g336fc80add0b"
+  },
+  {
    "id": "8090d5a0331f",
    "fuente": "scmp_business",
    "fuenteNombre": "South China Morning Post – Business",
@@ -1425,9 +3554,7 @@
    "paises": [],
    "regiones": [],
    "materias": [],
-   "categorias": [
-    "granos"
-   ],
+   "categorias": [],
    "coincidencias": {},
    "temas": [
     "inflacion"
@@ -2495,6 +4622,48 @@
     "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
    },
    "grupo": "g824cfa2ff76d"
+  },
+  {
+   "id": "44a0d12b80c5",
+   "fuente": "wto",
+   "fuenteNombre": "OMC (WTO) – Noticias",
+   "tipoFuente": "oficial",
+   "idioma": "en",
+   "titulo": "Trade Policy Review: United States of America",
+   "link": "https://www.wto.org/english/tratop_e/tpr_e/tpr_usa_16dec26_e.htm",
+   "fecha": "2026-12-16T00:00:00.000Z",
+   "obtenido": "2026-12-16T20:04:02.992Z",
+   "fechaEstimada": false,
+   "extracto": "The sixteenth review of the trade policies and practices of the United States of America takes place on 16 and 18 December 2026. The basis for the review is a report by the WTO Secretariat and a report by the Government of the United States of America.",
+   "imagen": null,
+   "imagenes": [],
+   "imagenCredito": "OMC (WTO) – Noticias",
+   "tax": 5,
+   "paises": [
+    "us"
+   ],
+   "regiones": [
+    "na",
+    "global"
+   ],
+   "materias": [],
+   "categorias": [],
+   "coincidencias": {},
+   "temas": [
+    "comercio"
+   ],
+   "relevante": false,
+   "impacto": {
+    "canales": [
+     {
+      "canal": "demanda",
+      "nombre": "Demanda",
+      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
+     }
+    ],
+    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
+   },
+   "grupo": "g44a0d12b80c5"
   },
   {
    "id": "813ec02f7ee2",
@@ -4488,7 +6657,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "aa4eeb523edd",
@@ -4520,7 +6689,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "ddeeff7d2974",
@@ -4552,7 +6721,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "94b758230a4b",
@@ -4584,7 +6753,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "d8288ee81460",
@@ -4616,7 +6785,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "f245953f0584",
@@ -7881,7 +10050,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "881fa5f76a4a",
@@ -7913,7 +10082,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "3a3cf1c954f4",
@@ -7945,7 +10114,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "47c96ffb1c6d",
@@ -7977,7 +10146,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "3a929b5cc306",
@@ -8009,7 +10178,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "f2fa58251309",
@@ -10603,7 +12772,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "4fdc656b14f3",
@@ -10635,7 +12804,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "8bacb77e6251",
@@ -10667,7 +12836,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "238ae2c35d35",
@@ -10699,7 +12868,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "842d6eea7126",
@@ -10731,7 +12900,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "11ac31c74c10",
@@ -11942,7 +14111,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "cde9462018f8",
@@ -11974,7 +14143,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "d7fdabcf7c86",
@@ -12006,7 +14175,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "e6b50673b4be",
@@ -12038,7 +14207,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "c8f341cd261b",
@@ -12070,7 +14239,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "6c237c61b6c0",
@@ -14366,7 +16535,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "cb87be483808",
@@ -14398,7 +16567,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "03189146bbe4",
@@ -14430,7 +16599,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "66cc19c150ee",
@@ -14462,7 +16631,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "d23efdcce07e",
@@ -14494,7 +16663,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "a0167ada3ad5",
@@ -18416,7 +20585,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "9ed7680de2ab",
@@ -18448,7 +20617,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "2c05e6806a3d",
@@ -18480,7 +20649,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "bd5788aacf9e",
@@ -18512,7 +20681,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "718623eef2e6",
@@ -18544,7 +20713,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "501bcaa85976",
@@ -22582,7 +24751,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "0515e7608413",
@@ -22614,7 +24783,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "54ddce7f9663",
@@ -22646,7 +24815,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "d2d9ea9e64f3",
@@ -22678,7 +24847,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "fae40829b30d",
@@ -22710,7 +24879,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "9e5086861d44",
@@ -26408,7 +28577,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "f612590552eb",
@@ -26440,7 +28609,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "dbf5d9045371",
@@ -26472,7 +28641,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "5acdf89038a4",
@@ -26504,7 +28673,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "4172ad0913cc",
@@ -26536,7 +28705,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "be45b601fef1",
@@ -30080,7 +32249,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "0a0a2f6ca940",
@@ -30112,7 +32281,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "3504e3485055",
@@ -30144,7 +32313,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "e782c273d8f2",
@@ -30176,7 +32345,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "2a9ac67933c0",
@@ -30208,7 +32377,7 @@
    "temas": [],
    "relevante": true,
    "impacto": null,
-   "grupo": "g4b61c5772fce"
+   "grupo": "g2a9ac67933c0"
   },
   {
    "id": "ab2d462a2512",
@@ -31600,7 +33769,7 @@
     ],
     "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
    },
-   "grupo": "gbc1d121de311"
+   "grupo": "g9b6108ea3010"
   },
   {
    "id": "d3baf89e24f6",
@@ -31747,7 +33916,7 @@
     ],
     "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
    },
-   "grupo": "gbc1d121de311"
+   "grupo": "g9b6108ea3010"
   },
   {
    "id": "bcbfa70735b8",
@@ -32608,1325 +34777,6 @@
     "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
    },
    "grupo": "g56ceaca1d9ac"
-  },
-  {
-   "id": "7bad5ee5b9d1",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Europe Faces Its Toughest Winter Energy Test Since 2022",
-   "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
-   "fecha": "2026-12-06T20:00:00.000Z",
-   "obtenido": "2026-12-07T00:19:46.155Z",
-   "fechaEstimada": false,
-   "extracto": "A colder-than-normal winter and insufficient storage plans could lead to higher energy bills in Europe this winter as gas prices continue to rise. While the region is expected to avoid shortages, many countries will likely pay higher gas prices. Europe entered the winter heating season in November with its lowest…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "ir"
-   ],
-   "regiones": [
-    "me",
-    "eu"
-   ],
-   "materias": [
-    "gas_natural"
-   ],
-   "categorias": [
-    "energia"
-   ],
-   "coincidencias": {
-    "gas_natural": "gas prices"
-   },
-   "temas": [
-    "energia",
-    "inventarios",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la cantidad de crudo, gas o combustibles disponible (producción, exportaciones, refinación o instalaciones afectadas)."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo esperado de energía: más actividad económica suele implicar más demanda de petróleo y gas; menos actividad, lo contrario."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g7bad5ee5b9d1"
-  },
-  {
-   "id": "15bf4dc61afc",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Massive car bomb used in Pakistani mining camp attack, officials say",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/massive-car-bomb-used-in-pakistani-mining-camp-attack-officials-say?traffic_source=rss",
-   "fecha": "2026-12-06T19:50:15.000Z",
-   "obtenido": "2026-12-07T00:19:45.469Z",
-   "fechaEstimada": false,
-   "extracto": "Pakistani officials say the copper-gold mine attack was carried out using a car packed with tonnes of explosives",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "pk"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [
-    "oro",
-    "cobre"
-   ],
-   "categorias": [
-    "preciosos",
-    "industriales"
-   ],
-   "coincidencias": {
-    "oro": "gold",
-    "cobre": "copper"
-   },
-   "temas": [
-    "conflicto",
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría afectar la producción minera o la cantidad de metal disponible para el mercado."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g15bf4dc61afc"
-  },
-  {
-   "id": "70e36b4a3b33",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Al menos 80 personas han muerto en ataques contra aldeas en Nigeria",
-   "link": "https://www.dw.com/es/al-menos-80-personas-han-muerto-en-ataques-contra-aldeas-en-nigeria/a-80154012?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-06T19:02:00.000Z",
-   "obtenido": "2026-12-07T00:19:45.613Z",
-   "fechaEstimada": false,
-   "extracto": "Los fulani, que son mayoritariamente musulmanes, se encuentran inmersos en una crisis con comunidades cristianas indígenas que se dedican principalmente a la agricultura.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "ng"
-   ],
-   "regiones": [
-    "af"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g70e36b4a3b33"
-  },
-  {
-   "id": "918473f35ba8",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Flash floods tear through villages in Indonesia’s Aceh",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/flash-floods-tear-through-villages-in-indonesias-aceh?traffic_source=rss",
-   "fecha": "2026-12-06T18:48:24.000Z",
-   "obtenido": "2026-12-07T00:19:45.470Z",
-   "fechaEstimada": false,
-   "extracto": "Flash floods and landslides have hit Indonesia’s Aceh province again, a year after devastating floods swept Sumatra.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "id"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "clima"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g918473f35ba8"
-  },
-  {
-   "id": "9e961360fe6a",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "London's AI Boom Is Short on Jobs, Oxford Economics Warns",
-   "link": "https://oilprice.com/Energy/Energy-General/Londons-AI-Boom-Is-Short-on-Jobs-Oxford-Economics-Warns.html",
-   "fecha": "2026-12-06T18:00:00.000Z",
-   "obtenido": "2026-12-07T00:19:46.156Z",
-   "fechaEstimada": false,
-   "extracto": "A boom in AI spending is making London the “engine of the UK’s growth” once again, economists have said, as the country is set to benefit from higher investment than European peers. Oxford Economics analysis has suggested that a rise in investment on information and communications (ICT) will benefit London’s economy…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "gb"
-   ],
-   "regiones": [
-    "eu"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "empleo",
-    "actividad"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g9e961360fe6a"
-  },
-  {
-   "id": "09832c1a1bee",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "La cultura de la memoria y la AfD: ¿fracasó Alemania?",
-   "link": "https://www.dw.com/es/la-cultura-de-la-memoria-y-la-afd-¿fracasó-alemania/a-80152874?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-06T17:35:00.000Z",
-   "obtenido": "2026-12-06T17:57:04.016Z",
-   "fechaEstimada": false,
-   "extracto": "Alemania quiere aprender de los crímenes del nacionalsocialismo. Sin embargo, con el auge de la AfD, historiadores, supervivientes y representantes de las minorías se plantean preguntas fundamentales.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "de"
-   ],
-   "regiones": [
-    "eu"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "sanciones"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "g09832c1a1bee"
-  },
-  {
-   "id": "f515e6492569",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Qatar’s PM says partnership with US can’t justify Iranian attacks",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/qatars-pm-says-partnership-with-us-cant-justify-iranian-attacks?traffic_source=rss",
-   "fecha": "2026-12-06T16:35:09.000Z",
-   "obtenido": "2026-12-06T17:57:04.129Z",
-   "fechaEstimada": false,
-   "extracto": "Qatar’s Prime Minister and Foreign Minister said that “having a partnership” with the US can’t justify Iranian attacks.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "qa",
-    "ir",
-    "us"
-   ],
-   "regiones": [
-    "me",
-    "na"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gf515e6492569"
-  },
-  {
-   "id": "c356e2a8e316",
-   "fuente": "oilprice",
-   "fuenteNombre": "OilPrice – Energía",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "How the Iran War Is Permanently Reshaping Global Energy Markets",
-   "link": "https://oilprice.com/Energy/Energy-General/How-the-Iran-War-Is-Permanently-Reshaping-Global-Energy-Markets.html",
-   "fecha": "2026-12-06T16:00:00.000Z",
-   "obtenido": "2026-12-06T17:57:04.920Z",
-   "fechaEstimada": false,
-   "extracto": "Several international organisations and energy experts now expect long-term change in the global energy landscape in response to the closure of the Strait of Hormuz and ongoing geopolitical challenges. While limitations on trade through the waterway were initially expected to encourage companies to reroute energy…",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "OilPrice – Energía",
-   "tax": 5,
-   "paises": [
-    "ir"
-   ],
-   "regiones": [
-    "me",
-    "global"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto",
-    "comercio",
-    "energia",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gc356e2a8e316"
-  },
-  {
-   "id": "c176a12634b2",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Iran’s FM: Blockade and sanctions are cost to pay for our sovereignty",
-   "link": "https://www.aljazeera.com/video/talk-to-al-jazeera/2026/12/6/irans-fm-blockade-and-sanctions-are-cost-to-pay-for-our-sovereignty?traffic_source=rss",
-   "fecha": "2026-12-06T15:49:09.000Z",
-   "obtenido": "2026-12-06T17:57:04.130Z",
-   "fechaEstimada": false,
-   "extracto": "Iranian Foreign Minister Abbas Araghchi tells Al Jazeera the region cannot continue in a state of neither war nor peace.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "ir"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto",
-    "sanciones"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gc176a12634b2"
-  },
-  {
-   "id": "99fe5c8c788c",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Irán asegura que cinco barcos petroleros se incendiaron en Ormuz",
-   "link": "https://www.dw.com/es/irán-asegura-que-cinco-barcos-petroleros-se-incendiaron-en-ormuz/a-80153043?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-06T14:37:00.000Z",
-   "obtenido": "2026-12-06T17:57:04.016Z",
-   "fechaEstimada": false,
-   "extracto": "La Guardia Revolucionaria informó del incidente detallando que las embarcaciones apagaron sus sistemas de localización y transitaban por vías no autorizadas.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "ir"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g99fe5c8c788c"
-  },
-  {
-   "id": "ef70ea2b240f",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "UK protesters demand more AI oversight",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/uk-protesters-demand-more-ai-oversight?traffic_source=rss",
-   "fecha": "2026-12-06T14:12:52.000Z",
-   "obtenido": "2026-12-06T17:57:04.131Z",
-   "fechaEstimada": false,
-   "extracto": "Protesters in London have voiced concerns over how AI may be erasing jobs and eroding quality of life.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "gb"
-   ],
-   "regiones": [
-    "eu"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "empleo"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gef70ea2b240f"
-  },
-  {
-   "id": "39700bffb767",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio del maíz en Rosario hoy 6 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-del-maiz-hoy-6-diciembre-2026/",
-   "fecha": "2026-12-06T14:06:13.000Z",
-   "obtenido": "2026-12-06T17:57:04.941Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización de maíz, precio en tiempo real.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "maiz"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "maiz": "maiz"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g4b61c5772fce"
-  },
-  {
-   "id": "ca17bbbea185",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio del Trigo en Rosario hoy 6 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-del-trigo-hoy-6-diciembre-2026/",
-   "fecha": "2026-12-06T14:05:54.000Z",
-   "obtenido": "2026-12-06T17:57:04.942Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización del trigo, precio en tiempo real.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "trigo"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "trigo": "trigo"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g4b61c5772fce"
-  },
-  {
-   "id": "7436524663f1",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio del Girasol en Rosario hoy 6 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-del-girasol-hoy-6-diciembre-2026/",
-   "fecha": "2026-12-06T14:05:42.000Z",
-   "obtenido": "2026-12-06T17:57:04.942Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización del Girasol, precio en tiempo real.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "aceite_girasol"
-   ],
-   "categorias": [
-    "aceites"
-   ],
-   "coincidencias": {
-    "aceite_girasol": "girasol"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g4b61c5772fce"
-  },
-  {
-   "id": "3362e9544c56",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio de la Soja en Rosario hoy 6 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-de-la-soja-hoy-6-diciembre-2026/",
-   "fecha": "2026-12-06T14:05:31.000Z",
-   "obtenido": "2026-12-06T17:57:04.942Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización de soja, precio en tiempo real. Pizarra Rosario, cotización de cereales",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "soja"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "soja": "soja"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g4b61c5772fce"
-  },
-  {
-   "id": "4b61c5772fce",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Precio del Sorgo en Rosario hoy 6 diciembre 2026",
-   "link": "https://www.infocampo.com.ar/precio-del-sorgo-hoy-6-diciembre-2026/",
-   "fecha": "2026-12-06T14:05:12.000Z",
-   "obtenido": "2026-12-06T17:57:04.942Z",
-   "fechaEstimada": false,
-   "extracto": "Todo sobre la cotización del Sorgo, precio en tiempo real.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [
-    "sorgo"
-   ],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {
-    "sorgo": "sorgo"
-   },
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "g4b61c5772fce"
-  },
-  {
-   "id": "0b5bc5ce0013",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "China’s upgraded DF-17 missiles could reduce US bases in Japan ‘to ashes’, report says",
-   "link": "https://www.scmp.com/news/china/military/article/3377027/chinas-upgraded-df-17-missiles-could-reduce-us-bases-japan-ashes-report-says",
-   "fecha": "2026-12-06T14:00:10.000Z",
-   "obtenido": "2026-12-06T17:57:04.385Z",
-   "fechaEstimada": false,
-   "extracto": "Beijing’s recently upgraded Dongfeng-17 (DF-17) hypersonic missile could easily reduce the missile defence networks of the United States and Japan across the first island chain “to ashes”, according to a recent analysis. However, its prohibitive cost will limit large-scale deployments and Beijing must pair it with…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/81832b96-caba-4d7b-b745-9dca929f4e85_96b68b39.jpg?itok=d8oSKcje&v=1796556092",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/81832b96-caba-4d7b-b745-9dca929f4e85_96b68b39.jpg?itok=d8oSKcje&v=1796556092"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "us",
-    "cn",
-    "jp"
-   ],
-   "regiones": [
-    "na",
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g0b5bc5ce0013"
-  },
-  {
-   "id": "bc1d121de311",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "What brought down the US F-16 over Hormuz: Iran or friendly fire?",
-   "link": "https://www.aljazeera.com/news/2026/12/6/what-brought-down-the-us-f-16-over-hormuz-iran-or-friendly-fire?traffic_source=rss",
-   "fecha": "2026-12-06T13:40:49.000Z",
-   "obtenido": "2026-12-06T17:57:04.132Z",
-   "fechaEstimada": false,
-   "extracto": "Iran first claimed it shot the jet down, then blamed US friendly fire. Washington says it is investigating the cause.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "us",
-    "ir"
-   ],
-   "regiones": [
-    "na",
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gbc1d121de311"
-  },
-  {
-   "id": "c072e29c5f81",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Israel kills fifth Hamas commander, highlighting Gaza’s ‘ceasefire trap’",
-   "link": "https://www.aljazeera.com/news/2026/12/6/israel-kills-fifth-hamas-chief-highlighting-gazas-ceasefire-trap-zone?traffic_source=rss",
-   "fecha": "2026-12-06T13:05:38.000Z",
-   "obtenido": "2026-12-06T17:57:04.133Z",
-   "fechaEstimada": false,
-   "extracto": "Nafez Sabih's assassination exposes how Israel uses Gaza 'truce' to hunt Hamas leaders and sway domestic politics.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "il",
-    "ps"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gc072e29c5f81"
-  },
-  {
-   "id": "ef313169322e",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Australia remembers Bondi shooting victims, almost one year on",
-   "link": "https://www.aljazeera.com/news/2026/12/6/australia-remembers-bondi-shooting-victims-almost-one-year-on?traffic_source=rss",
-   "fecha": "2026-12-06T13:02:54.000Z",
-   "obtenido": "2026-12-06T17:57:04.134Z",
-   "fechaEstimada": false,
-   "extracto": "Nearly a year after attackers killed 15 people, Australia's spy agency warns of risk of 'copycat' attacks.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "au"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gef313169322e"
-  },
-  {
-   "id": "6f8e0b1a11e8",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "“La exportación láctea va a seguir creciendo; lo que deseo es que el mercado interno se componga”",
-   "link": "https://www.infocampo.com.ar/la-exportacion-lactea-va-a-seguir-creciendo-lo-que-deseo-es-que-el-mercado-interno-se-componga/",
-   "fecha": "2026-12-06T12:53:28.000Z",
-   "obtenido": "2026-12-06T17:57:04.944Z",
-   "fechaEstimada": false,
-   "extracto": "Entrevista a Pablo Villano, presidente de Apymel. En un extenso mano a mano con Infocampo Estudio, destacó el crecimiento exportador como un factor positivo coyuntural para la industria láctea, pero advirtió la necesidad de que mejore también el consumo doméstico.",
-   "imagen": "https://www.youtube.com/embed/c7v1kNi895c",
-   "imagenes": [
-    "https://www.youtube.com/embed/c7v1kNi895c",
-    "https://www.infocampo.com.ar/wp-content/uploads/2026/12/apymel-pablo-villano.png"
-   ],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "actividad",
-    "comercio"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "demanda",
-      "nombre": "Demanda",
-      "explicacion": "Podría cambiar el consumo o las compras de materias primas por parte de empresas y países."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g6f8e0b1a11e8"
-  },
-  {
-   "id": "815929f97f96",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "WHO warns violence in DRC making it ‘nearly impossible’ to contain Ebola",
-   "link": "https://www.aljazeera.com/news/2026/12/6/who-warns-violence-in-drc-making-it-nearly-impossible-to-contain-ebola?traffic_source=rss",
-   "fecha": "2026-12-06T12:49:19.000Z",
-   "obtenido": "2026-12-06T17:57:04.134Z",
-   "fechaEstimada": false,
-   "extracto": "WHO chief says two drivers transporting supplies for the Ebola outbreak were killed in armed attack.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "cd"
-   ],
-   "regiones": [
-    "af"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g815929f97f96"
-  },
-  {
-   "id": "972dc9de88ff",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "China unveils ‘drone terminator’ machine shotgun on eve of Zhuhai air show",
-   "link": "https://www.scmp.com/news/china/military/article/3377033/china-unveils-drone-terminator-machine-shotgun-eve-zhuhai-air-show",
-   "fecha": "2026-12-06T12:30:37.000Z",
-   "obtenido": "2026-12-06T17:57:04.386Z",
-   "fechaEstimada": false,
-   "extracto": "China has unveiled a counter-drone machine shotgun ahead of its flagship air show, which opens on Monday with an extensive line-up of uncrewed systems and anti-drone defences. It is China’s first such weapon, according to state broadcaster CCTV, which aired footage on Sunday of the shotgun displayed in one of the…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/fc771652-e24a-409e-9db5-b1ca903702ca_26a8f6a8.jpg?itok=rbL-59kb&v=1796559525",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/fc771652-e24a-409e-9db5-b1ca903702ca_26a8f6a8.jpg?itok=rbL-59kb&v=1796559525"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g972dc9de88ff"
-  },
-  {
-   "id": "01bb82ad4f7a",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Ucrania ataca con drones planta química cercana a Moscú",
-   "link": "https://www.dw.com/es/ucrania-ataca-con-drones-planta-química-cercana-a-moscú/a-80152768?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-06T12:28:00.000Z",
-   "obtenido": "2026-12-06T17:57:04.017Z",
-   "fechaEstimada": false,
-   "extracto": "La fábrica afectada genera materia prima para producir combustible destinado a misiles de crucero.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "ua",
-    "ru"
-   ],
-   "regiones": [
-    "eu",
-    "eurasia"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g01bb82ad4f7a"
-  },
-  {
-   "id": "d8b6e8159cec",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Is Iran using Oman cove smugglers as cover for attacks on Hormuz ships?",
-   "link": "https://www.aljazeera.com/news/2026/12/6/is-iran-using-oman-cove-smugglers-as-cover-for-attacks-on-hormuz-ships?traffic_source=rss",
-   "fecha": "2026-12-06T12:19:57.000Z",
-   "obtenido": "2026-12-06T17:57:04.134Z",
-   "fechaEstimada": false,
-   "extracto": "Attacks near Oman's Khasab have surged since October, with Iranian craft reportedly hiding among smugglers' speedboats.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "ir"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto",
-    "transporte"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     },
-     {
-      "canal": "transporte",
-      "nombre": "Transporte",
-      "explicacion": "Podría encarecer o demorar fletes y seguros, o desviar rutas. Suele afectar el costo y el plazo de entrega más que la producción."
-     }
-    ],
-    "nota": "Hay más de un canal posible y pueden actuar en sentidos opuestos: el efecto neto sobre los precios es incierto."
-   },
-   "grupo": "gd8b6e8159cec"
-  },
-  {
-   "id": "08e6e43baa2c",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "Huge new tungsten belt could double China’s reserves vital to AI chips and weapons",
-   "link": "https://www.scmp.com/news/china/science/article/3376838/huge-new-tungsten-belt-could-double-chinas-reserves-vital-ai-chips-and-weapons",
-   "fecha": "2026-12-06T12:00:11.000Z",
-   "obtenido": "2026-12-06T17:57:04.387Z",
-   "fechaEstimada": false,
-   "extracto": "Researchers in China have identified a vast, previously unknown reserve of tungsten – one of the world’s most strategically important yet overlooked metals, with applications ranging from artificial intelligence (AI) chips to advanced weapons. Confirmation of the world-class tungsten belt straddling northern Jiangxi…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/d9f187b3-0a13-4f23-bddd-171b7c2f6229_60181a86.jpg?itok=Cmk_dtcu&v=1796367932",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/04/d9f187b3-0a13-4f23-bddd-171b7c2f6229_60181a86.jpg?itok=Cmk_dtcu&v=1796367932"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "mineria"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "oferta",
-      "nombre": "Oferta",
-      "explicacion": "Podría alterar la producción o las exportaciones de bienes primarios."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g08e6e43baa2c"
-  },
-  {
-   "id": "3b137339e65b",
-   "fuente": "aljazeera",
-   "fuenteNombre": "Al Jazeera English",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "New Yorkers demand justice after Chinese chef dies from subway attack",
-   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/6/new-yorkers-demand-justice-after-chinese-chef-dies-from-subway-attack?traffic_source=rss",
-   "fecha": "2026-12-06T11:50:04.000Z",
-   "obtenido": "2026-12-06T17:57:04.134Z",
-   "fechaEstimada": false,
-   "extracto": "",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "Al Jazeera English",
-   "tax": 5,
-   "paises": [
-    "cn"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g3b137339e65b"
-  },
-  {
-   "id": "f390d4b0efb8",
-   "fuente": "infocampo",
-   "fuenteNombre": "Infocampo – Agro y mercados",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "La cosecha de ajo en Mendoza avanza con sabor agridulce: buenos calibres, pero bajos precios",
-   "link": "https://www.infocampo.com.ar/la-cosecha-de-ajo-en-mendoza-avanza-con-sabor-agridulce-buenos-calibres-pero-bajos-precios/",
-   "fecha": "2026-12-06T11:17:55.000Z",
-   "obtenido": "2026-12-06T17:57:04.944Z",
-   "fechaEstimada": false,
-   "extracto": "Con casi el 90% de la producción levantada, la cadena del ajo todavía evalúa el impacto sobre la calidad de las lluvias primaverales. Advierten sobre valores por debajo de los costos y hay dudas sobre la siembra 2027.",
-   "imagen": "https://www.infocampo.com.ar/wp-content/uploads/2020/06/cultivo-de-ajo-stoller-infocampo.jpg",
-   "imagenes": [
-    "https://www.infocampo.com.ar/wp-content/uploads/2020/06/cultivo-de-ajo-stoller-infocampo.jpg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2020/02/como_se_planta_el_ajo.jpeg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2020/02/como_se_planta_el_ajo-1024x680.jpeg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2020/06/cultivo-de-ajo-stoller-infocampo-1024x584.jpg",
-    "https://www.infocampo.com.ar/wp-content/uploads/2025/08/ajos.png"
-   ],
-   "imagenCredito": "Infocampo – Agro y mercados",
-   "tax": 5,
-   "paises": [],
-   "regiones": [],
-   "materias": [],
-   "categorias": [
-    "granos"
-   ],
-   "coincidencias": {},
-   "temas": [],
-   "relevante": true,
-   "impacto": null,
-   "grupo": "gf390d4b0efb8"
-  },
-  {
-   "id": "5a0918ebd4db",
-   "fuente": "scmp_china",
-   "fuenteNombre": "South China Morning Post – China",
-   "tipoFuente": "periodistica",
-   "idioma": "en",
-   "titulo": "China’s ‘brazen’ satellite weapon test poses a challenge: US Pacific commander Paparo",
-   "link": "https://www.scmp.com/news/china/military/article/3377024/chinas-brazen-satellite-weapon-test-poses-challenge-us-pacific-commander-paparo",
-   "fecha": "2026-12-06T11:00:15.000Z",
-   "obtenido": "2026-12-06T17:57:04.388Z",
-   "fechaEstimada": false,
-   "extracto": "The top US commander in the Indo-Pacific has criticised China’s unprecedented test of a weapon fired from an orbiting satellite, warning that growing Chinese space warfare capabilities pose a new military challenge that Washington must address. Reuters reported on Friday that China had conducted a groundbreaking…",
-   "imagen": "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/c7b6f3c1-eb86-4e61-a86a-4a163b364559_599998f5.jpg?itok=a8w0VZE8&v=1796553082",
-   "imagenes": [
-    "https://cdn.i-scmp.com/sites/default/files/styles/1280x720/public/d8/images/canvas/2026/12/06/c7b6f3c1-eb86-4e61-a86a-4a163b364559_599998f5.jpg?itok=a8w0VZE8&v=1796553082"
-   ],
-   "imagenCredito": "South China Morning Post – China",
-   "tax": 5,
-   "paises": [
-    "us",
-    "cn"
-   ],
-   "regiones": [
-    "na",
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "g5a0918ebd4db"
-  },
-  {
-   "id": "d734f5f93c14",
-   "fuente": "bbc_mundo",
-   "fuenteNombre": "BBC News Mundo",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Australia conmemora el primer aniversario del tiroteo masivo en Bondi Beach durante una celebración de Hanukkah",
-   "link": "https://www.bbc.com/mundo/articles/cm93rwrgn2eno?at_medium=RSS&at_campaign=rss",
-   "fecha": "2026-12-06T10:31:34.000Z",
-   "obtenido": "2026-12-06T17:57:03.932Z",
-   "fechaEstimada": false,
-   "extracto": "La congregación conmemora el ataque del 14 de diciembre de 2025, el peor tiroteo masivo en Australia en casi tres décadas, que dejó 15 muertos, entre ellos una niña de 10 años.",
-   "imagen": "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20d3/live/20ae0fc0-f172-11f1-b77b-cf755c7e0b43.jpg",
-   "imagenes": [
-    "https://ichef.bbci.co.uk/ace/ws/240/cpsprodpb/20d3/live/20ae0fc0-f172-11f1-b77b-cf755c7e0b43.jpg"
-   ],
-   "imagenCredito": "BBC News Mundo",
-   "tax": 5,
-   "paises": [
-    "au"
-   ],
-   "regiones": [
-    "as"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gd734f5f93c14"
-  },
-  {
-   "id": "bc5d7496d90b",
-   "fuente": "dw_es",
-   "fuenteNombre": "DW Español",
-   "tipoFuente": "periodistica",
-   "idioma": "es",
-   "titulo": "Israel mata a líder del brazo armado de Hamás en el norte de Gaza",
-   "link": "https://www.dw.com/es/israel-mata-a-líder-del-brazo-armado-de-hamás-en-el-norte-de-gaza/a-80152204?maca=spa-rss-sp-all-1122-xml-mrss",
-   "fecha": "2026-12-06T10:27:00.000Z",
-   "obtenido": "2026-12-06T17:57:04.018Z",
-   "fechaEstimada": false,
-   "extracto": "Nafez Sabih es el quinto jefe del ala militar que mata el gobierno de Netanyahu desde el atentado terrorista de octubre de 2023.",
-   "imagen": null,
-   "imagenes": [],
-   "imagenCredito": "DW Español",
-   "tax": 5,
-   "paises": [
-    "il",
-    "ps"
-   ],
-   "regiones": [
-    "me"
-   ],
-   "materias": [],
-   "categorias": [],
-   "coincidencias": {},
-   "temas": [
-    "conflicto"
-   ],
-   "relevante": true,
-   "impacto": {
-    "canales": [
-     {
-      "canal": "riesgo",
-      "nombre": "Riesgo geopolítico",
-      "explicacion": "Aumenta la incertidumbre: suele elevar la demanda de activos refugio como el oro y puede sumar una prima de riesgo al petróleo si involucra zonas productoras o rutas clave."
-     }
-    ],
-    "nota": "La dirección y la magnitud del efecto son inciertas y dependen de lo que el mercado ya esperaba."
-   },
-   "grupo": "gbc5d7496d90b"
   }
  ]
 }
