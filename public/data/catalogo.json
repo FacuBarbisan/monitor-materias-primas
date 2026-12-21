@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-21T01:36:20.471Z",
- "ultimoCiclo": "2026-12-21T01:36:20.471Z",
+ "generado": "2026-12-21T07:57:24.992Z",
+ "ultimoCiclo": "2026-12-21T07:57:24.992Z",
  "cadaMin": 360,
  "categorias": {
   "energia": "Energía",
@@ -17,17 +17,17 @@
    "nombre": "FRED (Fed de St. Louis)",
    "url": "https://fred.stlouisfed.org/",
    "licencia": "Datos públicos; las series P…USDM provienen del FMI (Primary Commodity Prices).",
-   "ultimoIntento": "2026-12-21T01:35:53.913Z",
-   "ultimoExito": "2026-12-21T01:36:20.454Z",
-   "ultimoError": "28 serie(s) con error. Último: FRED respondió HTTP 403",
-   "seriesOk": 15,
-   "seriesError": 28
+   "ultimoIntento": "2026-12-21T07:56:57.682Z",
+   "ultimoExito": "2026-12-21T07:57:24.973Z",
+   "ultimoError": "19 serie(s) con error. Último: FRED respondió HTTP 403",
+   "seriesOk": 24,
+   "seriesError": 19
   },
   "eia": {
    "nombre": "EIA (Administración de Información Energética de EE. UU.)",
    "url": "https://www.eia.gov/opendata/",
    "licencia": "Datos públicos del gobierno de EE. UU.",
-   "ultimoIntento": "2026-12-21T01:35:52.895Z",
+   "ultimoIntento": "2026-12-21T07:56:57.117Z",
    "ultimoExito": "2026-12-18T15:48:42.578Z",
    "ultimoError": "EIA respondió 403",
    "usaClaveDemo": true
@@ -36,8 +36,8 @@
    "nombre": "Banco Mundial – Pink Sheet",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
    "licencia": "CC BY 4.0. Fuente: World Bank Commodity Price Data (The Pink Sheet).",
-   "ultimoIntento": "2026-12-21T01:35:53.381Z",
-   "ultimoExito": "2026-12-21T01:35:53.912Z",
+   "ultimoIntento": "2026-12-21T07:56:57.364Z",
+   "ultimoExito": "2026-12-21T07:56:57.682Z",
    "ultimoError": null,
    "archivo": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   }
@@ -78,7 +78,7 @@
      "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.454Z",
+      "ultimoIntento": "2026-12-21T07:57:24.973Z",
       "ultimoExito": "2026-12-18T15:49:18.547Z",
       "ultimoError": "EIA respondió 403",
       "verificada": true
@@ -121,7 +121,7 @@
      "n": 1257,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.455Z",
+      "ultimoIntento": "2026-12-21T07:57:24.973Z",
       "ultimoExito": "2026-12-18T15:49:18.548Z",
       "ultimoError": "EIA respondió 403",
       "verificada": true
@@ -164,7 +164,7 @@
      "n": 1246,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.455Z",
+      "ultimoIntento": "2026-12-21T07:57:24.973Z",
       "ultimoExito": "2026-12-19T19:52:21.216Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -190,9 +190,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.455Z",
+      "ultimoIntento": "2026-12-21T07:57:24.973Z",
       "ultimoExito": "2026-12-21T01:36:20.456Z",
-      "ultimoError": null,
+      "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
      }
     },
@@ -216,9 +216,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
-      "ultimoExito": "2026-12-20T22:29:38.352Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.973Z",
+      "ultimoExito": "2026-12-21T07:57:24.975Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -253,8 +253,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
-      "ultimoExito": "2026-12-21T01:36:20.457Z",
+      "ultimoIntento": "2026-12-21T07:57:24.975Z",
+      "ultimoExito": "2026-12-21T07:57:24.975Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -290,7 +290,7 @@
      "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
+      "ultimoIntento": "2026-12-21T07:57:24.975Z",
       "ultimoExito": "2026-12-20T22:29:38.354Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -324,12 +324,12 @@
       "2026-12-14",
       3.075
      ],
-     "n": 1245,
+     "n": 1244,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
-      "ultimoExito": "2026-12-20T08:17:46.350Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.975Z",
+      "ultimoExito": "2026-12-21T07:57:24.977Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -364,7 +364,7 @@
      "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
+      "ultimoIntento": "2026-12-21T07:57:24.977Z",
       "ultimoExito": "2026-12-20T18:54:19.808Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -398,12 +398,12 @@
       "2026-12-14",
       0.964
      ],
-     "n": 1244,
+     "n": 1243,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
-      "ultimoExito": "2026-12-20T18:54:19.809Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.977Z",
+      "ultimoExito": "2026-12-21T07:57:24.977Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -438,9 +438,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
-      "ultimoExito": "2026-12-20T22:29:38.355Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.977Z",
+      "ultimoExito": "2026-12-21T07:57:24.978Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -480,8 +480,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.457Z",
-      "ultimoExito": "2026-12-21T01:36:20.458Z",
+      "ultimoIntento": "2026-12-21T07:57:24.978Z",
+      "ultimoExito": "2026-12-21T07:57:24.978Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -522,8 +522,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.458Z",
-      "ultimoExito": "2026-12-21T01:36:20.459Z",
+      "ultimoIntento": "2026-12-21T07:57:24.978Z",
+      "ultimoExito": "2026-12-21T07:57:24.979Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -564,8 +564,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.459Z",
-      "ultimoExito": "2026-12-21T01:36:20.460Z",
+      "ultimoIntento": "2026-12-21T07:57:24.979Z",
+      "ultimoExito": "2026-12-21T07:57:24.979Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -623,9 +623,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.460Z",
-      "ultimoExito": "2026-12-20T22:29:38.358Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.979Z",
+      "ultimoExito": "2026-12-21T07:57:24.980Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -660,9 +660,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.460Z",
-      "ultimoExito": "2026-12-20T22:29:38.359Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.980Z",
+      "ultimoExito": "2026-12-21T07:57:24.980Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -697,9 +697,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.460Z",
-      "ultimoExito": "2026-12-20T22:29:38.359Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.980Z",
+      "ultimoExito": "2026-12-21T07:57:24.980Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -734,9 +734,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.460Z",
-      "ultimoExito": "2026-12-20T22:29:38.360Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.980Z",
+      "ultimoExito": "2026-12-21T07:57:24.981Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -771,8 +771,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.460Z",
-      "ultimoExito": "2026-12-21T01:36:20.461Z",
+      "ultimoIntento": "2026-12-21T07:57:24.981Z",
+      "ultimoExito": "2026-12-21T07:57:24.982Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -808,8 +808,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.461Z",
-      "ultimoExito": "2026-12-21T01:36:20.461Z",
+      "ultimoIntento": "2026-12-21T07:57:24.982Z",
+      "ultimoExito": "2026-12-21T07:57:24.983Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -845,9 +845,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.461Z",
-      "ultimoExito": "2026-12-20T22:29:38.361Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.983Z",
+      "ultimoExito": "2026-12-21T07:57:24.984Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -918,9 +918,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.461Z",
-      "ultimoExito": "2026-12-20T22:29:38.362Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.984Z",
+      "ultimoExito": "2026-12-21T07:57:24.985Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -961,9 +961,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.461Z",
-      "ultimoExito": "2026-12-20T14:41:18.888Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.985Z",
+      "ultimoExito": "2026-12-21T07:57:24.985Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -1004,8 +1004,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.461Z",
-      "ultimoExito": "2026-12-21T01:36:20.462Z",
+      "ultimoIntento": "2026-12-21T07:57:24.985Z",
+      "ultimoExito": "2026-12-21T07:57:24.985Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1041,8 +1041,8 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.462Z",
-      "ultimoExito": "2026-12-21T01:36:20.462Z",
+      "ultimoIntento": "2026-12-21T07:57:24.985Z",
+      "ultimoExito": "2026-12-21T07:57:24.986Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1078,8 +1078,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.462Z",
-      "ultimoExito": "2026-12-21T01:36:20.463Z",
+      "ultimoIntento": "2026-12-21T07:57:24.986Z",
+      "ultimoExito": "2026-12-21T07:57:24.986Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1114,8 +1114,8 @@
      "n": 284,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.463Z",
-      "ultimoExito": "2026-12-21T01:36:20.464Z",
+      "ultimoIntento": "2026-12-21T07:57:24.986Z",
+      "ultimoExito": "2026-12-21T07:57:24.987Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1151,9 +1151,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.464Z",
-      "ultimoExito": "2026-12-20T18:54:19.814Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
+      "ultimoExito": "2026-12-21T07:57:24.987Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -1188,9 +1188,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.464Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
       "ultimoExito": "2026-12-21T01:36:20.464Z",
-      "ultimoError": null,
+      "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
      }
     }
@@ -1225,7 +1225,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.464Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
       "ultimoExito": "2026-12-20T14:41:18.889Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1262,8 +1262,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.464Z",
-      "ultimoExito": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
+      "ultimoExito": "2026-12-21T07:57:24.987Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1299,7 +1299,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
       "ultimoExito": "2026-12-20T01:58:46.284Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1336,7 +1336,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
       "ultimoExito": "2026-12-20T18:54:19.815Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1373,7 +1373,7 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
       "ultimoExito": "2026-12-19T23:08:12.235Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1410,7 +1410,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
       "ultimoExito": "2026-12-20T22:29:38.366Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1447,8 +1447,8 @@
      "n": 287,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.465Z",
-      "ultimoExito": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.987Z",
+      "ultimoExito": "2026-12-21T07:57:24.988Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1484,9 +1484,9 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.465Z",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
       "ultimoExito": "2026-12-21T01:36:20.466Z",
-      "ultimoError": null,
+      "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
      }
     }
@@ -1521,7 +1521,7 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.466Z",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
       "ultimoExito": "2026-12-20T18:54:19.816Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1558,7 +1558,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.466Z",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
       "ultimoExito": "2026-12-20T22:29:38.366Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1595,7 +1595,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.466Z",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
       "ultimoExito": "2026-12-20T22:29:38.367Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1621,9 +1621,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.466Z",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
       "ultimoExito": "2026-12-21T01:36:20.466Z",
-      "ultimoError": null,
+      "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
      }
     }
@@ -1658,8 +1658,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.466Z",
-      "ultimoExito": "2026-12-21T01:36:20.467Z",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
+      "ultimoExito": "2026-12-21T07:57:24.988Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1701,9 +1701,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.467Z",
-      "ultimoExito": "2026-12-20T22:29:38.368Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.988Z",
+      "ultimoExito": "2026-12-21T07:57:24.989Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -1738,9 +1738,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.467Z",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
       "ultimoExito": "2026-12-21T01:36:20.467Z",
-      "ultimoError": null,
+      "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
      }
     }
@@ -1775,9 +1775,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.467Z",
-      "ultimoExito": "2026-12-20T22:29:38.369Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
+      "ultimoExito": "2026-12-21T07:57:24.989Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -1812,9 +1812,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.467Z",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
       "ultimoExito": "2026-12-21T01:36:20.468Z",
-      "ultimoError": null,
+      "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
      }
     }
@@ -1849,9 +1849,9 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.468Z",
-      "ultimoExito": "2026-12-20T08:17:46.356Z",
-      "ultimoError": "FRED respondió HTTP 403",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
+      "ultimoExito": "2026-12-21T07:57:24.989Z",
+      "ultimoError": null,
       "verificada": true
      }
     }
@@ -1886,7 +1886,7 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.468Z",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
       "ultimoExito": "2026-12-20T22:29:38.369Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1923,7 +1923,7 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.468Z",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
       "ultimoExito": "2026-12-20T01:58:46.289Z",
       "ultimoError": "FRED respondió HTTP 403",
       "verificada": true
@@ -1959,8 +1959,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.468Z",
-      "ultimoExito": "2026-12-21T01:36:20.468Z",
+      "ultimoIntento": "2026-12-21T07:57:24.989Z",
+      "ultimoExito": "2026-12-21T07:57:24.990Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1995,8 +1995,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.468Z",
-      "ultimoExito": "2026-12-21T01:36:20.469Z",
+      "ultimoIntento": "2026-12-21T07:57:24.990Z",
+      "ultimoExito": "2026-12-21T07:57:24.990Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2031,8 +2031,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.469Z",
-      "ultimoExito": "2026-12-21T01:36:20.470Z",
+      "ultimoIntento": "2026-12-21T07:57:24.990Z",
+      "ultimoExito": "2026-12-21T07:57:24.991Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2067,8 +2067,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.470Z",
-      "ultimoExito": "2026-12-21T01:36:20.470Z",
+      "ultimoIntento": "2026-12-21T07:57:24.991Z",
+      "ultimoExito": "2026-12-21T07:57:24.991Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2103,8 +2103,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-21T01:36:20.470Z",
-      "ultimoExito": "2026-12-21T01:36:20.471Z",
+      "ultimoIntento": "2026-12-21T07:57:24.991Z",
+      "ultimoExito": "2026-12-21T07:57:24.992Z",
       "ultimoError": null,
       "verificada": true
      }
