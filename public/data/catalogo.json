@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-23T15:51:01.907Z",
- "ultimoCiclo": "2026-12-23T15:51:01.907Z",
+ "generado": "2026-12-23T21:22:47.486Z",
+ "ultimoCiclo": "2026-12-23T21:22:47.486Z",
  "cadaMin": 360,
  "categorias": {
   "energia": "Energía",
@@ -17,8 +17,8 @@
    "nombre": "FRED (Fed de St. Louis)",
    "url": "https://fred.stlouisfed.org/",
    "licencia": "Datos públicos; las series P…USDM provienen del FMI (Primary Commodity Prices).",
-   "ultimoIntento": "2026-12-23T15:50:28.459Z",
-   "ultimoExito": "2026-12-23T15:51:01.866Z",
+   "ultimoIntento": "2026-12-23T21:22:10.883Z",
+   "ultimoExito": "2026-12-23T21:22:47.463Z",
    "ultimoError": null,
    "seriesOk": 43,
    "seriesError": 0
@@ -27,7 +27,7 @@
    "nombre": "EIA (Administración de Información Energética de EE. UU.)",
    "url": "https://www.eia.gov/opendata/",
    "licencia": "Datos públicos del gobierno de EE. UU.",
-   "ultimoIntento": "2026-12-23T15:50:27.969Z",
+   "ultimoIntento": "2026-12-23T21:22:10.109Z",
    "ultimoExito": "2026-12-18T15:48:42.578Z",
    "ultimoError": "EIA respondió 403",
    "usaClaveDemo": true
@@ -36,8 +36,8 @@
    "nombre": "Banco Mundial – Pink Sheet",
    "url": "https://www.worldbank.org/en/research/commodity-markets",
    "licencia": "CC BY 4.0. Fuente: World Bank Commodity Price Data (The Pink Sheet).",
-   "ultimoIntento": "2026-12-23T15:50:28.197Z",
-   "ultimoExito": "2026-12-23T15:50:28.459Z",
+   "ultimoIntento": "2026-12-23T21:22:10.551Z",
+   "ultimoExito": "2026-12-23T21:22:10.883Z",
    "ultimoError": null,
    "archivo": "https://thedocs.worldbank.org/en/doc/74e8be41ceb20fa0da750cda2f6b9e4e-0050012026/related/CMO-Historical-Data-Monthly.xlsx"
   }
@@ -78,7 +78,7 @@
      "n": 1245,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.866Z",
+      "ultimoIntento": "2026-12-23T21:22:47.463Z",
       "ultimoExito": "2026-12-18T15:49:18.547Z",
       "ultimoError": "EIA respondió 403",
       "verificada": true
@@ -121,7 +121,7 @@
      "n": 1257,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.866Z",
+      "ultimoIntento": "2026-12-23T21:22:47.463Z",
       "ultimoExito": "2026-12-18T15:49:18.548Z",
       "ultimoError": "EIA respondió 403",
       "verificada": true
@@ -154,18 +154,18 @@
      "clave": "fred-DHHNGSP",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DHHNGSP",
      "ultimo": [
-      "2026-12-15",
-      3.29
+      "2026-12-22",
+      2.7
      ],
      "anterior": [
-      "2026-12-14",
-      3.16
+      "2026-12-21",
+      2.99
      ],
-     "n": 1243,
+     "n": 1248,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.866Z",
-      "ultimoExito": "2026-12-23T15:51:01.868Z",
+      "ultimoIntento": "2026-12-23T21:22:47.463Z",
+      "ultimoExito": "2026-12-23T21:22:47.465Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -190,8 +190,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.868Z",
-      "ultimoExito": "2026-12-23T15:51:01.869Z",
+      "ultimoIntento": "2026-12-23T21:22:47.465Z",
+      "ultimoExito": "2026-12-23T21:22:47.465Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -216,8 +216,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.869Z",
-      "ultimoExito": "2026-12-23T15:51:01.870Z",
+      "ultimoIntento": "2026-12-23T21:22:47.465Z",
+      "ultimoExito": "2026-12-23T21:22:47.466Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -253,8 +253,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.870Z",
-      "ultimoExito": "2026-12-23T15:51:01.870Z",
+      "ultimoIntento": "2026-12-23T21:22:47.466Z",
+      "ultimoExito": "2026-12-23T21:22:47.467Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -280,18 +280,18 @@
      "clave": "fred-DGASNYH",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DGASNYH",
      "ultimo": [
-      "2026-12-15",
-      2.12
+      "2026-12-22",
+      2.304
      ],
      "anterior": [
-      "2026-12-14",
-      2.145
+      "2026-12-21",
+      2.281
      ],
-     "n": 1242,
+     "n": 1247,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.870Z",
-      "ultimoExito": "2026-12-23T15:51:01.872Z",
+      "ultimoIntento": "2026-12-23T21:22:47.467Z",
+      "ultimoExito": "2026-12-23T21:22:47.467Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -317,18 +317,18 @@
      "clave": "fred-DHOILNYH",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DHOILNYH",
      "ultimo": [
-      "2026-12-15",
-      3.051
+      "2026-12-22",
+      3.33
      ],
      "anterior": [
-      "2026-12-14",
-      3.075
+      "2026-12-21",
+      3.276
      ],
-     "n": 1242,
+     "n": 1247,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.872Z",
-      "ultimoExito": "2026-12-23T15:51:01.873Z",
+      "ultimoIntento": "2026-12-23T21:22:47.467Z",
+      "ultimoExito": "2026-12-23T21:22:47.468Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -354,18 +354,18 @@
      "clave": "fred-DJFUELUSGULF",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DJFUELUSGULF",
      "ultimo": [
-      "2026-12-15",
-      2.712
+      "2026-12-22",
+      2.955
      ],
      "anterior": [
-      "2026-12-14",
-      2.74
+      "2026-12-21",
+      2.902
      ],
-     "n": 1242,
+     "n": 1247,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.873Z",
-      "ultimoExito": "2026-12-23T15:51:01.874Z",
+      "ultimoIntento": "2026-12-23T21:22:47.468Z",
+      "ultimoExito": "2026-12-23T21:22:47.469Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -391,18 +391,18 @@
      "clave": "fred-DPROPANEMBTX",
      "fuenteUrl": "https://fred.stlouisfed.org/series/DPROPANEMBTX",
      "ultimo": [
-      "2026-12-15",
-      0.935
+      "2026-12-22",
+      1.13
      ],
      "anterior": [
-      "2026-12-14",
-      0.964
+      "2026-12-21",
+      1.061
      ],
-     "n": 1241,
+     "n": 1246,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.874Z",
-      "ultimoExito": "2026-12-23T15:51:01.875Z",
+      "ultimoIntento": "2026-12-23T21:22:47.469Z",
+      "ultimoExito": "2026-12-23T21:22:47.469Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -438,8 +438,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.875Z",
-      "ultimoExito": "2026-12-23T15:51:01.876Z",
+      "ultimoIntento": "2026-12-23T21:22:47.469Z",
+      "ultimoExito": "2026-12-23T21:22:47.469Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -480,8 +480,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.876Z",
-      "ultimoExito": "2026-12-23T15:51:01.876Z",
+      "ultimoIntento": "2026-12-23T21:22:47.469Z",
+      "ultimoExito": "2026-12-23T21:22:47.470Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -522,8 +522,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.876Z",
-      "ultimoExito": "2026-12-23T15:51:01.877Z",
+      "ultimoIntento": "2026-12-23T21:22:47.470Z",
+      "ultimoExito": "2026-12-23T21:22:47.470Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -564,8 +564,8 @@
      "n": 359,
      "unidadFuente": "($/troy oz)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.877Z",
-      "ultimoExito": "2026-12-23T15:51:01.878Z",
+      "ultimoIntento": "2026-12-23T21:22:47.470Z",
+      "ultimoExito": "2026-12-23T21:22:47.471Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -623,8 +623,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.878Z",
-      "ultimoExito": "2026-12-23T15:51:01.879Z",
+      "ultimoIntento": "2026-12-23T21:22:47.471Z",
+      "ultimoExito": "2026-12-23T21:22:47.471Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -660,8 +660,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.879Z",
-      "ultimoExito": "2026-12-23T15:51:01.879Z",
+      "ultimoIntento": "2026-12-23T21:22:47.471Z",
+      "ultimoExito": "2026-12-23T21:22:47.472Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -697,8 +697,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.879Z",
-      "ultimoExito": "2026-12-23T15:51:01.880Z",
+      "ultimoIntento": "2026-12-23T21:22:47.472Z",
+      "ultimoExito": "2026-12-23T21:22:47.472Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -734,8 +734,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.880Z",
-      "ultimoExito": "2026-12-23T15:51:01.881Z",
+      "ultimoIntento": "2026-12-23T21:22:47.472Z",
+      "ultimoExito": "2026-12-23T21:22:47.472Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -771,8 +771,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.881Z",
-      "ultimoExito": "2026-12-23T15:51:01.881Z",
+      "ultimoIntento": "2026-12-23T21:22:47.472Z",
+      "ultimoExito": "2026-12-23T21:22:47.473Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -808,8 +808,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.881Z",
-      "ultimoExito": "2026-12-23T15:51:01.882Z",
+      "ultimoIntento": "2026-12-23T21:22:47.473Z",
+      "ultimoExito": "2026-12-23T21:22:47.473Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -845,8 +845,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.882Z",
-      "ultimoExito": "2026-12-23T15:51:01.883Z",
+      "ultimoIntento": "2026-12-23T21:22:47.473Z",
+      "ultimoExito": "2026-12-23T21:22:47.473Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -918,8 +918,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.883Z",
-      "ultimoExito": "2026-12-23T15:51:01.884Z",
+      "ultimoIntento": "2026-12-23T21:22:47.473Z",
+      "ultimoExito": "2026-12-23T21:22:47.474Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -961,8 +961,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.884Z",
-      "ultimoExito": "2026-12-23T15:51:01.885Z",
+      "ultimoIntento": "2026-12-23T21:22:47.474Z",
+      "ultimoExito": "2026-12-23T21:22:47.474Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1004,8 +1004,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.885Z",
-      "ultimoExito": "2026-12-23T15:51:01.885Z",
+      "ultimoIntento": "2026-12-23T21:22:47.474Z",
+      "ultimoExito": "2026-12-23T21:22:47.474Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1041,8 +1041,8 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.885Z",
-      "ultimoExito": "2026-12-23T15:51:01.886Z",
+      "ultimoIntento": "2026-12-23T21:22:47.474Z",
+      "ultimoExito": "2026-12-23T21:22:47.475Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1078,8 +1078,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.886Z",
-      "ultimoExito": "2026-12-23T15:51:01.887Z",
+      "ultimoIntento": "2026-12-23T21:22:47.475Z",
+      "ultimoExito": "2026-12-23T21:22:47.475Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1114,8 +1114,8 @@
      "n": 284,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.887Z",
-      "ultimoExito": "2026-12-23T15:51:01.887Z",
+      "ultimoIntento": "2026-12-23T21:22:47.475Z",
+      "ultimoExito": "2026-12-23T21:22:47.475Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1151,8 +1151,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.887Z",
-      "ultimoExito": "2026-12-23T15:51:01.888Z",
+      "ultimoIntento": "2026-12-23T21:22:47.475Z",
+      "ultimoExito": "2026-12-23T21:22:47.476Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1188,8 +1188,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.888Z",
-      "ultimoExito": "2026-12-23T15:51:01.889Z",
+      "ultimoIntento": "2026-12-23T21:22:47.476Z",
+      "ultimoExito": "2026-12-23T21:22:47.476Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1225,8 +1225,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.889Z",
-      "ultimoExito": "2026-12-23T15:51:01.890Z",
+      "ultimoIntento": "2026-12-23T21:22:47.476Z",
+      "ultimoExito": "2026-12-23T21:22:47.476Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1262,8 +1262,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.890Z",
-      "ultimoExito": "2026-12-23T15:51:01.890Z",
+      "ultimoIntento": "2026-12-23T21:22:47.476Z",
+      "ultimoExito": "2026-12-23T21:22:47.477Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1299,8 +1299,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.890Z",
-      "ultimoExito": "2026-12-23T15:51:01.891Z",
+      "ultimoIntento": "2026-12-23T21:22:47.477Z",
+      "ultimoExito": "2026-12-23T21:22:47.477Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1336,8 +1336,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.891Z",
-      "ultimoExito": "2026-12-23T15:51:01.892Z",
+      "ultimoIntento": "2026-12-23T21:22:47.477Z",
+      "ultimoExito": "2026-12-23T21:22:47.478Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1373,8 +1373,8 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.892Z",
-      "ultimoExito": "2026-12-23T15:51:01.892Z",
+      "ultimoIntento": "2026-12-23T21:22:47.478Z",
+      "ultimoExito": "2026-12-23T21:22:47.478Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1410,8 +1410,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.892Z",
-      "ultimoExito": "2026-12-23T15:51:01.893Z",
+      "ultimoIntento": "2026-12-23T21:22:47.478Z",
+      "ultimoExito": "2026-12-23T21:22:47.478Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1447,8 +1447,8 @@
      "n": 287,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.893Z",
-      "ultimoExito": "2026-12-23T15:51:01.894Z",
+      "ultimoIntento": "2026-12-23T21:22:47.478Z",
+      "ultimoExito": "2026-12-23T21:22:47.479Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1484,8 +1484,8 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.894Z",
-      "ultimoExito": "2026-12-23T15:51:01.895Z",
+      "ultimoIntento": "2026-12-23T21:22:47.479Z",
+      "ultimoExito": "2026-12-23T21:22:47.479Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1521,8 +1521,8 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.895Z",
-      "ultimoExito": "2026-12-23T15:51:01.895Z",
+      "ultimoIntento": "2026-12-23T21:22:47.479Z",
+      "ultimoExito": "2026-12-23T21:22:47.480Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1558,8 +1558,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.895Z",
-      "ultimoExito": "2026-12-23T15:51:01.896Z",
+      "ultimoIntento": "2026-12-23T21:22:47.480Z",
+      "ultimoExito": "2026-12-23T21:22:47.480Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1595,8 +1595,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.896Z",
-      "ultimoExito": "2026-12-23T15:51:01.897Z",
+      "ultimoIntento": "2026-12-23T21:22:47.480Z",
+      "ultimoExito": "2026-12-23T21:22:47.480Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1621,8 +1621,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.897Z",
-      "ultimoExito": "2026-12-23T15:51:01.897Z",
+      "ultimoIntento": "2026-12-23T21:22:47.480Z",
+      "ultimoExito": "2026-12-23T21:22:47.481Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1658,8 +1658,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.897Z",
-      "ultimoExito": "2026-12-23T15:51:01.898Z",
+      "ultimoIntento": "2026-12-23T21:22:47.481Z",
+      "ultimoExito": "2026-12-23T21:22:47.481Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1701,8 +1701,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.898Z",
-      "ultimoExito": "2026-12-23T15:51:01.899Z",
+      "ultimoIntento": "2026-12-23T21:22:47.481Z",
+      "ultimoExito": "2026-12-23T21:22:47.481Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1738,8 +1738,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.899Z",
-      "ultimoExito": "2026-12-23T15:51:01.900Z",
+      "ultimoIntento": "2026-12-23T21:22:47.481Z",
+      "ultimoExito": "2026-12-23T21:22:47.482Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1775,8 +1775,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.900Z",
-      "ultimoExito": "2026-12-23T15:51:01.901Z",
+      "ultimoIntento": "2026-12-23T21:22:47.482Z",
+      "ultimoExito": "2026-12-23T21:22:47.482Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1812,8 +1812,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.901Z",
-      "ultimoExito": "2026-12-23T15:51:01.901Z",
+      "ultimoIntento": "2026-12-23T21:22:47.482Z",
+      "ultimoExito": "2026-12-23T21:22:47.483Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1849,8 +1849,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.901Z",
-      "ultimoExito": "2026-12-23T15:51:01.902Z",
+      "ultimoIntento": "2026-12-23T21:22:47.483Z",
+      "ultimoExito": "2026-12-23T21:22:47.483Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1886,8 +1886,8 @@
      "n": 199,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.902Z",
-      "ultimoExito": "2026-12-23T15:51:01.903Z",
+      "ultimoIntento": "2026-12-23T21:22:47.483Z",
+      "ultimoExito": "2026-12-23T21:22:47.483Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1923,8 +1923,8 @@
      "n": 359,
      "unidadFuente": null,
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.903Z",
-      "ultimoExito": "2026-12-23T15:51:01.903Z",
+      "ultimoIntento": "2026-12-23T21:22:47.483Z",
+      "ultimoExito": "2026-12-23T21:22:47.484Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1959,8 +1959,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.903Z",
-      "ultimoExito": "2026-12-23T15:51:01.904Z",
+      "ultimoIntento": "2026-12-23T21:22:47.484Z",
+      "ultimoExito": "2026-12-23T21:22:47.484Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -1995,8 +1995,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.904Z",
-      "ultimoExito": "2026-12-23T15:51:01.905Z",
+      "ultimoIntento": "2026-12-23T21:22:47.484Z",
+      "ultimoExito": "2026-12-23T21:22:47.484Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2031,8 +2031,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.905Z",
-      "ultimoExito": "2026-12-23T15:51:01.905Z",
+      "ultimoIntento": "2026-12-23T21:22:47.484Z",
+      "ultimoExito": "2026-12-23T21:22:47.485Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2067,8 +2067,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.905Z",
-      "ultimoExito": "2026-12-23T15:51:01.906Z",
+      "ultimoIntento": "2026-12-23T21:22:47.485Z",
+      "ultimoExito": "2026-12-23T21:22:47.486Z",
       "ultimoError": null,
       "verificada": true
      }
@@ -2103,8 +2103,8 @@
      "n": 359,
      "unidadFuente": "($/mt)",
      "estado": {
-      "ultimoIntento": "2026-12-23T15:51:01.906Z",
-      "ultimoExito": "2026-12-23T15:51:01.907Z",
+      "ultimoIntento": "2026-12-23T21:22:47.486Z",
+      "ultimoExito": "2026-12-23T21:22:47.486Z",
       "ultimoError": null,
       "verificada": true
      }
